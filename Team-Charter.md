@@ -34,3 +34,11 @@ Staging post 4 for peer review | May 4<sup>th</sup>
 Staging post 4 final version | May 11<sup>th</sup><br/>
 # <h6> **Reporting plan and trouble-shooting**
 
+1. *What are your expectations for attendance and timeliness to team meetings?*
+ 2. *How will you manage a team member not attending a meeting or coming late to a meeting?*
+  3. *How will you manage late work?*
+   4. *How will you ensure that poor quality work is not turned in by your team?*
+    5. *How will you handle responding to a peer whose work you deem is poor quality?*
+     6. *How will you resolve conflicts in your team?*
+
+
