@@ -1,1 +1,1 @@
-The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of
+The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of public funding for stadiums, each with their own beliefs and valid reasoning behind their arguments. We didn't want to place any single viewpoint on a pedestal above the others, so
