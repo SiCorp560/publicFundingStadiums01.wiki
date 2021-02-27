@@ -13,5 +13,6 @@ Jacky He | Research, Coding, Typing | Work on understanding the various perspect
 # <h4> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.
-2. 
+2. *By what means will you communicate with one another?*<br/>
+Most communication will be conducted within Discord and Zoom, however we have also created a group chat in order to be able to quickly reach one another.
 
