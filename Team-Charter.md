@@ -1,13 +1,14 @@
-# <h1> Public funding for stadiums editing team charter
-# <h2> Team objective
+# <h1> **Public funding for stadiums editing team charter**
+# <h2> **Team objective**
 Our goal is to collaborate with each other equally in order to do research and come up with a plan for the entire project. 
 We aim to split up the work equally and respect each other’s conflicts.
-# <h3> Individual goals and strengths
+# <h3> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
 Mark Vorobyev | Research, Communication, Writing | Create a coherent and interesting presentation of the project 
 Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Make the presentation and do some research on the last two parts of staging post
 Clement Ou |tbd| tbd
 Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
-Jacky He | Research, Coding, Typing | Goals for Project
+Jacky He | Research, Coding, Typing | Work on understanding the various perspectives of the presented issue
+# <h4> **Communication Norms**
 
