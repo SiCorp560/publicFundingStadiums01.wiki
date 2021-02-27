@@ -1,7 +1,7 @@
 # <h1> **Public funding for stadiums editing team charter**
 # <h2> **Team objective**
 Our goal is to collaborate with each other equally in order to do research and come up with a plan for the entire project. 
-We aim to split up the work equally and respect each other’s conflicts.
+We aim to split up the work equally and respect each other’s opinions.
 # <h3> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
@@ -11,4 +11,7 @@ Clement Ou |tbd| tbd
 Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
 Jacky He | Research, Coding, Typing | Work on understanding the various perspectives of the presented issue
 # <h4> **Communication Norms**
+1. *What standards are you setting for general team communication?*<br/>
+All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.
+2. 
 
