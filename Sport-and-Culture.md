@@ -1,2 +1,1 @@
-kljkds;afak'
-dfskald;f
+Most sports stadiums are funded by subsidies granted by state governments.
