@@ -14,4 +14,4 @@ Since its inception, America has always aimed to be a leader and a role model of
 ![Allegiant Stadium](https://github.com/PublicStads/publicFundingStadiums01/blob/master/allegiant.jpg)
 
 ## Tensions and Relations
-This conflict reveals a great deal about what teams and businesses value vs. what the fans value. 
+This conflict reveals a great deal about what teams and businesses value vs. what the fans value. Fans are more emotionally attached to the teams and the memories from watching them stay throughout their life. They organize and support their team in any way possible, considering their own economic situation. 
