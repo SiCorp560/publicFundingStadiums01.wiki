@@ -11,7 +11,7 @@ ____________________
 ***
 ### Storytelling
 #### [Ideation](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
-#### [Elevator Pitch]
+#### [Elevator Pitch](https://github.com/PublicStads/publicFundingStadiums01/wiki/Elevator-Pitch)
 #### Design Process
 #### Pre-visualisations and Prototypes
 #### Audience Testing and Feedback
@@ -19,9 +19,9 @@ ____________________
 ***
 
 ### Collaboration
-#### [Project Diary]()
-#### [Meeting Notes]()
-#### [Group Charter]()
+#### [Project Diary](https://github.com/PublicStads/publicFundingStadiums01/wiki/Project-Diary)
+#### [Meeting Notes](https://github.com/PublicStads/publicFundingStadiums01/wiki/Meeting-Notes)
+#### [Group Charter](https://github.com/PublicStads/publicFundingStadiums01/wiki/Team-Charter)
 
 ***
 #### Product Handover Notes
