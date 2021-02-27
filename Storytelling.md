@@ -1,4 +1,4 @@
-The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of public funding for stadiums, each with their own beliefs and valid reasoning behind their arguments. We didn't want to place any single viewpoint on a pedestal above the others, so we settled for an unbiased point of view.
+The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of public funding for stadiums, each with their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
 
 **insert image
 
@@ -8,4 +8,4 @@ In the scenario, the votes are currently tied. The decision on whether to accept
 
 Of course, their decision may be influenced. There have been several real life cases where different parties have managed to completely sway a council in their favor. The most notable example of this would from back in 2012, when Minnesota Vikings owner Zygi Wilf singlehandedly lobbied for the successful construction of a stadium in Minneapolis. [*](https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/)
 
-Naturally, the wealthy elites would not be the only group with the right to speak. Representatives from varying cultures and perspectives will step forward to give their arguments, hoping to pull the viewer's vote to their side. It is up to the viewer to make the final decision, after learning about every side.
+Naturally, the wealthy elites would not be the only group with the right to speak. Representatives from varying cultures and perspectives will step forward to give their arguments, hoping to pull the viewer's vote to their side. It is up to the viewer to make the final decision, after learning about every side. Then once the verdict is announced, the viewer will get to see the consequences of their choice in a presentation.
