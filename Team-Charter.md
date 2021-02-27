@@ -44,7 +44,7 @@ If the group member does not complete their work in time, the rest of the team w
 Every hour during the Saturday team sessions we review each others work as a team and provide directions for improvement for each other.
     5. *How will you handle responding to a peer whose work you deem is poor quality?*<br/>
 In order to manage poor quality work we as a team will give feedback on the peer's work and help them improve the quality of their work.
-     6. *How will you resolve conflicts in your team?*
-There should be no conflicts in our team as we all have a similar understanding and perspective on the tasks set, however if a conflict was 
+     6. *How will you resolve conflicts in your team?*<br/>
+There should be no conflicts in our team as we all have a similar understanding and perspective on the tasks set, however if a conflict was to arise, the current leader would make the decision about who's opinion the group will follow up on.
 
 
