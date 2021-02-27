@@ -47,4 +47,5 @@ In order to manage poor quality work we as a team will give feedback on the peer
 6. *How will you resolve conflicts in your team?*<br/>
 There should be no conflicts in our team as we all have a similar understanding and perspective on the tasks set, however if a conflict was to arise, the current leader would make the decision about who's opinion the group will follow up on.
 
-
+# <h7> **Resources**
+the resources that the team will have to reference are articles, pictures, and academic research papers. 
