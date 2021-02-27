@@ -30,7 +30,7 @@ Sometimes residents need to be relocated to make space for the building of a pub
 Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. 
 
 ### Sports Fans
-From the perspective of sports fan, the public stadium is especially 
+From the perspective of sports fan, a public stadium is 
 
 ## Politicians
 
