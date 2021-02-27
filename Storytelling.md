@@ -1,6 +1,6 @@
 # The Story
 
-![2017-2019 Charlotte City Council](https://charlottenc.gov/CityClerk/Pages/CityCouncilInformation.aspx)
+![2017-2019 Charlotte City Council](https://images.app.goo.gl/Jc41QDzsKifwooKF8)
 
 X City has recently been offered a generous government subsidy in order to construct a sports stadium. If the stadium were to be built, it could act as a major source of income, not to mention beneficial to the popular local sports team. On the other hand, there are several groups that could be directly harmed by the execution of this project, and the expected results of the project itself may not be what they seem.
 
