@@ -21,8 +21,9 @@ Economists also assess the issue from the perspective of government spendings vs
 
 ## Residents
 ### Low income residents 
-### Relocation
-### 
+
+### Relocated residents
+### Residents near stadium
 ### Football fans
 
 ## Politicians
