@@ -27,9 +27,10 @@ Low income residents often are less represented in local elections as they have 
 Sometimes residents need to be relocated to make space for the building of a public stadium. An example is the 2008 Beijing Olympics, during which 1.5 million civilians were displaced and their original housings demolished. This kind of relocation could be hard for residents emotionally. It would also mean that they had to adjust to a new environment and lose all the benefits they enjoyed while living at the original location.
 
 ### Residents near stadium
-Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise for the
+Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. 
 
-### Football fans
+### Sports Fans
+From the perspective of sports fan, the public stadium is especially 
 
 ## Politicians
 
@@ -37,4 +38,6 @@ Residents who live near the stadium but are not displaced might experience addit
 
 ## Business community
 
-## Sports oraganizations/Sports owners
+## Sports organizations/Sports owners
+
+# References
