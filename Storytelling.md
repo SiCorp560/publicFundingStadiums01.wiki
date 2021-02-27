@@ -10,7 +10,7 @@ The arguments are once again laid out in front of you. A colorful cast of people
 
 # Ideation
 
-The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of public funding for stadiums, each with their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
+The story concept that we decided upon takes consideration of the [many perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) that arise from the issue of public funding for stadiums. Each group involved has their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
 
 The viewer takes the roll of a member of a city's council. The final decision to apply government subsidies towards stadiums lies within the city council. Most councils tend to favor the wealthier members, who themselves support the stadium subsidies. [*](https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt) For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
 
