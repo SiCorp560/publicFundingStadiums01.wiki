@@ -25,3 +25,9 @@ We have decided to employ a rotational leadership system, therefore we will as a
 # <h5> Deliverables and Deadlines
 Deliverable | Deadline
 ------------ | ------------
+Staging post 1 | March 2<sup>nd</sup>
+Staging post 2 |
+Staging post 3 |
+Staging post 4 for peer review |
+Staging post 4 final version |
+
