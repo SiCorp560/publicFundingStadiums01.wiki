@@ -1,1 +1,3 @@
-Most sports stadiums are funded by subsidies granted by state governments.
+## Overview
+
+In today's ultra-competitive business environment, Sports franchises and owners are doing everything in their power to gain a competitive advantage and raise more revenue for their teams. Recently, the biggest trend has been in the creation of new stadiums for their teams. These new stadiums usually have a larger carrying capacity and can host large-scale events such as concerts, speeches, and other sports. When a new stadium, is built, ticket prices usually go up, which is how the franchise increases its revenue. However, most sports stadiums are funded by subsidies granted by state governments, and this is where the problem arises.
