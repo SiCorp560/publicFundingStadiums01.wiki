@@ -6,7 +6,9 @@ X City has recently been offered a generous government subsidy in order to const
 
 The X City council has met to discuss the subsidy, yet they so far have not come to a clear decision. Both sides make compelling arguments and are desperately pushing for a verdict that benefits them. As it stands, the number of votes on the project are evenly split. The decision now lies in your hands, as you are the only city council member who hasn't given their vote.
 
-The arguments are once again laid out in front of you, The tension in the room is palpable enough to be cut with a knife. Everyone has their eyes on you, awaiting your verdict.
+The arguments are once again laid out in front of you. A colorful cast of people take their turns addressing you, each with their own agenda. By the time the final spokesperson steps down, the tension in the room is palpable enough to be cut with a knife. Everyone has their eyes on you, awaiting your verdict. Your decision will affect the entire city, and not everyone will be satisfied with the outcome. Will you choose to accept the subsidy and construct the stadium, or reject it?
+
+# Ideation
 
 The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of public funding for stadiums, each with their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
 
