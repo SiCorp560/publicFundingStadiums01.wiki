@@ -5,9 +5,9 @@ We aim to split up the work equally and respect each other’s conflicts.
 # <h3> Individual goals and strengths
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
-Mark Vorobyev | Research, Communication, Writing | Goals for Project
-Bhargav Hadya | Strengths | Goals for Project
-Clement Ou | Strengths | Goals for Project
-Simon Corpuz | Strengths | Goals for Project
-Jacky He | Strengths | Goals for Project
+Mark Vorobyev | Research, Communication, Writing | Create a coherent and interesting presentation of the project 
+Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Make the presentation and do some research on the last two parts of staging post
+Clement Ou |tbd| tbd
+Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
+Jacky He | Research, Coding, Typing | Goals for Project
 
