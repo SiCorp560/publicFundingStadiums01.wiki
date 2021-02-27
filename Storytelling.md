@@ -1,1 +1,1 @@
-sdfa
+The story concept that was decided upon takes the place of a city voter.
