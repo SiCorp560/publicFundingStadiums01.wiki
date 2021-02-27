@@ -19,5 +19,27 @@ This conflict reveals a great deal about what teams and businesses value vs. wha
 ## Stakes and Stakeholders
 As seen above, there are 3 main stakeholders in the conflict: the team, the fans, and the local government. Each has its own motives, goals, and means to do so. Below is a brief overview of each and how they could shape a Virtual Reality experience.
 ### The Team
+**Motives and Goals**: As stated above, the primary motive for the team is to increase their revenue and profit as much as they can. They believe the new stadium will significantly increase their revenue and is worth the initial investment. They want to extend their reach to as many fans as possible and by building a new stadium, the news will spread, and eventually, people will come to their games to experience it. Their goal is to become the most popular team not only in their local market but across the United States, driven by Corporate culture and competitiveness
+
+**Means**: The team's primary means to achieve their goals is by selling the public and the government on the economic impact of stadiums. They will sell the audience on the jobs created with the stadium, such as construction, maintenance, and workers for the new features that the stadium will bring. They will also reference that a new stadium brings in more fans, which means more money and more money paid back to the government in the form of taxes. They will appeal to the emotions of the fans and talk about the stadium creating a new era for the team, and how this demonstrates their commitment to excellence.
+
+**Virtual reality**: The team can act as a driving force to move the plot and either create conflicts between parties or pit the government against the fans in an attempt to gain power in the situation. Because the team has the most financial might, they will want to establish a position of power in any situation and maintain it to force outcomes that they favor. This is how they can move the plot and create conflicts. In a Virtual Reality Experience, they will be the spark that causes fights or creates ultimatums.
+
+
+### The Fans
+**Motives and Goals**: Fans are motivated by their emotions, but still strive to maintain a rational mind. They want to see the team succeed, but not where the fans end up paying too much for it. For them, seeing the team go would likely break their hearts, and they want to avoid ending up in that situation altogether. When push comes to shove, there will still always be a group of fans willing to sacrifice anything for the team. These must be counteracted with more rational fans to allow for discourse
+
+**Means**: The fans will try to compromise and strike balance between the teams and the government. They know that they have some power over the government as the fans are the ones who elect the officials. To offset the lack of financial power, the fans can protest and exercise their rights to create pressure on other parties, potentially forcing outcomes. Further, since not all fans are the same, there could be divisions between groups of fans, which may lead to their overall effort being weakened.
+
+**Virtual Reality**: In any experience, the fans will likely be the "stars" of the show. They will always be at the forefront of every conversation, asking questions, probing, and never being satisfied until their demands are met. They will likely be more aggressive to make up for any financial backing and appeal to the audience the most. They should be relatable to some extent and should display communal values. In terms of power dynamics, fans will do anything they can to hide that underneath their personalities, they don't have enough financial power to actually cause change. This will usually lead to heated arguments and moments of tension, similar to the climax of a book.
+
+### The Government
+**Motives and Goals**: The Gover
+
+
+
+
+
+
 
 
