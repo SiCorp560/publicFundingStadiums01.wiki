@@ -10,7 +10,7 @@ ____________________
 
 ***
 ### Storytelling
-#### [Ideation]()
+#### [Ideation](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
 #### [Elevator Pitch]
 #### Design Process
 #### Pre-visualisations and Prototypes
