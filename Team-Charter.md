@@ -12,15 +12,15 @@ Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much infor
 Jacky He | Research, Coding, Typing | Work on understanding the various perspectives of the presented issue
 # <h4> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
-All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.
+All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.  
 2. *By what means will you communicate with one another?*<br/>
-Most communication will be conducted within Discord and Zoom, however we have also created a group chat in order to be able to quickly reach one another.
+Most communication will be conducted within Discord and Zoom, however we have also created a group chat in order to be able to quickly reach one another.  
 3. *What is the expected response time for communications?*<br/>
-Due to the multiple different means of communication that we have established, the response time will always be within one hour
+Due to the multiple different means of communication that we have established, the response time will always be within one hour.  
 4. *Where will comments to other’s work/progress be made?*<br/>
-We communicate on a zoom call when working on the project, therefore all the comments will be made through the call.
+We communicate on a zoom call when working on the project, therefore all the comments will be made through the call.  
 5. *Who will function as leader, and how is leadership determined?*<br/>
-We have decided to employ a rotational leadership system, therefore we will as a group assign a leader to each task that we do.
+We have decided to employ a rotational leadership system, therefore we will as a group assign a leader to each task that we do.  
 6. *When will your team meet to accomplish the tasks set in class?*<br/>
 we plan to meet every saturday to complete the tasks set in class.
 
@@ -35,16 +35,16 @@ Staging post 4 final version | May 11<sup>th</sup><br/>
 # <h6> **Reporting plan and trouble-shooting**
 
 1. *What are your expectations for attendance and timeliness to team meetings?*<br/>
-Everyone in the group is expected to attend the weekly team meeting and complete the work assigned
- 2. *How will you manage a team member not attending a meeting or coming late to a meeting?*<br/>
+Everyone in the group is expected to attend the weekly team meeting and complete the work assigned.
+2. *How will you manage a team member not attending a meeting or coming late to a meeting?*<br/>
 We will attempt to contact the team member that did not attend a meeting and let them know the work that they should complete.
-  3. *How will you manage late work?*<br/>
+3. *How will you manage late work?*<br/>
 If the group member does not complete their work in time, the rest of the team will try to contact them in order to find out the origin of the problem and see if we can improve scheduling.
-   4. *How will you ensure that poor quality work is not turned in by your team?*<br/>
+4. *How will you ensure that poor quality work is not turned in by your team?*<br/>
 Every hour during the Saturday team sessions we review each others work as a team and provide directions for improvement for each other.
-    5. *How will you handle responding to a peer whose work you deem is poor quality?*<br/>
+5. *How will you handle responding to a peer whose work you deem is poor quality?*<br/>
 In order to manage poor quality work we as a team will give feedback on the peer's work and help them improve the quality of their work.
-     6. *How will you resolve conflicts in your team?*<br/>
+6. *How will you resolve conflicts in your team?*<br/>
 There should be no conflicts in our team as we all have a similar understanding and perspective on the tasks set, however if a conflict was to arise, the current leader would make the decision about who's opinion the group will follow up on.
 
 
