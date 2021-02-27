@@ -10,4 +10,4 @@ Of course, their decision may be influenced. There have been several real life c
 
 Naturally, the wealthy elites would not be the only group with the right to speak. Representatives from varying cultures and perspectives will step forward to give their arguments, hoping to pull the viewer's vote to their side. It is up to the viewer to make the final decision, after learning about every side. Then once the verdict is announced, the viewer will get to see the consequences of their choice in a slideshow-type presentation.
 
-The
+Giving the viewer the direct roleof a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue. The fact that the story is in VR should also help make a bigger impact on the consequences of the viewer's choice.
