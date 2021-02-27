@@ -20,6 +20,10 @@ Stadiums act as substitutes to alternate entertainment options. They themselves 
 Economists also assess the issue from the perspective of government spendings vs income. From this perspective, they find that the government income on those stadiums often do not justify the spending. For example, in the U.S., the local and state governments issues tax-exempt bonds to finance stadium building, meaning the federal government loses 1% of value of the building worth of tax revenue each year. Tax revenues are often also lost due to additional spending on maintaining and hosting public events at the stadium (e.g. the police enforcement). The governments simply aren't making enough revenue since stadiums nowadays are largely funded by public money rather than private money. As an example, Baltimore's Oriole Park at Camden is estimated to have made only $3 million per year in tax revenue while its original cost was $200 million.
 
 ## Residents
+### Low income residents 
+### Relocation
+### 
+### Football fans
 
 ## Politicians
 
