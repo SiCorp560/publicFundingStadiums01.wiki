@@ -24,7 +24,7 @@ We have decided to employ a rotational leadership system, therefore we will as a
 6. *When will your team meet to accomplish the tasks set in class?*<br/>
 we plan to meet every saturday to complete the tasks set in class.
 
-# <h5> Deliverables and Deadlines
+# <h5> **Deliverables and Deadlines**
 Deliverable | Deadline
 ------------ | ------------
 Staging post 1 | March 2<sup>nd</sup>
@@ -32,5 +32,5 @@ Staging post 2 | March 25<sup>th</sup>
 Staging post 3 | April 20<sup>th</sup>
 Staging post 4 for peer review | May 4<sup>th</sup>
 Staging post 4 final version | May 11<sup>th</sup><br/>
-
+# <h6> **Reporting plan and trouble-shooting**
 
