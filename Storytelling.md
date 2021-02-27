@@ -12,7 +12,9 @@ The arguments are once again laid out in front of you. A colorful cast of people
 
 The story concept that we decided upon takes consideration of the [many perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) that arise from the issue of public funding for stadiums. Each group involved has their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
 
-The viewer takes the roll of a member of a city's council. The final decision to apply government subsidies towards stadiums lies within the city council. Most councils tend to favor the wealthier members, who themselves support the stadium subsidies. [*](https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt) For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
+As explained above, the viewer takes the roll of a city council member. The final decision to apply government subsidies towards stadiums lies within the city council. Most councils tend to favor the wealthier members, who themselves support the stadium subsidies.[*](https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt) For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
+
+Of course, their own opinions may very well change after listening to the arguments of each side.
 
 In the scenario, the votes are currently tied. The decision on whether to accept the subsidy or not, towards a brand-new stadium at the center of X City, has reached an impasse. The viewer is the only person who hasn't submitted their vote, meaning they alone will decide whether the stadium gets built or not.
 
@@ -20,4 +22,6 @@ Of course, their decision may be influenced. There have been several real life c
 
 Naturally, the wealthy elites would not be the only group with the right to speak. Representatives from varying cultures and perspectives will step forward to give their arguments, hoping to pull the viewer's vote to their side. It is up to the viewer to make the final decision, after learning about every side. Then once the verdict is announced, the viewer will get to see the consequences of their choice in a slideshow-type presentation.
 
-Giving the viewer the direct roleof a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue. The fact that the story is in VR should also help make a bigger impact on the consequences of the viewer's choice.
+Giving the viewer the direct role of a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue.
+
+The very nature of virtual reality helps make a bigger impact on the consequences of the viewer's choice. Rather than simply reading an article or watching a documentary, the viewer receives firsthand experience on the subject. They will be able to listen to each of the lobbyists' words as if they were talking directly to them.
