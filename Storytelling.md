@@ -1,1 +1,1 @@
-The story concept that was decided upon takes the place of a city voter.
+The story concept that we decided upon takes consideration of many sides. There are many perspectives to the issue of
