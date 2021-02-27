@@ -21,13 +21,16 @@ Due to the multiple different means of communication that we have established, t
 We communicate on a zoom call when working on the project, therefore all the comments will be made through the call.
 5. *Who will function as leader, and how is leadership determined?*<br/>
 We have decided to employ a rotational leadership system, therefore we will as a group assign a leader to each task that we do.
+6. *When will your team meet to accomplish the tasks set in class?*<br/>
+we plan to meet every saturday to complete the tasks set in class.
 
 # <h5> Deliverables and Deadlines
 Deliverable | Deadline
 ------------ | ------------
 Staging post 1 | March 2<sup>nd</sup>
-Staging post 2 |
-Staging post 3 |
-Staging post 4 for peer review |
-Staging post 4 final version |
+Staging post 2 | March 25<sup>th</sup>
+Staging post 3 | April 20<sup>th</sup>
+Staging post 4 for peer review | May 4<sup>th</sup>
+Staging post 4 final version | May 11<sup>th</sup><br/>
+
 
