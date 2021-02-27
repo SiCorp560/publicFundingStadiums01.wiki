@@ -6,12 +6,12 @@ ____________________
 
 ***
 ### Perspective Taking
-#### [Perspectives]()
+#### [Perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives)
 
 ***
 ### Storytelling
 #### [Ideation]()
-#### Elevator Pitch
+#### [Elevator Pitch]
 #### Design Process
 #### Pre-visualisations and Prototypes
 #### Audience Testing and Feedback
@@ -19,9 +19,9 @@ ____________________
 ***
 
 ### Collaboration
-#### Project Diary
-#### Meeting Notes
-#### Group Charter
+#### [Project Diary]()
+#### [Meeting Notes]()
+#### [Group Charter]()
 
 ***
 #### Product Handover Notes
