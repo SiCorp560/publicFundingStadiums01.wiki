@@ -15,7 +15,13 @@ Jacky He | Research, Coding, Typing | Work on understanding the various perspect
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.
 2. *By what means will you communicate with one another?*<br/>
 Most communication will be conducted within Discord and Zoom, however we have also created a group chat in order to be able to quickly reach one another.
-3. *What is the expected response time for communications?*
+3. *What is the expected response time for communications?*<br/>
 Due to the multiple different means of communication that we have established, the response time will always be within one hour
-4. *Where will comments to other’s work/progress be made?*
+4. *Where will comments to other’s work/progress be made?*<br/>
 We communicate on a zoom call when working on the project, therefore all the comments will be made through the call.
+5. *Who will function as leader, and how is leadership determined?*<br/>
+We have decided to employ a rotational leadership system, therefore we will as a group assign a leader to each task that we do.
+
+# <h5> Deliverables and Deadlines
+Deliverable | Deadline
+------------ | ------------
