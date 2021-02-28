@@ -10,6 +10,8 @@ The arguments are once again laid out in front of you. A colorful cast of people
 
 # The Spokespeople
 
+The general aims of the spokespeople are to pull your vote in one direction or the other. While their overall goals are clear, however, each person has more personal motives in addition. Here are just a few of the unique individuals who will approach you.
+
 ## The Team Manager
 
 A jovial and earnest man, the Team Manager owns the local sports team of X City. He encourages you to give your vote towards funding the stadium, as it will help the team's success. He points out the thousands of jobs that will be created during construction, and the revenue the stadium will produce for the city as a whole. It should be noted that the Team Manager's income is also expected to increase dramatically thanks to this revenue.
@@ -20,7 +22,17 @@ A somewhat snappy individual with an impoverished background, the Disgruntled Re
 
 ## The Well-Educated Economist
 
-Boasting a high intellect and even higher ego, the Well-Educated Economist
+Boasting a high intellect and even higher ego, the Well-Educated Economist looks down on the notion of public funding for the stadium. She declares it "an utterly moronic decision," claiming that the stadium will actually decrease the local economy's money supply in the long run. The evidence she cites includes her own research, as well as the works of fellow colleagues in her field. The Well-Educated Economist does not get along well with the Team Manager, openly accusing him of fraudulence.
+
+## The Feeble Baker
+
+A kind grandmother with
+
+## The Reporters
+
+At one point, crowds of Reporters will enter the scene. Above the din, you can make out two distinct camps of interviewers. One side is more sports-oriented, and asks questions that are geared towards the stadium's construction. The other side, which is more focused on general controversies, demands your response on whether you are aware of the consequences that the stadium could bring. By the time everyone is ushered out and peace is restored, your opinion will likely change thanks to the Reporters.
+
+## Your Fellow Politicians
 
 # Ideation
 
