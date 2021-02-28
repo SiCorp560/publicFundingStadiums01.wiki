@@ -43,11 +43,13 @@ Residents who live near the stadium but are not displaced might experience addit
 ### Sports Fans
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
 
-
-
 ## Media
+The media has a heavy influence on people's thought processes. It could be utilized by the government and sports teams to steer the debate in the direction they prefer, but could also be a divisive force that makes the issue more controversial, causing decisions to be made with the thinnest margins. In other words, the media culture often requires a balance of perspective, but that could make the different sides of an issue equally unattractive to policy makers in terms of popularity. 
+
+However, depending on the type of media, we could also get different portrayals. For example, sports media might hype up on stadiums while disregarding other issues such as jobs and finances, as demonstrated by the lobbying campaign that resulted in the Vikings stadium n Minnesota. 
 
 ## Business community
+
 
 ## Sports organizations/Sports owners
 
