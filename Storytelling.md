@@ -26,13 +26,15 @@ Boasting a high intellect and even higher ego, the Well-Educated Economist looks
 
 ## The Feeble Baker
 
-A kind grandmother with
+A kind grandmother with a saddened smile, the Feeble Baker implores you to vote against building the stadium. Her bakery happens to be located in the same general area as the Disgruntled Resident's apartment. While she won't be displaced like him, the Feeble Baker says that the stadium would be very bad for her business. There would be crowds of fans interfering with her customers…or what's left of them, as they too would be more attracted to the stadium. Plus, the noise does hurt her ears oh so much...
 
 ## The Reporters
 
 At one point, crowds of Reporters will enter the scene. Above the din, you can make out two distinct camps of interviewers. One side is more sports-oriented, and asks questions that are geared towards the stadium's construction. The other side, which is more focused on general controversies, demands your response on whether you are aware of the consequences that the stadium could bring. By the time everyone is ushered out and peace is restored, your opinion will likely change thanks to the Reporters.
 
 ## Your Fellow Politicians
+
+Throughout the argumentation process, you may overhear the other city council members commenting on the spokespeople as they come and go. Some express sympathy for the Disgruntled Resident and the Feeble Baker, and agree with the Well-Educated Economist's (admittedly harsh) conclusions. Others openly discuss the Team Manager and
 
 # Ideation
 
@@ -50,6 +52,10 @@ At the very end, it is up to the viewer to make the final decision. Once the ver
 
 Giving the viewer the direct role of a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue. The wealthy elites are the dominant culture in this scenario, and we wish to avoid focusing solely on them. At the same time, we also want to avoid tunneling on the perspective of the less fortunate. Rather than a dominant narrative or a counter-narrative, this story takes elements from both.
 
+The use of virtual reality should emphasize this story very well, as its very nature helps make a bigger impact on the consequences of the viewer's choice. Rather than simply reading an article or watching a documentary, the viewer receives firsthand experience on the subject. They will be able to listen to each of the lobbyists' words as if they were talking directly to them, make their decision as if they were actually in the room, and watch the people's reactions as if their decision had a true effect.
+
 ![Virtual Reality Headset](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Oculus-Quest.jpg)
 
-The use of virtual reality should emphasize this story very well, as its very nature helps make a bigger impact on the consequences of the viewer's choice. Rather than simply reading an article or watching a documentary, the viewer receives firsthand experience on the subject. They will be able to listen to each of the lobbyists' words as if they were talking directly to them, make their decision as if they were actually in the room, and watch the people's reactions as if their decision had a true effect.
+# References
+
+f
