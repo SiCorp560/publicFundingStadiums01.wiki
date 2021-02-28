@@ -44,7 +44,7 @@ Economists also assess the issue from the perspective of government spendings vs
 
 ## Residents
 ### Low income residents 
-<img width=100 align="right" src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/resident.png"/>
+<img width=150 align="right" src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/resident.png"/>
 Low income residents often are less represented in local elections as they have less power than their wealthy counterparts. Low income residents are more likely to be dependent on welfare and public services such as food stamps, public transportation, and rental assistance. The use of public money to fund a stadium can cause the local government to cut back spendings on those services and raise taxes, which would disproportionately negatively affect the well-being of the low income segment of the population. As a result, survey results of residents' attitude toward a new stadium in Phoenix, Arizona found that minority and lower income residents tended to have a more negative view of the new stadium (Collins & Grineski, 2007)
 
 ### Relocated residents
