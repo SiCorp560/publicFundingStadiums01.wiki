@@ -51,6 +51,7 @@ Akers, Mike. (2020). County dips into reserve fund to make Allegiant Stadium bon
 
 Richards, Rochelle. (2020). Twitter reacts to debut of Allegiant Stadium. Retrieved from https://www.reviewjournal.com/sports/raiders/twitter-reacts-to-debut-of-allegiant-stadium-2126854/
 
+Vox. (2018, February 3). Why do taxpayers pay billions for football stadiums?. [Video]. YouTube. https://www.youtube.com/watch?v=e22yH5hUQ_A
 
 
 
