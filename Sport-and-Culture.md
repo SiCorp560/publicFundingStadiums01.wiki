@@ -34,7 +34,11 @@ As seen above, there are 3 main stakeholders in the conflict: the team, the fans
 **Virtual Reality**: In any experience, the fans will likely be the "stars" of the show. They will always be at the forefront of every conversation, asking questions, probing, and never being satisfied until their demands are met. They will likely be more aggressive to make up for any financial backing and appeal to the audience the most. They should be relatable to some extent and should display communal values. In terms of power dynamics, fans will do anything they can to hide that underneath their personalities, they don't have enough financial power to actually cause change. This will usually lead to heated arguments and moments of tension, similar to the climax of a book.
 
 ### The Government
-**Motives and Goals**: The Gover
+**Motives and Goals**: The government initially does not have any motives, but they do have a goal: To make the best decision given the information from the team, the fans, as well as their own internal sources. Their motives are constrained by the fans because they are the ones who have created and elected this government. Ideally, their job is to promote the fans' interests, but depending on the situation and power dynamics, they could completely change.
+
+**Means**: Since the government's job is to make a decision, they will try to acquire as much information from both sides as possible. They will not make a decision until they believe there is sufficient information to do so. Their questions will be very direct, but thorough. They will comb through any evidence to make sure that nothing is being hidden from them. This will make them look slow, which is precisely what will allow for either the fans or the team to take over the power dynamics of a situation
+
+**Virtual Reality**: The government acts
 
 
 
