@@ -43,6 +43,9 @@ Residents who live near the stadium but are not displaced might experience addit
 ### Sports Fans
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
 
+## Sports owners
+Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits". Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough. (https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/)
+
 ## Media
 The media has a heavy influence on people's thought processes. It could be utilized by the government and sports teams to steer the debate in the direction they prefer, but could also be a divisive force that makes the issue more controversial, causing decisions to be made with the thinnest margins. In other words, the media culture often requires a balance of perspective, but that could make the different sides of an issue equally unattractive to policy makers in terms of popularity. 
 
@@ -51,6 +54,5 @@ However, depending on the type of media, we could also get different portrayals.
 ## Business community
 
 
-## Sports organizations/Sports owners
 
 # References
