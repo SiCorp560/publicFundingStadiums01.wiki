@@ -24,4 +24,6 @@ Giving the viewer the direct role of a city council member does highlight the go
 
 # Virtual Reality
 
+![Virtual Reality Headset]()
+
 The use of virtual reality should emphasize this story very well, as its very nature helps make a bigger impact on the consequences of the viewer's choice. Rather than simply reading an article or watching a documentary, the viewer receives firsthand experience on the subject. They will be able to listen to each of the lobbyists' words as if they were talking directly to them, make their decision as if they were actually in the room, and watch the people's reactions as if their decision had a true effect.
