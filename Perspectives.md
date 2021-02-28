@@ -1,6 +1,17 @@
 # A 360 degree View
 As a public issue, discussions surrounding the funding of public stadiums using public money inevitably involves various stakeholders. However, and even within the same group of stakeholders, there could be varying perspectives. We outline here several important stakeholders and their respective perspectives.
 
+## Politicians
+The politicians will be given emphasis and focus in this VR experience as the user of the VR takes on the role of a city council member in a decision making process of funding stadiums. The politicians represent a unique and important perspective since they are quite underrepresented in many of the discussions, but they are the top level decision makers who dictates whether stadiums get public money. We typically hear about the fans, the residents, the sports teams, and the economists fighting over whether publicly funded stadiums are a good idea, and politicians seem to hiding under the hood, and is swayed one way or the other. Well, that's not far from the truth. 
+
+Politicians sit right at the crossfire of different perspectives and at the centre of culture conflicts. When talking about this issue in the U.S. context, representative democracy underlies all decision making. This means that politicians are often forced to propose actions that help them with election chances and are popular with the voters. In addition, democracy means the inevitable conflict of different societal factions. In this issue, the politicians are under immense pressure from the private sports team to provide funding. Otherwise they would lose their cities' chance of being a major actor in the sports stage. An example is that when Seattle refused to pay for basketball stadium in the city, the sports team owner decided to move the team to Oklahoma City and renaming the team. The consequence of this kind of actions is likely to be a direct blow to the civic pride and the loss of an iconic representation of a community. 
+
+What fuels such threatening behaviour of the sports teams is the omnipresent corporate culture in American politics. The teams are driven purely by cost savings instead of 
+
+However, politicians face another cultural constraint if they choose to build the stadiums. Some time in history, we have become so accustomed to constant economic growth and rising standards of living that it seems to be an expectation the society should meet rather than a surprise holiday gift. To meet those expectations, politicians need to operate under a limited budget. Since stadiums are not worth their costs from an economic perspective, if stadiums were to be built, it would be difficult for politicians to convince the public that money are put into good use.
+
+In examining this special perspective in detail, we hope to present a VR experience that encompasses all other key perspectives. Below are more details on some of the other perspectives that we hope to present.
+
 ## Economists
 The economists are not directly affected by the issue, but they bring an important perspective to the table
 ### Local Economic Growth
@@ -32,12 +43,7 @@ Residents who live near the stadium but are not displaced might experience addit
 ### Sports Fans
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
 
-## Politicians
-The politicians will be given emphasis and focus in this VR experience as the user of the VR takes on the role of a city council member in a decision making process of funding stadiums. The politicians represent a unique and important perspective since they are quite underrepresented in many of the discussions, but they are the top level decision makers who dictates whether stadiums get public money. We typically hear about the fans, the residents, the sports teams, and the economists fighting over whether publicly funded stadiums are a good idea, and politicians seem to hiding under the hood, and is swayed one way or the other. Well, that's not far from the truth. 
 
-Politicians sit right at the crossfire of different perspectives and at the centre of culture conflicts. When talking about this issue in the U.S. context, representative democracy underlies all decision making. This means that politicians are often forced to propose actions that help them with election chances and are popular with the voters. In addition, democracy means the inevitable conflict of different societal factions. In this issue, the politicians are under immense pressure from the private sports team to provide funding. Otherwise they would lose their cities' chance of being a major actor in the sports stage. An example is that when Seattle refused to pay for basketball stadium in the city, the sports team owner decided to move the team to Oklahoma City and renaming the team. The consequence of this kind of actions is likely to be a direct blow to the civic pride and the loss of an iconic representation of a community. 
-
-However, politicians face another cultural constraint if they choose to build the stadiums. Some time in the history, we have become so accustomed to constant economic growth and the standard of living that it seems to be an expectation the society should meet rather than some surprising good news for everyone. 
 
 ## Media
 
