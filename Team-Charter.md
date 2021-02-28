@@ -22,7 +22,7 @@ We communicate on a zoom call when working on the project, therefore all the com
 5. *Who will function as leader, and how is leadership determined?*<br/>
 We have decided to employ a rotational leadership system, therefore we will as a group assign a leader to each task that we do.  
 6. *When will your team meet to accomplish the tasks set in class?*<br/>
-we plan to meet every saturday to complete the tasks set in class.
+we plan to meet every Saturday to complete the tasks set in class. Additionally to that, if necessary, we have decided to also meet on Sundays in order to proofread our work and finish any additional tasks
 
 # <h5> **Deliverables and Deadlines**
 Deliverable | Deadline
