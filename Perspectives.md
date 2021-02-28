@@ -96,3 +96,5 @@ Image: Fisher, F. (2020). Just Take My Money! Retrieved from https://www.tellerm
 Image: Tallent, A. (2017). Sports Fans' 5 Trashiest Behaviors. Retrieved from https://athlonsports.com/overtime/sports-fans-five-trashiest-behaviors
 
 Image: flaticon. (2016). Resident Free Icon. Retrieved from https://www.freepik.com/free-icon/resident_926437.htm
+
+Image: Emoji.co.uk (n.d.) Chart With Upwards Trend Emoji. Retrieved from https://www.emoji.co.uk/view/11933/
