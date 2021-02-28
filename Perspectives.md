@@ -55,6 +55,10 @@ However, depending on the type of media, we could also get different portrayals.
 Depending on the location of a small business, it might be impacted differently by stadium building. Those that are nearer could benefit from increased traffic to their location while those that are far away will see sales drawn away from them towards the stadium. Additionally, the small business community are also taxpayers and they might prefer private funding over public funding of the stadium so that their future tax bills are less likely to rise and their existing tax dollars are put into other more essential uses. 
 
 # References
-<sup>1</sup> https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
+Marty, J. (2012). Stadium postmortem: How a wealthy NFL owner got millions from taxpayers. Retrieved from https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
 
-<sup>2</sup> https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/
+BEF. (2019). The Economics of Sports Stadiums: Does public financing of sports stadiums create local economic growth, or just help billionaires improve their profit margin? Retrieved from https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/
+
+Manuzzi, A.J. (2019). Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't. Retrieved from https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
+
+Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? Managerial Finance, 42(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
