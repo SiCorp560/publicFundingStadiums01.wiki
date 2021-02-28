@@ -12,6 +12,12 @@ However, politicians face another cultural constraint if they choose to build th
 
 In examining this special perspective in detail, we hope to present a VR experience that encompasses all other key perspectives. Below are more details on some of the other perspectives that we hope to present.
 
+## Sports owners
+Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits" (BEF, 2019). Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough (BEF, 2019).
+
+### The economic argument
+The sports owners make an economic argument for stadium building, claiming that they will generate construction jobs in the process of building the stadium (Vox, 2018). In addition, they argue that the additional spending from ticket sales, hotels, parking, tourism would trickle into the local economy and help it grow (Vox, 2018).
+
 ## Economists
 The economists are not directly affected by the issue, but they bring an important perspective to the table
 ### Local Economic Growth
@@ -42,12 +48,6 @@ Residents who live near the stadium but are not displaced might experience addit
 
 ### Sports Fans
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents (Manuzzi, 2019). In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts (Manuzzi, 2019). If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
-
-## Sports owners
-Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits" (BEF, 2019). Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough (BEF, 2019).
-
-### The economic argument
-The sports owners make an economic argument for stadium building, claiming that they will generate construction jobs in the process of building the stadium (Vox, 2018). In addition, they argue that the additional spending from ticket sales, hotels, parking, tourism would trickle into the local economy and help it grow (Vox, 2018).
 
 ## Media
 The media has a heavy influence on people's thought processes. It could be utilized by the government and sports teams to steer the debate in the direction they prefer, but could also be a divisive force that makes the issue more controversial, causing decisions to be made with the thinnest margins. In other words, the media culture often requires a balance of perspective, but that could make the different sides of an issue equally unattractive to policy makers in terms of popularity (Douthat, 2013). 
