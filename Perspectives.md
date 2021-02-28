@@ -33,7 +33,7 @@ Residents who live near the stadium but are not displaced might experience addit
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
 
 ## Politicians
-The politicians will be given emphasis in this VR experience
+The politicians will be given emphasis in this VR experience as the user of the VR takes on the role of a city council member in a decision making process of funding stadiums. 
 
 ## Media
 
