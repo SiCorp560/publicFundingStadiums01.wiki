@@ -34,15 +34,15 @@ At one point, crowds of Reporters will enter the scene. Above the din, you can m
 
 ## Your Fellow Politicians
 
-Throughout the argumentation process, you may overhear the other city council members commenting on the spokespeople as they come and go. Some express sympathy for the Disgruntled Resident and the Feeble Baker, and agree with the Well-Educated Economist's (admittedly harsh) conclusions. Others openly discuss the Team Manager and
+Throughout the argumentation process, you may overhear the other city council members commenting on the spokespeople as they come and go. Some express sympathy for the Disgruntled Resident and the Feeble Baker, and agree with the Well-Educated Economist's (admittedly harsh) conclusions. Others openly discuss the Team Manager and the potential revenue, offhandedly mentioning how the success of the stadium would benefit themselves. One or two people may even directly talk to you, citing the effects of those benefits on _yourself_.
 
 # Ideation
 
 The story concept that we decided upon takes consideration of the [many perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) that arise from the issue of public funding for stadiums. Each group involved has their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
 
-The final decision to apply government subsidies towards a stadium typically lies within the jurisdiction of the city council. In reality, most councils tend to favor the wealthier members of society, who themselves support the stadium subsidies.[*](https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt) For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
+The final decision to apply government subsidies towards a stadium typically lies within the jurisdiction of the city council. In reality, most councils tend to favor the wealthier members of society, who themselves support the stadium subsidies (Manuzzi, 2019). For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
 
-The viewer starts out unbiased and likely does not retain any background information on the subject, but those facts will assuredly change once they listen to the arguments presented before them. There have been several real life cases where different parties have managed to completely sway a council in their favor. The most notable example of this would from back in 2012, when Minnesota Vikings owner Zygi Wilf singlehandedly lobbied for the successful construction of a stadium in Minneapolis. [*](https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/)
+The viewer starts out unbiased and likely does not retain any background information on the subject, but those facts will assuredly change once they listen to the arguments presented before them. There have been several real life cases where different parties have managed to completely sway a council in their favor. The most notable example of this would from back in 2012, when Minnesota Vikings owner Zygi Wilf singlehandedly lobbied for the successful construction of a stadium in Minneapolis (Marty, 2020).
 
 Naturally, the wealthy elites would not be the only group with the right to speak. Spokespeople from all groups involved in the stadium's construction will approach the viewer and explain their case, looking to sway them. The viewer will encounter such people as a well-educated economist interested in the monetary effects of the stadium, a disgruntled member of the lower class who wants to prevent the construction from displacing him, and even the jovial team manager of the city's sports team who has all to gain from the project. Each person should have a mixture of traits, so that the viewer should ideally never be attracted to one side solely on the spokesperson's personality.
 
@@ -58,4 +58,10 @@ The use of virtual reality should emphasize this story very well, as its very na
 
 # References
 
-f
+2017-2019 Charlotte City Council [Photograph], 2020, City of Charlotte (https://charlottenc.gov/CityClerk/Pages/CityCouncilInformation.aspx).
+
+Manuzzi, A.J. (2019, May 27). Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't. _The American Agora_. https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt.
+
+Marty, J. (2020, June 6). Stadium postmortem: How a wealthy NFL owner got millions from taxpayers. _MinnPost_. https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/.
+
+Virtual Reality Headset [Photograph], 2020, KMUW (https://www.kmuw.org/post/your-move-first-virtual-reality-headset-worth-buying).
