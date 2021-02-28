@@ -38,7 +38,7 @@ As seen above, there are 3 main stakeholders in the conflict: the team, the fans
 
 **Means**: Since the government's job is to make a decision, they will try to acquire as much information from both sides as possible. They will not make a decision until they believe there is sufficient information to do so. Their questions will be very direct, but thorough. They will comb through any evidence to make sure that nothing is being hidden from them. This will make them look slow, which is precisely what will allow for either the fans or the team to take over the power dynamics of a situation
 
-**Virtual Reality**: The government acts
+**Virtual Reality**: The government acts as the audience's way to receive and analyze information. Because the government is not advocating for a stance initially, they naturally become the listeners. However, the government still exerts the most power even though they aren't the focus because, at the end of the day, they are the ones making the decision to fund or not fund the stadium. This also places an enormous amount of pressure on them, as the decision will make will have consequences. The government's role in a VR experience is to show the audience all the possible outcomes and reveal the pros and cons of each. They are a somewhat trustworthy body to maintain objectivity, though it could change depending on which part of the experience the story is at. 
 
 
 
