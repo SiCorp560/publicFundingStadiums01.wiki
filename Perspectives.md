@@ -35,7 +35,7 @@ Economists also assess the issue from the perspective of government spendings vs
 Low income residents often are less represented in local elections as they have less power than their wealthy counterparts. Low income residents are more likely to be dependent on welfare and public services such as food stamps, public transportation, and rental assistance. The use of public money to fund a stadium can cause the local government to cut back spendings on those services and raise taxes, which would disproportionally negatively affect the well-being of the low income segment of the population.
 
 ### Relocated residents
-Sometimes residents need to be relocated to make space for the building of a public stadium. An example is the 2008 Beijing Olympics, during which 1.5 million civilians were displaced and their original housings demolished. This kind of relocation could be hard for residents emotionally. It would also mean that they had to adjust to a new environment and lose all the benefits they enjoyed while living at the original location.
+Sometimes residents need to be relocated to make space for the building of a public stadium. An example is the 2008 Beijing Olympics, during which 1.5 million civilians were displaced and their original housings demolished. This kind of relocation could be hard for residents emotionally. It would also mean that they had to adjust to a new environment and lose all the benefits they enjoyed while living at the original location. This could make them more inclined to oppose stadium building in general whether it be publicly or privately funded.
 
 ### Residents near stadium
 Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. 
@@ -51,8 +51,7 @@ The media has a heavy influence on people's thought processes. It could be utili
 
 However, depending on the type of media, we could also get different portrayals. For example, sports media might hype up on stadiums while disregarding other issues such as jobs and finances, as demonstrated by the lobbying campaign that resulted in the Vikings stadium n Minnesota. 
 
-## Business community
-
-
+## Small business community
+Depending on the location of a small business, it might be impacted differently by stadium building. Those that are nearer could benefit from increased traffic to their location while those that are far away will see sales drawn away from them towards the stadium. Additionally, the small business community are also taxpayers and they might prefer private funding over public funding of the stadium so that their future tax bills are less likely to rise and their existing tax dollars are put into other more essential uses. 
 
 # References
