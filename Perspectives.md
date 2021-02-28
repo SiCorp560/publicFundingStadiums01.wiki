@@ -85,7 +85,7 @@ Marty, J. (2012). "Stadium postmortem: How a wealthy NFL owner got millions from
 
 Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? _Managerial Finance, 42_(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
 
-Vox. (2018). _Why do taxpayers pay billions for football stadiums?_ [Video]. YouTube. https://www.youtube.com/watch?v=e22yH5hUQ_A
+Vox. (2018, February 3). _Why do taxpayers pay billions for football stadiums?_ [Video]. YouTube. https://www.youtube.com/watch?v=e22yH5hUQ_A
 
 Image: Kulkarni, J., & Kalidoss, D. (2018). Implementing 360-degree view of Insurance Customer - A Practitioner's Perspective. Retrieved from https://www.mindtree.com/blog/implementing-360-degree-view-insurance-customer-practitioners-perspective
 
