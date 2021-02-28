@@ -26,7 +26,7 @@ The sports owners make an economic argument for stadium building, claiming that 
 
 ## Economists
 The economists are not directly affected by the issue, but they bring an important perspective to the table
-### Local Economic Growth
+### Local Economic Growth <img width="100" src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/11933-chart-with-upwards-trend.png"/>
 The primary metric economists use to assess the issue is by evaluating whether public funding of stadium is good for the economy. From this perspective, stadium building does not provide enough economic growth. 
 
 _**Temporary Job Creation**_
