@@ -1,4 +1,4 @@
 # <h1> Elevator Pitch
-An open minded government official is giving a speech about the public financing of stadiums which is aimed at a crowd of various stakeholders involved in the process of building a stadium. We want the speech to provide as much objective information as possible and consider all the sides of the conflict. The person experiencing the story should ultimately feel like they have all the information required to make a weighted decision about whether to fund the stadium or not and accept the consequences.
+An open minded government official is giving a speech about the public financing of stadiums which is aimed at various stakeholders involved in the process of building a stadium. The speech should provide as much objective information as possible and consider all the sides of the conflict. The person experiencing the story should ultimately feel like they have all the information required to make a weighted decision about whether to fund the stadium or not and accept the consequences.
 
 
