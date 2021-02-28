@@ -66,7 +66,7 @@ Depending on the location of a small business, it might be impacted differently 
 # References
 BEF. (2019). "The Economics of Sports Stadiums: Does public financing of sports stadiums create local economic growth, or just help billionaires improve their profit margin?" Retrieved from https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/
 
-CNBC. (2018). _How NFL Teams Make Money_[Video]. YouTube. https://www.youtube.com/watch?v=-RUtxxMUDd8
+CNBC. (2018). _How NFL Teams Make Money_ [Video]. YouTube. https://www.youtube.com/watch?v=-RUtxxMUDd8
 
 Coleman, J. (2020). "The Struggle Against a Stadium's Construction Became a Battle for the Soul of Los Angeles." Retrieved from https://theappeal.org/sofi-stadium-gentrification-displacement-lennox-inglewood-tenants-union/
 
@@ -82,4 +82,4 @@ Marty, J. (2012). "Stadium postmortem: How a wealthy NFL owner got millions from
 
 Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? _Managerial Finance, 42_(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
 
-Vox. (2018). _Why do taxpayers pay billions for football stadiums?_[Video]. YouTube. https://www.youtube.com/watch?v=e22yH5hUQ_A
+Vox. (2018). _Why do taxpayers pay billions for football stadiums?_ [Video]. YouTube. https://www.youtube.com/watch?v=e22yH5hUQ_A
