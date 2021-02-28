@@ -10,6 +10,18 @@ The arguments are once again laid out in front of you. A colorful cast of people
 
 # The Spokespeople
 
+## The Team Manager
+
+A jovial and earnest man, the Team Manager owns the local sports team of X City. He encourages you to give your vote towards funding the stadium, as it will help the team's success. He points out the thousands of jobs that will be created during construction, and the revenue the stadium will produce for the city as a whole. It should be noted that the Team Manager's income is also expected to increase dramatically thanks to this revenue.
+
+## The Disgruntled Resident
+
+A somewhat snappy individual with an impoverished background, the Disgruntled Resident lives in the central area where the stadium is planned to be built. Completing this project will involve displacing him from his home, as well as hundreds of other residents just like him. He certainly won't accept that, and will vehemently argue against passing the vote. Although he likes sports himself, the Disgruntled Resident has a personal stake in this matter.
+
+## The Well-Educated Economist
+
+Boasting a high intellect and even higher ego, the Well-Educated Economist
+
 # Ideation
 
 The story concept that we decided upon takes consideration of the [many perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) that arise from the issue of public funding for stadiums. Each group involved has their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
@@ -22,9 +34,9 @@ Naturally, the wealthy elites would not be the only group with the right to spea
 
 At the very end, it is up to the viewer to make the final decision. Once the verdict is announced, they will get to see the consequences of their choice in a slideshow-type presentation. These results should never perfect, as several groups will find themselves worse off regardless of the outcome.
 
-Giving the viewer the direct role of a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue. The wealthy elites are the dominant culture in this scenario, and we wish to avoid focusing solely on them. At the same time, we also want to avoid tunneling on the perspective of the less fortunate. Rather than a dominant narrative or a counter-narrative, this story takes elements from both.
+# Our Goal
 
-# Virtual Reality
+Giving the viewer the direct role of a city council member does highlight the government's position in the process of publicly funding stadiums. However, the overall goal is to give the viewer insight into every perspective that makes up the issue. The wealthy elites are the dominant culture in this scenario, and we wish to avoid focusing solely on them. At the same time, we also want to avoid tunneling on the perspective of the less fortunate. Rather than a dominant narrative or a counter-narrative, this story takes elements from both.
 
 ![Virtual Reality Headset](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Oculus-Quest.jpg)
 
