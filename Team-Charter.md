@@ -49,3 +49,4 @@ There should be no conflicts in our team as we all have a similar understanding 
 
 # <h7> **Resources**
 the resources that the team will have to reference are articles, pictures, and academic research papers. 
+Team Brainstorming google document: https://docs.google.com/document/d/1Bj1g_8JvK9jpy86LUWgs-zT6kSz9CfdZR_sWvsIuz-Y/edit?usp=sharing
