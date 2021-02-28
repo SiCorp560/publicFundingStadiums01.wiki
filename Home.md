@@ -19,7 +19,7 @@ ____________________
 ***
 
 ### Collaboration
-#### [Project Diary](https://github.com/PublicStads/publicFundingStadiums01/wiki/Project-Diary)
+#### [Project Diary]()
 #### [Meeting Notes](https://github.com/PublicStads/publicFundingStadiums01/wiki/Meeting-Notes)
 #### [Group Charter](https://github.com/PublicStads/publicFundingStadiums01/wiki/Team-Charter)
 
