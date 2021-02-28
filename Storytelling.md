@@ -62,6 +62,6 @@ The use of virtual reality should emphasize this story very well, as its very na
 
 Manuzzi, A.J. (2019, May 27). _Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't_. The American Agora. https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
 
-Marty, J. (2020, June 6). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers_. MinnPost. https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
+Marty, J. (2012, June 6). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers_. MinnPost. https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
 
 (2020). [Virtual Reality Headset] [Photograph] _KMUW_. https://www.kmuw.org/post/your-move-first-virtual-reality-headset-worth-buying
