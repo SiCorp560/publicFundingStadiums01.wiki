@@ -92,3 +92,7 @@ Image: Kulkarni, J., & Kalidoss, D. (2018). Implementing 360-degree view of Insu
 Image: Zakariae B. (n.d.). Draw a Political Cartoon Caricature. Retrieved from https://www.freelancer.hk/contest/Draw-a-Political-Cartoon-Caricature-1444106-byentry-24502249?w=f&ngsw-bypass=
 
 Image: Fisher, F. (2020). Just Take My Money! Retrieved from https://www.tellermate.com/news-and-resources/just-take-my-money/
+
+Image: Tallent, A. (2017). Sports Fans' 5 Trashiest Behaviors. Retrieved from https://athlonsports.com/overtime/sports-fans-five-trashiest-behaviors
+
+Image: 
