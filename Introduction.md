@@ -18,3 +18,9 @@ There are many different perspectives to consider when approaching this topic. P
 ## Audiences
 
 When considering a public policy, it is always important to have all available pieces of information to develop an informed situation. On the topic of public funding for stadiums a large portion of urban residents will be effected in the form of increased tax burden. Thus, this project hopes to help those residents access all information in a quick and easily accessible format.
+
+
+***
+
+Image:
+Gong, K. (2020)."Palace preview: Rams marvel at 1st trip to new SoFi Stadium." Retrieved from [https://apnews.com/article/41964b2b7d47c2d99589d8363f74dfd4](https://apnews.com/article/41964b2b7d47c2d99589d8363f74dfd4)
