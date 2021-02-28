@@ -37,7 +37,7 @@ Staging post 4 final version | May 11<sup>th</sup><br/>
 1. *What are your expectations for attendance and timeliness to team meetings?*<br/>
 Everyone in the group is expected to attend the weekly team meeting and complete the work assigned.
 2. *How will you manage a team member not attending a meeting or coming late to a meeting?*<br/>
-We will attempt to contact the team member that did not attend a meeting and let them know the work that they should complete.
+We will attempt to contact the team member that did not attend a meeting and let them know what work that they should complete.
 3. *How will you manage late work?*<br/>
 If the group member does not complete their work in time, the rest of the team will try to contact them in order to find out the origin of the problem and see if we can improve scheduling.
 4. *How will you ensure that poor quality work is not turned in by your team?*<br/>
