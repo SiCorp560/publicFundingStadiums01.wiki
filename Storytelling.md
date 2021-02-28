@@ -4,9 +4,9 @@
 
 X City has recently been offered a generous government subsidy in order to construct a sports stadium. If the stadium were to be built, it could act as a major source of income, not to mention beneficial to the popular local sports team. On the other hand, there are several groups that could be directly harmed by the execution of this project, and the expected results of the project itself may not be what they seem.
 
-The X City council has met to discuss the subsidy, yet they so far have not come to a clear decision. Both sides make compelling arguments and are desperately pushing for a verdict that benefits them. As it stands, the number of votes on the project are evenly split. The decision now lies in your hands, as you are the only city council member who hasn't given their vote.
+The X City council has met to discuss the subsidy, yet they so far have not come to a clear decision. Both sides make compelling arguments and are desperately pushing for a verdict that benefits them. As it stands, the votes on the project are evenly split. The decision now lies in your hands, as you are the only city council member who hasn't given their vote.
 
-The arguments are once again laid out in front of you. A colorful cast of people take their turns addressing you, each with their own agenda. By the time the final spokesperson steps down, the tension in the room is palpable enough to be cut with a knife. Everyone has their eyes on you, awaiting your verdict. Your decision will affect the entire city, and not everyone will be satisfied with the outcome. Will you choose to accept the subsidy and construct the stadium, or reject it?
+The arguments are once again laid out in front of you. A colorful cast of people takes their turns addressing you, each with their own agenda. By the time the final spokesperson steps down, the tension in the room is palpable enough to be cut with a knife. Everyone has their eyes on you, awaiting your verdict. Your decision will affect the entire city, and not everyone will be satisfied with the outcome. Will you choose to accept the subsidy and construct the stadium, or reject it?
 
 # The Spokespeople
 
@@ -30,7 +30,7 @@ A kind grandmother with a saddened smile, the Feeble Baker implores you to vote 
 
 ## The Reporters
 
-At one point, crowds of Reporters will enter the scene. Above the din, you can make out two distinct camps of interviewers. One side is more sports-oriented, and asks questions that are geared towards the stadium's construction. The other side, which is more focused on general controversies, demands your response on whether you are aware of the consequences that the stadium could bring. By the time everyone is ushered out and peace is restored, your opinion will likely change thanks to the Reporters.
+At one point, crowds of Reporters will enter the scene. Above the din, you can make out two distinct camps of interviewers. One side is more sports-oriented and asks questions that are geared towards the stadium's construction. The other side, which is more focused on general controversies, demands your response on whether you are aware of the consequences that the stadium could bring. By the time everyone is ushered out and peace is restored, your opinion will likely change thanks to the Reporters.
 
 ## Your Fellow Politicians
 
@@ -42,9 +42,9 @@ The story concept that we decided upon takes consideration of the [many perspect
 
 The final decision to apply government subsidies towards a stadium typically lies within the jurisdiction of the city council. In reality, most councils tend to favor the wealthier members of society, who themselves support the stadium subsidies (Manuzzi, 2019). For the sake of the viewer's experience, however, we will instead place them in the shoes of an unbiased council member.
 
-The viewer starts out unbiased and likely does not retain any background information on the subject, but those facts will assuredly change once they listen to the arguments presented before them. There have been several real life cases where different parties have managed to completely sway a council in their favor. The most notable example of this would from back in 2012, when Minnesota Vikings owner Zygi Wilf singlehandedly lobbied for the successful construction of a stadium in Minneapolis (Marty, 2020).
+The viewer starts out unbiased and likely does not retain any background information on the subject, but those facts will assuredly change once they listen to the arguments presented before them. There have been several real-life cases where different parties have managed to completely sway a council in their favor. The most notable example of this would from back in 2012 when Minnesota Vikings owner Zygi Wilf singlehandedly lobbied for the successful construction of a stadium in Minneapolis (Marty, 2020).
 
-Naturally, the wealthy elites would not be the only group with the right to speak. Spokespeople from all groups involved in the stadium's construction will approach the viewer and explain their case, looking to sway them. The viewer will encounter such people as a well-educated economist interested in the monetary effects of the stadium, a disgruntled member of the lower class who wants to prevent the construction from displacing him, and even the jovial team manager of the city's sports team who has all to gain from the project. Each person should have a mixture of traits, so that the viewer should ideally never be attracted to one side solely on the spokesperson's personality.
+Naturally, the wealthy elites would not be the only group with the right to speak. Spokespeople from all groups involved in the stadium's construction will approach the viewer and explain their case, looking to sway them. The viewer will encounter such people as a well-educated economist interested in the monetary effects of the stadium, a disgruntled member of the lower class who wants to prevent the construction from displacing him, and even the jovial team manager of the city's sports team who has all to gain from the project. Each person should have a mixture of traits so that the viewer should ideally never be attracted to one side solely on the spokesperson's personality.
 
 At the very end, it is up to the viewer to make the final decision. Once the verdict is announced, they will get to see the consequences of their choice in a slideshow-type presentation. These results should never perfect, as several groups will find themselves worse off regardless of the outcome.
 
