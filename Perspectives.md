@@ -56,4 +56,5 @@ Depending on the location of a small business, it might be impacted differently 
 
 # References
 <sup>1</sup> https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
+
 <sup>2</sup> https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/
