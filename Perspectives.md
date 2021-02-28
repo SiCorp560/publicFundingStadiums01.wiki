@@ -81,7 +81,7 @@ Kuriloff, A., & Preston, D. (2012). _In Stadium Building Spree, U.S. Taxpayers L
 
 Manuzzi, A.J. (2019, May 27). _Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't._ Retrieved from https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
 
-Marty, J. (2012). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers._ Retrieved from https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
+Marty, J. (2012, June 6). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers._ Retrieved from https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
 
 Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? _Managerial Finance, 42_(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
 
