@@ -58,10 +58,10 @@ The use of virtual reality should emphasize this story very well, as its very na
 
 # References
 
-2017-2019 Charlotte City Council [Photograph], 2020, City of Charlotte (https://charlottenc.gov/CityClerk/Pages/CityCouncilInformation.aspx).
+(2020). [2017-2019 Charlotte City Council] [Photograph] _City of Charlotte_. https://charlottenc.gov/CityClerk/Pages/CityCouncilInformation.aspx
 
-Manuzzi, A.J. (2019, May 27). Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't. _The American Agora_. https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt.
+Manuzzi, A.J. (2019, May 27). _Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't_. The American Agora. https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
 
-Marty, J. (2020, June 6). Stadium postmortem: How a wealthy NFL owner got millions from taxpayers. _MinnPost_. https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/.
+Marty, J. (2020, June 6). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers_. MinnPost. https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
 
-Virtual Reality Headset [Photograph], 2020, KMUW (https://www.kmuw.org/post/your-move-first-virtual-reality-headset-worth-buying).
+(2020). [Virtual Reality Headset] [Photograph] _KMUW_. https://www.kmuw.org/post/your-move-first-virtual-reality-headset-worth-buying
