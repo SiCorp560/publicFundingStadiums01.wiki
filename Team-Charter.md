@@ -9,7 +9,7 @@ Mark Vorobyev | Research, Communication, Writing | Create a coherent and interes
 Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Make the presentation and do some research on the last two parts of staging post
 Clement Ou |tbd| tbd
 Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
-Jacky He | Research, Coding, Typing | Work on understanding the various perspectives of the presented issue
+Jacky He | Research, Coding, Typing | Work on understanding and accurately presenting the various perspectives of the presented issue
 # <h4> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.  
