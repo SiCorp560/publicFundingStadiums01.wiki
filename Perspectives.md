@@ -18,13 +18,13 @@ The economists are not directly affected by the issue, but they bring an importa
 The primary metric economists use to assess the issue is by evaluating whether public funding of stadium is good for the economy. From this perspective, stadium building does not provide enough economic growth. 
 
 _**Temporary Job Creation**_
-Although the stadium building process creates some construction jobs, they are only temporary for the building process. 
+Although the stadium building process creates some construction jobs, they are only temporary for the building process (Manuzzi, 2019).
 
 _**Reallocation of Local Spending**_
-Some might argue that stadiums encourages more spending and benefits the economy near the stadium. While this is true, local residents are simply spending the money at the stadium that they usually would usually spend at somewhere else within the economy. Therefore, there is not an inflow of money into the economy. 
+Some might argue that stadiums encourages more spending and benefits the economy near the stadium. While this is true, local residents are simply spending the money at the stadium that they usually would usually spend at somewhere else within the economy. Therefore, there is not an inflow of money into the economy (Manuzzi, 2019)
 
 _**Net loss of Money within the Local Economy**_
-Stadiums act as substitutes to alternate entertainment options. They themselves do not boost the entertainment sector of the economy. In addition, stadiums are often quite crowded and fuel congestions in light of big events, which could repel tourists and residents to visit other places, causing loss of economic activities near the stadium. Furthermore, money are transferred into wages for players in the stadium who usually are not from the local area, causing a net loss of money in the local economy.
+Stadiums act as substitutes to alternate entertainment options (Potter, 2016). They themselves do not boost the entertainment sector of the economy. In addition, stadiums are often quite crowded and fuel congestions in light of big events, which could repel tourists and residents to visit other places, causing loss of economic activities near the stadium (Potter, 2016). Furthermore, money are transferred into wages for players in the stadium who usually are not from the local area, causing a net loss of money in the local economy (Potter, 2016).
 
 
 ### Government Spending
@@ -35,10 +35,10 @@ Economists also assess the issue from the perspective of government spendings vs
 Low income residents often are less represented in local elections as they have less power than their wealthy counterparts. Low income residents are more likely to be dependent on welfare and public services such as food stamps, public transportation, and rental assistance. The use of public money to fund a stadium can cause the local government to cut back spendings on those services and raise taxes, which would disproportionately negatively affect the well-being of the low income segment of the population. As a result, survey results of residents' attitude toward a new stadium in Phoenix, Arizona found that minority and lower income residents tended to have a more negative view of the new stadium (Collins & Grineski, 2007)
 
 ### Relocated residents
-Sometimes residents need to be relocated to make space for the building of a public stadium. An example is the 2008 Beijing Olympics, during which 1.5 million civilians were displaced and their original housings demolished. This kind of relocation could be hard for residents emotionally. It would also mean that they had to adjust to a new environment and lose all the benefits they enjoyed while living at the original location. This could make them more inclined to oppose stadium building in general whether it be publicly or privately funded.
+Sometimes residents need to be relocated to make space for the building of a public stadium. An example is the 2008 Beijing Olympics, during which 1.5 million civilians were displaced and their original housings demolished (Potter 2016). This kind of relocation could be hard for residents emotionally. It would also mean that they had to adjust to a new environment and lose all the benefits they enjoyed while living at the original location. This could make them more inclined to oppose stadium building in general whether it be publicly or privately funded.
 
 ### Residents near stadium
-Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. 
+Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. On a more serious note, gentrification in cities could be accelerated by stadium building, as previously housings near the area experience a rise in their values (Coleman, 2020). This could give unequal benefits across demographics and income levels, specifically benefiting the privileged and harming the poor. This perspective is motivated by our culture value of equality and fairness. 
 
 ### Sports Fans
 If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
@@ -65,4 +65,6 @@ Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have econo
 
 Kuriloff, A., & Preston, D. (2012). In Stadium Building Spree, U.S. Taxpayers Lose $4 Billion. Retrieved from https://www.bloomberg.com/news/articles/2012-09-05/in-stadium-building-spree-u-s-taxpayers-lose-4-billion
 
-Collins, T.W., & Grineski, S.E. (2007), "Unequal impacts of downtown redevelopment: the case of stadium building in Phoenix, Arizona", _Journal of Poverty, 11_(1), pp. 23-54 .
+Collins, T.W., & Grineski, S.E. (2007). "Unequal impacts of downtown redevelopment: the case of stadium building in Phoenix, Arizona", _Journal of Poverty, 11_(1), pp. 23-54 .
+
+Coleman, J. (2020). The Struggle Against a Stadium's Construction Became a Battle for the Soul of Los Angeles. Retrieved from https://theappeal.org/sofi-stadium-gentrification-displacement-lennox-inglewood-tenants-union/
