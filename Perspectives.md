@@ -13,7 +13,8 @@ However, politicians face another cultural constraint if they choose to build th
 In examining this special perspective in detail, we hope to present a VR experience that encompasses all other key perspectives. Below are more details on some of the other perspectives that we hope to present.
 
 ## Sports owners
-Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits" (BEF, 2019). Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough (BEF, 2019).
+### Money & Profit
+Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. NFL Teams get a large percentage of their revenue from ticket sales and stadium attendance (CNBC, 2018). Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits" (BEF, 2019).  Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough (BEF, 2019).
 
 ### The economic argument
 The sports owners make an economic argument for stadium building, claiming that they will generate construction jobs in the process of building the stadium (Vox, 2018). In addition, they argue that the additional spending from ticket sales, hotels, parking, tourism would trickle into the local economy and help it grow (Vox, 2018).
@@ -75,3 +76,5 @@ Coleman, J. (2020). The Struggle Against a Stadium's Construction Became a Battl
 Douthat, R. (2013). Balance and Bias. Retrieved from https://www.nytimes.com/2013/04/14/opinion/sunday/douthat-media-balance-and-bias.html
 
 Vox. (2018). Why do taxpayers pay billions for football stadiums? Retrieved from https://www.youtube.com/watch?v=e22yH5hUQ_A
+
+CNBC. (2018). How NFL Teams Make Money. Retrieved from https://www.youtube.com/watch?v=-RUtxxMUDd8
