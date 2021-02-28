@@ -8,6 +8,8 @@ The X City council has met to discuss the subsidy, yet they so far have not come
 
 The arguments are once again laid out in front of you. A colorful cast of people take their turns addressing you, each with their own agenda. By the time the final spokesperson steps down, the tension in the room is palpable enough to be cut with a knife. Everyone has their eyes on you, awaiting your verdict. Your decision will affect the entire city, and not everyone will be satisfied with the outcome. Will you choose to accept the subsidy and construct the stadium, or reject it?
 
+# The Spokespeople
+
 # Ideation
 
 The story concept that we decided upon takes consideration of the [many perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) that arise from the issue of public funding for stadiums. Each group involved has their own beliefs and valid reasoning behind their arguments. We didn't want to place any dominant viewpoint on a pedestal above the others, so we ultimately settled for an unbiased point of view.
