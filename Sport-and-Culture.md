@@ -47,7 +47,9 @@ Tornoe, Rob. (2017). Jackpot! Las Vegas Raiders Shake Down Tax Payers For $750 M
 
 Mercury News. (2016). Oakland has millions of reasons not to fund new Raiders stadium. Retrieved from https://www.mercurynews.com/2016/01/08/oakland-has-millions-of-reasons-not-to-fund-new-raiders-stadium/
 
-Akers, Mike (2020). County dips into reserve fund to make Allegiant Stadium bond payment. Retrieved from https://www.reviewjournal.com/business/stadium/county-dips-into-reserve-fund-to-make-allegiant-stadium-bond-payment-2190850/
+Akers, Mike. (2020). County dips into reserve fund to make Allegiant Stadium bond payment. Retrieved from https://www.reviewjournal.com/business/stadium/county-dips-into-reserve-fund-to-make-allegiant-stadium-bond-payment-2190850/
+
+Richards, Rochelle. (2020). Twitter reacts to debut of Allegiant Stadium. Retrieved from https://www.reviewjournal.com/sports/raiders/twitter-reacts-to-debut-of-allegiant-stadium-2126854/
 
 
 
