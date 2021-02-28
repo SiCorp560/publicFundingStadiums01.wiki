@@ -61,4 +61,4 @@ BEF. (2019). The Economics of Sports Stadiums: Does public financing of sports s
 
 Manuzzi, A.J. (2019). Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't. Retrieved from https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
 
-Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? Managerial Finance, 42(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
+Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? _Managerial Finance, 42_(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
