@@ -77,11 +77,11 @@ Collins, T.W., & Grineski, S.E. (2007). Unequal impacts of downtown redevelopmen
 
 Douthat, R. (2013). "Balance and Bias." Retrieved from https://www.nytimes.com/2013/04/14/opinion/sunday/douthat-media-balance-and-bias.html
 
-Kuriloff, A., & Preston, D. (2012). "In Stadium Building Spree, U.S. Taxpayers Lose $4 Billion." Retrieved from https://www.bloomberg.com/news/articles/2012-09-05/in-stadium-building-spree-u-s-taxpayers-lose-4-billion
+Kuriloff, A., & Preston, D. (2012). _In Stadium Building Spree, U.S. Taxpayers Lose $4 Billion._ Retrieved from https://www.bloomberg.com/news/articles/2012-09-05/in-stadium-building-spree-u-s-taxpayers-lose-4-billion
 
-Manuzzi, A.J. (2019). "Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't." Retrieved from https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
+Manuzzi, A.J. (2019, May 27). _Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't._ Retrieved from https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt
 
-Marty, J. (2012). "Stadium postmortem: How a wealthy NFL owner got millions from taxpayers." Retrieved from https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
+Marty, J. (2012). _Stadium postmortem: How a wealthy NFL owner got millions from taxpayers._ Retrieved from https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/
 
 Potter, J. M. (2016). Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? _Managerial Finance, 42_(9), 879-884. doi:http://dx.doi.org/10.1108/MF-03-2016-0075
 
