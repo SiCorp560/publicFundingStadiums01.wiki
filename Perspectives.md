@@ -30,7 +30,7 @@ Sometimes residents need to be relocated to make space for the building of a pub
 Residents who live near the stadium but are not displaced might experience additional inconvenience related to pollution and noise during construction. Even after the construction, some residents might experience higher noise levels and more traffic congestions during events. This is not the ideal scenario for a culture that values privacy, convenience and individual spaces like the U.S. However, for residents who enjoy the lively scenes at the stadium, it could be a positive experience for them. 
 
 ### Sports Fans
-From the perspective of sports fan, a public stadium is 
+If you are sports fan, you might be more than willing to pay the government to subsidize stadium building. In addition, it is often in our cultures and values to be proud of one's own community. Losing the stadium often means losing a team, endangering the civic pride many residents. In this sense, not only do stadiums offer entertainment, they are also a tool for elevating the status of a city. As an example, many would feel Indianapolis has lost one of its major attractions if it lost the Pacers and the Colts. If stadiums were funded using private money, the average citizen does not have much power in ensuring that stadiums are constructed in their cities. For those reasons, many residents could still support the building, maintenance and expansion of publicly funded stadiums. 
 
 ## Politicians
 
