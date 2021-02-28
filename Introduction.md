@@ -1,4 +1,8 @@
-# Fraudulent Funding?![](https://storage.googleapis.com/afs-prod/media/d7883321f7b44a6ea8707cc85dc06f89/3000.jpeg)
+# Fraudulent Funding?
+
+***
+
+![](https://storage.googleapis.com/afs-prod/media/d7883321f7b44a6ea8707cc85dc06f89/3000.jpeg)
 ## The Brief
 
 Public funding for stadiums is a contentious topic that has potentially wide-reaching impacts on a large amount of people worldwide.
