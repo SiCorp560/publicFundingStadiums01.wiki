@@ -7,7 +7,7 @@ Name | Strengths | Goals for project
 ------------ | ------------- | -------------
 Mark Vorobyev | Research, Communication, Writing | Create a coherent and interesting presentation of the project 
 Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Make the presentation and do some research on the last two parts of staging post
-Clement Ou |tbd| tbd
+Clement Ou | Coding, Typing | Helping set up wiki, contributing writing
 Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
 Jacky He | Research, Coding, Typing | Work on understanding and accurately presenting the various perspectives of the presented issue
 # <h4> **Communication Norms**
