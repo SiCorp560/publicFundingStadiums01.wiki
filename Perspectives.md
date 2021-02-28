@@ -90,3 +90,5 @@ Vox. (2018). _Why do taxpayers pay billions for football stadiums?_ [Video]. You
 Image: Kulkarni, J., & Kalidoss, D. (2018). Implementing 360-degree view of Insurance Customer - A Practitioner's Perspective. Retrieved from https://www.mindtree.com/blog/implementing-360-degree-view-insurance-customer-practitioners-perspective
 
 Image: Zakariae B. (n.d.). Draw a Political Cartoon Caricature. Retrieved from https://www.freelancer.hk/contest/Draw-a-Political-Cartoon-Caricature-1444106-byentry-24502249?w=f&ngsw-bypass=
+
+Image: Fisher, F. (2020). Just Take My Money! Retrieved from https://www.tellermate.com/news-and-resources/just-take-my-money/
