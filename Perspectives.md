@@ -1,5 +1,7 @@
 # A 360 degree View
-<img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/360-degree-view-of-Insurance-mindtree.jpg">
+<p align="center">
+  <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/360-degree-view-of-Insurance-mindtree.jpg" />
+</p>
 As a public issue, discussions surrounding the funding of public stadiums using public money inevitably involves various stakeholders. However, and even within the same group of stakeholders, there could be varying perspectives. Our VR experience will highlight the political perspective while bringing out all other key perspectives surrounding the issue. 
 
 ## Politicians
