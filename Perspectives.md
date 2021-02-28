@@ -1,7 +1,11 @@
 # A 360 degree View
 <img align="left" src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/360-degree-view-of-Insurance-mindtree.jpg">
 As a public issue, discussions surrounding the funding of public stadiums using public money inevitably involves various stakeholders. However, and even within the same group of stakeholders, there could be varying perspectives. Our VR experience will highlight the political perspective while bringing out all other key perspectives surrounding the issue. 
-<div></div>
+
+
+
+
+
 ## Politicians
 The politicians will be given emphasis and focus in this VR experience as the user of the VR takes on the role of a city council member in a decision making process of funding stadiums. The politicians represent a unique and important perspective since they are quite underrepresented in many of the discussions, but they are the top level decision makers who dictates whether stadiums get public money. We typically hear about the fans, the residents, the sports teams, and the economists fighting over whether publicly funded stadiums are a good idea, and politicians seem to hiding under the hood, and is swayed one way or the other. Well, that's not far from the truth. 
 
