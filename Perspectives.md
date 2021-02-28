@@ -19,6 +19,7 @@ In examining this special perspective in detail, we hope to present a VR experie
 
 ## Sports owners
 ### Money & Profit
+<img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/money.jpg" width=150 align="right"/>
 Sports team owners fundamentally operate under a corporate mindset, with making money being their key objectives. This means that despite their enormous fortunes, they would fight tooth and nail to save as much cost and generate as much profit as possible. NFL Teams get a large percentage of their revenue from ticket sales and stadium attendance (CNBC, 2018). Since much of the revenue sports stadium generate do not go back to the community and a large share goes to sports owners, the strategy of publicly funding the stadiums has been termed "socializing the costs and privatizing the profits" (BEF, 2019).  Furthermore, sports owners can use their existing fortunes to lobby the government for greater political power in general, paving the way for future demands. The behaviour of those sports owners are perfectly allowed and are in some sense expected in a capitalist environment, not to mention that they could get substantial public support if they could influence the media and the government well enough (BEF, 2019).
 
 ### The economic argument
