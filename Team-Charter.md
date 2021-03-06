@@ -50,3 +50,15 @@ There should be no conflicts in our team as we all have a similar understanding 
 # <h7> **Resources**
 the resources that the team will have to reference are articles, pictures, and academic research papers. 
 Team Brainstorming google document: https://docs.google.com/document/d/1Bj1g_8JvK9jpy86LUWgs-zT6kSz9CfdZR_sWvsIuz-Y/edit?usp=sharing
+
+# <h8> **When is everyone free?**
+# <h9> **Communication Amendment**
+* Messages on discord have to be acknowledged with a reaction or replied to. That way we know if someone has seen the message. Even if the message doesn’t affect you please react to it so that we know you have seen it. 
+* Please only use discord to talk with members about the project
+* We will pin links to the github, this document, and our zoom on the main channel
+
+# <h10> **Roles for Staging Post #2**
+* Simon -> Storyboard Idea #1
+* Mark & Clement -> Storyboard Idea #2
+* Jacky & Bhargav -> Storyboard Idea #3
+
