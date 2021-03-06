@@ -4,3 +4,5 @@ In the first brainstorming session during a break-out room activity in class, we
 On Saturday we have created a zoom call as a team and each took a part of the staging post 1. We inputted most of the information into the first version of the staging post and collaborated as a group in order to ensure a good quality of work. We were able to finish a majority of the Sport and Culture, Perspectives, and Storytelling pages.
 # <h2> Meeting 3 - Sunday meeting with a focus on finalizing Staging post 1 on 02/28/2021
 During this meeting, we have completed all the outstanding tasks and worked thoroughly as a group in order to proofread and edit all our work. We finished the team charter and double-checked every page for both accuracy and depth. We flushed out the elevator pitch and finalized it to 75 words.
+# <h3> Meeting 4 - receiving feedback and planning for stage post 2 on Thursday 03/06/2021
+# <h4> Meeting 5- brainstorming various ways to tell the story
