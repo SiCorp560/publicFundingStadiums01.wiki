@@ -52,6 +52,14 @@ the resources that the team will have to reference are articles, pictures, and a
 Team Brainstorming google document: https://docs.google.com/document/d/1Bj1g_8JvK9jpy86LUWgs-zT6kSz9CfdZR_sWvsIuz-Y/edit?usp=sharing
 
 # <h8> **When is everyone free?**
+Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | ------------ | ------------
+Mark Vorobyev | After 4:00pm | Not free | After 4:00pm | Not free | After 4:00pm | All day | 5:00pm - 7:00pm
+Bhargav Hadya | After 4:00pm (Midterm on March 15) | After 1:40pm | After 4:30pm | Not free (Midterm on March 11 and March 4) | After 4:30pm (Midterm on March 5) | All day (not March 6 and March 27) | After 5:00pm
+Clement Ou | | | | | | |
+Simon Corpuz | 10:00am - 1:00pm, after 7:00pm | After 6:00pm | 10:00am - 1:00pm, 4:00pm - 6:00pm (Midterms on March 10) | After 7:00pm (Midterms on March 11) | 2:00pm - 5:00pm, after 7:00pm | All day | Not 4:00pm - 5:00pm
+Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, before 7:00pm (Midterm on March 10) | Not free | After 2:00pm | All day | All day
+
 # <h9> **Communication Amendment**
 * Messages on discord have to be acknowledged with a reaction or replied to. That way we know if someone has seen the message. Even if the message doesn’t affect you please react to it so that we know you have seen it. 
 * Please only use discord to talk with members about the project
