@@ -66,7 +66,9 @@ Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, befo
 * We will pin links to the github, this document, and our zoom on the main channel
 
 # <h10> **Roles for Staging Post #2**
-* Simon -> Storyboard Idea #1
-* Mark & Clement -> Storyboard Idea #2
-* Jacky & Bhargav -> Storyboard Idea #3
+* Simon -> Scene 1 storyboarding
+* Jacky -> Scene 2 storyboarding
+* Mark  -> Scene 3 storyboarding
+* Bhargav -> Scene 4 storyboarding
+* Clement -> Scene 5 storyboarding
 
