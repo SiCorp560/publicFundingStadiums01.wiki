@@ -56,7 +56,7 @@ Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | ------------ | ------------
 Mark Vorobyev | After 4:00pm | Not free | After 4:00pm | Not free | After 4:00pm | All day | 5:00pm - 7:00pm
 Bhargav Hadya | After 4:00pm (Midterm on March 15) | After 1:40pm | After 4:30pm | Not free (Midterm on March 11 and March 4) | After 4:30pm (Midterm on March 5) | All day (not March 6 and March 27) | After 5:00pm
-Clement Ou | | | | | | |
+Clement Ou | After 4:30 pm | After 4:00 pm | After 4:30 pm | After 4:00 pm | After 4:30 pm | 2:00pm - 5:00pm | All day
 Simon Corpuz | 10:00am - 1:00pm, after 7:00pm | After 6:00pm | 10:00am - 1:00pm, 4:00pm - 6:00pm (Midterms on March 10) | After 7:00pm (Midterms on March 11) | 2:00pm - 5:00pm, after 7:00pm | All day | Not 4:00pm - 5:00pm
 Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, before 7:00pm (Midterm on March 10) | Not free | After 2:00pm | All day | All day
 
