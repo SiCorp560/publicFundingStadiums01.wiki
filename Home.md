@@ -15,7 +15,7 @@ ____________________
 #### [Treatment/Storyboard](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard)
 #### Design Process
 #### Pre-visualisations and Prototypes
-#### Audience Testing and Feedback
+#### Feedback and Audience Testing
 
 ***
 
