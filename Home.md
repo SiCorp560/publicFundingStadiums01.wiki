@@ -12,7 +12,7 @@ ____________________
 ### Storytelling
 #### [Ideation](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
 #### [Elevator Pitch](https://github.com/PublicStads/publicFundingStadiums01/wiki/Elevator-Pitch)
-#### [Storyboard](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard)
+#### [Treatment/Storyboard](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard)
 #### Design Process
 #### Pre-visualisations and Prototypes
 #### Audience Testing and Feedback
