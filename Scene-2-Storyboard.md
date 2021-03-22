@@ -32,12 +32,28 @@ At the start of scene 2, the users can now choose which character they want to b
 ## Team Manager (T)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
+1 | Bertrand: “I think we should expect them to push us harder on how this isn’t going to be good for the economy” | |
+2 | User has two choices: <br/>&nbsp;&nbsp; (A) Show optimism about public funding <br/>&nbsp;&nbsp; (B) Be more cautious | |
+3 | If (A) selected, go to (T1) <br/> If (B) selected, go to (T2)
 ### Team Manager Choice 1 (T1)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
+1 | Georg: “They certainly are going to, but XCity isn’t a well known city, so I think having a stadium helps them a lot with their reputation. At the end of the day, I don’t think we can bear the cost of building a stadium, and if they don’t agree, we would have to go to some other place like LA.” | |
+2 | Alan “Yes, our team has seen lower than expected value appreciation in the recent years. The pandemic has been especially excruciating, and we need to spend our money elsewhere in hiring, marketing, and operations.” | |
+3 | Georg: “Ahum, we can bring this up as an argument. They always make the case that we’re those billionaires that can just fund the stadium ourselves, but they don’t understand that this sports team is a separate business from our personal fortunes. It’s about building the business and getting our return on investment. And this sports team business will likely be operating at a net loss if we choose to fund the stadium ourselves.” | |
+4 | Alonzo: “Hmm, but on the flip side, haven’t we all got investments in real estate in XCity? The land here is much cheaper than those elsewhere probably due to the city’s quiet nature, but when we invested here, we all thought that XCity is going to have great potential growth in the future because its growing manufacturing and tech industry has been drawing more people from around the world. If we go for private money to keep the stadium here, then we could possibly make up our losses and earn a net profit by the dramatic real estate appreciation due to the stadium and also the existing economic trend. I mean the currently inexpensive land here plays in our favour. Plus, using our own money would give us a good image among the residents here and that could drive up our demand.” | |
+5 | Bertrand: “That’s true… Well I mean, ideally they need to pay for it, and we get even better profit. I don’t think the residents are going to change opinions about us whether it’s private or public funding. There are people who totally hate us and they’re not going anywhere. It’s the politicians that need to worry about their reputations.” | |
+6 | Bell: rings, transition to (E) | |
 ### Team Manager Choice 2 (T2)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
+1 | Georg: “Yes, they will. I think we should be more cautious about asking for public funding. This isn’t the old days. Now people have entire economics papers written about this sort of stuff. We will go down as the villains in the story if we ask for too much public funding.” | |
+2 | Bertrand: “Oh who cares what people think about us! We’re here to make money. What’s that song called again? It's by Taylor Swift. Anyway, haters are gonna hate. So we should just shake it off and advocate for what’s in our interest. Where does our current financial situation stand, Alan?” | |
+3 | Alan: “Well, it’s not looking good. We’re $80 million in debt as of last month due to the pandemic last year. And our valuation hasn’t grown as much as we expected before 2020. However, overall, we’re still doing better than other teams in the country since we're a relatively new team.” | |
+4 | Bertrand: “So in other words, the prospect of making a profit is really slim if we don’t get public funding to subsidize part of the cost.” | |
+5 | Georg: “Well, part of the key to success in our business should be focused on relationships with our customers. If we exhibit goodwill and do charitable work, then the community will in turn reward us with higher demand and passion for our team. I think that with a pandemic and racial reckoning going on, the last thing the public wants is another goblin to steal their tax dollars. Funding the stadium mostly with private money will help us in the long run and is a demonstration of our goodwill.” | |
+6 | Bertrand: “Oh give me a break, people’s opinions can change in a flash. We have a good relationship with the manager of XCity Sports News, so we can contact him to give some positive portrayal of the city council and try to convince people that the city funding the stadium would be in their best interest. The city should celebrate the imminent economic recovery with…” | |
+7 | Bell [interrupts Bertrand]: rings, transition to (E) | |
 ## Residential Representative (R)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
