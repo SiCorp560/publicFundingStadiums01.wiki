@@ -66,9 +66,19 @@ Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, befo
 * We will pin links to the github, this document, and our zoom on the main channel
 
 # <h10> **Roles for Staging Post #2**
+Script Tasks
 * Simon -> Scene 1 storyboarding
 * Jacky -> Scene 2 storyboarding
 * Mark  -> Scene 3 storyboarding
 * Bhargav -> Scene 4 storyboarding
 * Clement -> Scene 5 storyboarding
+
+#Visual Tasks
+* Simon -> Draw Scene 1-2
+* Jacky -> Draw Scene 5
+* Bhargav -> Draw Scene 4
+* Clement -> Draw Scene 3
+
+#Written Tasks
+* Mark -> Write up Feedback Incorporation
 
