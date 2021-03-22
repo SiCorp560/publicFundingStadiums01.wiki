@@ -73,12 +73,12 @@ Script Tasks
 * Bhargav -> Scene 4 storyboarding
 * Clement -> Scene 5 storyboarding
 
-#Visual Tasks
+Visual Tasks
 * Simon -> Draw Scene 1-2
 * Jacky -> Draw Scene 5
 * Bhargav -> Draw Scene 4
 * Clement -> Draw Scene 3
 
-#Written Tasks
+Written Tasks
 * Mark -> Write up Feedback Incorporation
 
