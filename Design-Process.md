@@ -1,4 +1,6 @@
 ## Final Storyboard
+### Characters
+
 ### Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
 The Scene starts with something
