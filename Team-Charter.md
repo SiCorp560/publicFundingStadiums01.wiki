@@ -81,3 +81,5 @@ Visual Tasks
 Written Tasks
 * Mark -> Edit and maintain meeting notes, team charter, and feedback. 
 
+# <h2> **Team debrief from staging post 1 and how its aspects are incorporated into staging post 2**
+The largest issue that we have faced after completing staging post 1 is the availability of the team members. We did not have a coherent and organized way to set up meetings and make sure every group member was able to attend them. In order to solve that issue in the process of creating staging post 2 we have created a table of timeslots indicating when each group member is available. This way after each meeting we are able to address the table, and easily figure out when to setup the next team meeting. 
