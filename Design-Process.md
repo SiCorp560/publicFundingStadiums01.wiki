@@ -1,32 +1,33 @@
 ## Final Storyboard
 ### Characters
-Mediator
+_Mediator:_ The mediator of the meeting/debate/discussion
 
-Georg
+_Ryan:_ Politician 1
 
-Ryan
+_Clive:_ Politician 2
 
-Clive
+_Mike:_ Politician 3
 
-Mike
+_George:_ Mike's Acquaintance 1
 
-George
+_Anil:_ Mike's Acquaintance 2
 
-Anil
+_Bertrand:_ Team Shareholder 1
 
-Bertrand
+_Alonzo:_ Team Shareholder 2
 
-Alonzo
+_Alan:_ Team owner
 
-Alan
+_Georg:_ Team Manager
 
-Leonhard
+_Leonhard:_ Residential Representative 1
 
-David
+_David:_ Residential Representative 2
 
-Carl
+_Carl:_ Residential Representative 3
 
-Isaac
+_Isaac:_ Residential Representative 4
+
 ### Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
 Summary: The Scene starts with something
