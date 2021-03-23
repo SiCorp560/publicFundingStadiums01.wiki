@@ -29,13 +29,13 @@ _**Carl:**_ Residential Representative 3
 _**Isaac:**_ Residential Representative 4
 
 ### Scenes
-#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
+#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard) (<- Link to Scene 1 Storyboard here)
 Summary: The Scene starts with something
-#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard)
+#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard) (<- Link to Scene 2 Storyboard here)
 Summary:
-#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard)
+#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard) (<- Link to Scene 3 Storyboard here)
 Summary
-#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard)
+#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard) (<- Link to Scene 4 Storyboard here)
 Summary
-#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard)
+#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard) (<- Link to Scene 5 Storyboard here)
 Summary
