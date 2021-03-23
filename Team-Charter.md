@@ -5,11 +5,11 @@ We aim to split up the work equally and respect each other’s opinions regardin
 # <h3> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
-Mark Vorobyev | Research, Communication, Writing | Create a coherent and interesting presentation of the project 
-Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Make the presentation and do some research on the last two parts of staging post
-Clement Ou | Coding, Typing | Helping set up wiki, contributing writing
-Simon Corpuz | Research, Coding | Get the wiki site set up, gather as much information as possible
-Jacky He | Research, Coding, Typing | Work on understanding and accurately presenting the various perspectives of the presented issue
+Mark Vorobyev | Research, Communication, Writing | Edit and maintain meeting notes, team charter, and Feedback. Storyboarding scene 3 
+Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Drawing and storyboarding scene 4
+Clement Ou | Coding, Typing | Drawing scene 3 and storyboarding scene 5
+Simon Corpuz | Research, Coding | Drawing scenes 1 and 2 
+Jacky He | Research, Coding, Typing | Drawing scene 5 and Storyboarding scenes 2 and 1
 # <h4> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.  
