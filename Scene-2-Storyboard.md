@@ -6,8 +6,8 @@ At the start of scene 2, the users can now choose which character they want to b
 ## Main (M)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | Mediator: I thank everyone for presenting their views and findings. Now we shall proceed to a quick 10 minute break, during which you are free to discuss amongst yourselves, and we’ll come back at 10:25 am | Mediator speaking. View from the center to the main screen. | About 20 seconds
-2 | Text: You have an option to choose your character. Please click on the corresponding letters to choose:<br/>&nbsp;&nbsp; (A) Politician <br/>&nbsp;&nbsp; (B) Team representative <br/>&nbsp;&nbsp; (C) Residential representative | Same as text with good font style and size | About 10 seconds
+1 | Mediator: I thank everyone for presenting their views and findings. Now we shall proceed to a quick 10 minute break, during which you are free to discuss amongst yourselves, and we’ll come back at 10:25 am | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2001.png"/> | About 20 seconds
+2 | Text: You have an option to choose your character. Please click on the corresponding letters to choose:<br/>&nbsp;&nbsp; (A) Politician <br/>&nbsp;&nbsp; (B) Team representative <br/>&nbsp;&nbsp; (C) Residential representative | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2002.png"/>| About 10 seconds
 3 | (Transition) <br/> If (A) selected, go to (P).<br/> If (B) selected, go to (T). <br/> If (C) selected, go to (R) | Transition to other scenes. Perhaps fade in and out | About 1 second
 
 ## Politician (P)
