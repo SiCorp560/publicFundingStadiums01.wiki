@@ -81,4 +81,4 @@ At the start of scene 2, the users can now choose which character they want to b
 ## Merge Ending (E)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | Mediator: The break has ended. Everyone please return to your seats and we shall continue the proceedings. Next, we will proceed with the cross-examination. Anyone feel free to start speaking. | |
+1 | Mediator: The break has ended. Everyone please return to your seats and we shall continue the proceedings. Next, we will proceed with the cross-examination. Anyone feel free to start speaking. | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2001.png"/>|
