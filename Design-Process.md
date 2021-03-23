@@ -2,7 +2,7 @@
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
 
-_**Dr. Krugyne**_ Renowned economist
+_**Dr. Krugyne:**_ Renowned economist
 
 _**Ryan:**_ Politician 1
 
