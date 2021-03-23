@@ -67,9 +67,8 @@ Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, befo
 
 # <h2> **Roles for Staging Post #2**
 Script Tasks
-* Simon -> Drawing Scenes 1 and 2
 * Jacky -> Scene 1,2 storyboarding
-* Mark  -> Edit and maintain meeting notes, team charter, and feedback. Storyboarding scene 4
+* Mark  -> Storyboarding scene 4
 * Bhargav -> Scene 4 storyboarding
 * Clement -> Scene 5 storyboarding
 
@@ -80,5 +79,5 @@ Visual Tasks
 * Clement -> Draw Scene 3
 
 Written Tasks
-* Mark -> Write up Feedback Incorporation
+* Mark -> Edit and maintain meeting notes, team charter, and feedback. 
 
