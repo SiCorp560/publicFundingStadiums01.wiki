@@ -5,11 +5,11 @@ We aim to split up the work equally and respect each other’s opinions regardin
 # <h2> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
-Mark Vorobyev | Research, Communication, Writing | Edit and maintain meeting notes, team charter, and Feedback. Storyboarding scene 3 
-Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Drawing and storyboarding scene 4
-Clement Ou | Coding, Typing | Drawing scene 3 and storyboarding scene 5
-Simon Corpuz | Research, Coding | Drawing scenes 1 and 2 
-Jacky He | Research, Coding, Typing | Drawing scene 5 and Storyboarding scenes 2 and 1
+Mark Vorobyev | Research, Communication, Writing | Write a good and comprehensive storyline and complete research for the topic
+Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Making a coherent presentation of the project and researching
+Clement Ou | Coding, Typing | Working on the 
+Simon Corpuz | Research, Coding | Help create a more personal understanding of the issue 
+Jacky He | Research, Coding, Typing | Make sure people understand the possible shifts in stakeholder's opinions as a result of cultural conflicts
 # <h2> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.  
@@ -67,9 +67,9 @@ Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, befo
 
 # <h2> **Roles for Staging Post #2**
 Script Tasks
-* Simon -> Scene 1 storyboarding
-* Jacky -> Scene 2 storyboarding
-* Mark  -> Scene 3 storyboarding
+* Simon -> Drawing Scenes 1 and 2
+* Jacky -> Scene 1,2 storyboarding
+* Mark  -> Edit and maintain meeting notes, team charter, and feedback. Storyboarding scene 4
 * Bhargav -> Scene 4 storyboarding
 * Clement -> Scene 5 storyboarding
 
