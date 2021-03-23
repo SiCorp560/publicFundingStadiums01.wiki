@@ -5,9 +5,9 @@ We aim to split up the work equally and respect each other’s opinions regardin
 # <h2> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
-Mark Vorobyev | Research, Communication, Writing | Write a good and comprehensive storyline and complete research for the topic
+Mark Vorobyev | Research, Communication, Writing | Write a culturally unbiased and comprehensive storyline and complete research for the topic
 Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Making a coherent presentation of the project and researching
-Clement Ou | Coding, Typing | Working on the 
+Clement Ou | Coding, Typing | Make sure the experience is interesting and involving for anyone despite their cultural background
 Simon Corpuz | Research, Coding | Help create a more personal understanding of the issue 
 Jacky He | Research, Coding, Typing | Make sure people understand the possible shifts in stakeholder's opinions as a result of cultural conflicts
 # <h2> **Communication Norms**
