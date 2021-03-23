@@ -10,3 +10,11 @@ On Thursday we did a self reflection task in order to identify the problems that
 On Saturday we have created a google document in order to brainstorm multiple different ways of presenting our story. We have them eliminated or combined the ideas in order to have three in the end. After this we assigned everyone an idea and agreed to complete the storyboard by the next meeting. 
 # <h2> Meeting 6 - Finalizing the storyboard and creating a conversation tree on Saturday 03/13/2021
 We have brainstormed the ways in which we can incorporate three different perspectives into the same storyboard. We have decided to describe a conversation between multiple stakeholders. The player gets the chance to ask questions and contribute to the conversation. We have assigned the drawings and storyboarding equally across the team and planned to meet next Wednesday in order to go over the work done and plan/distribute work for the next meeting on Saturday.
+# <h2> Meeting 7 - Writing scripts for the storyboard on Wednesday 03/17/2021
+On Wednesday we have come up with a set in stone idea for presenting different perspectives on our issue within one storyboard. We have created the scenes and wrote the outline for the script
+# <h2> Meeting 8 - Proofreading and finishing scripts on Saturday 03/20/2021
+On Saturday we have brought together all the scripts that we have written individually. We have then tweaked and aligned all the scripts to the storyboard outline created during meeting 7. Finally, we have assigned writing and drawing tasks to the members of the group.
+# <h2> Meeting 9 - Drawing and checking each other's work on Monday 03/22/2021
+On Monday we had a short meeting in which we made sure that everybody is on track for the drawings. We have reassigned some workload in order to spread it more evenly and inputted the script onto the GitHub.
+# <h2> Meeting 10 - Drawing and Writing on Tuesday 03/23/2021
+On Tuesday we have again checked the drawings and started inputting them into GitHub. We have also reworked the Team Charter in order to implement all the deliverables in it. Finally we have done the Feedback page in order to demonstrate how feedback was implemented into Staging Post 2. 
