@@ -2,7 +2,7 @@
 # <h2> **Team objective**
 Our goal is to collaborate with each other equally in order to do research and come up with a plan for the entire project. 
 We aim to split up the work equally and respect each other’s opinions regarding the tasks.
-# <h3> **Individual goals and strengths**
+# <h2> **Individual goals and strengths**
 Name | Strengths | Goals for project
 ------------ | ------------- | -------------
 Mark Vorobyev | Research, Communication, Writing | Edit and maintain meeting notes, team charter, and Feedback. Storyboarding scene 3 
@@ -10,7 +10,7 @@ Bhargav Hadya | Research, Coding, Making Powerpoint/Slides | Drawing and storybo
 Clement Ou | Coding, Typing | Drawing scene 3 and storyboarding scene 5
 Simon Corpuz | Research, Coding | Drawing scenes 1 and 2 
 Jacky He | Research, Coding, Typing | Drawing scene 5 and Storyboarding scenes 2 and 1
-# <h4> **Communication Norms**
+# <h2> **Communication Norms**
 1. *What standards are you setting for general team communication?*<br/>
 All communication within the group has to be shared with the whole group, so that no one falls back or loses track of the current tasks. We will communicate in an orderly and respectful fashion in order to achieve the final goal.  
 2. *By what means will you communicate with one another?*<br/>
@@ -24,7 +24,7 @@ We have decided to employ a rotational leadership system, therefore we will as a
 6. *When will your team meet to accomplish the tasks set in class?*<br/>
 we plan to meet every Saturday to complete the tasks set in class. Additionally to that, if necessary, we have decided to also meet on Sundays in order to proofread our work and finish any additional tasks. Finally, we have created a chart of times when everyone is free in order to be able to schedule any additional meetings.
 
-# <h5> **Deliverables and Deadlines**
+# <h2> **Deliverables and Deadlines**
 Deliverable | Deadline
 ------------ | ------------
 Staging post 1 | March 2<sup>nd</sup>
@@ -32,7 +32,7 @@ Staging post 2 | March 25<sup>th</sup>
 Staging post 3 | April 20<sup>th</sup>
 Staging post 4 for peer review | May 4<sup>th</sup>
 Staging post 4 final version | May 11<sup>th</sup><br/>
-# <h6> **Reporting plan and trouble-shooting**
+# <h2> **Reporting plan and trouble-shooting**
 
 1. *What are your expectations for attendance and timeliness to team meetings?*<br/>
 Everyone in the group is expected to attend the weekly team meeting and complete the work assigned.
@@ -47,11 +47,11 @@ In order to manage poor quality work we as a team will give feedback on the peer
 6. *How will you resolve conflicts in your team?*<br/>
 There should be no conflicts in our team as we all have a similar understanding and perspective on the tasks set, however if a conflict was to arise, the current leader would make the decision about who's opinion the group will follow up on.
 
-# <h7> **Resources**
+# <h2> **Resources**
 the resources that the team will have to reference are articles, pictures, and academic research papers. 
 Team Brainstorming google document: https://docs.google.com/document/d/1Bj1g_8JvK9jpy86LUWgs-zT6kSz9CfdZR_sWvsIuz-Y/edit?usp=sharing
 
-# <h8> **When is everyone free?**
+# <h2> **When is everyone free?**
 Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | ------------ | ------------
 Mark Vorobyev | After 4:00pm | Not free | After 4:00pm | Not free | After 4:00pm | All day | 5:00pm - 7:00pm
@@ -60,12 +60,12 @@ Clement Ou | After 4:30 pm | After 4:00 pm | After 4:30 pm | After 4:00 pm | Aft
 Simon Corpuz | 10:00am - 1:00pm, after 7:00pm | After 6:00pm | 10:00am - 1:00pm, 4:00pm - 6:00pm (Midterms on March 10) | After 7:00pm (Midterms on March 11) | 2:00pm - 5:00pm, after 7:00pm | All day | Not 4:00pm - 5:00pm
 Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, before 7:00pm (Midterm on March 10) | Not free | After 2:00pm | All day | All day
 
-# <h9> **Communication Amendment**
+# <h2> **Communication Amendment**
 * Messages on discord have to be acknowledged with a reaction or replied to. That way we know if someone has seen the message. Even if the message doesn’t affect you please react to it so that we know you have seen it. 
 * Please only use discord to talk with members about the project
 * We will pin links to the github, this document, and our zoom on the main channel
 
-# <h10> **Roles for Staging Post #2**
+# <h2> **Roles for Staging Post #2**
 Script Tasks
 * Simon -> Scene 1 storyboarding
 * Jacky -> Scene 2 storyboarding
