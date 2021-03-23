@@ -1,6 +1,32 @@
 ## Final Storyboard
 ### Characters
+Mediator
 
+Georg
+
+Ryan
+
+Clive
+
+Mike
+
+George
+
+Anil
+
+Bertrand
+
+Alonzo
+
+Alan
+
+Leonhard
+
+David
+
+Carl
+
+Isaac
 ### Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
 Summary: The Scene starts with something
