@@ -6,7 +6,7 @@ _**Ryan:**_ Politician 1
 
 _**Clive:**_ Politician 2
 
-_**Mike:**_ Politician 3
+_**Mike:**_ Politician 3 (You)
 
 _**George:**_ Mike's Acquaintance 1
 
@@ -18,11 +18,11 @@ _**Alonzo:**_ Team Shareholder 2
 
 _**Alan:**_ Team owner
 
-_**Georg:**_ Team Manager
+_**Georg:**_ Team Manager (You)
 
 _**Leonhard:**_ Residential Representative 1
 
-_**David:**_ Residential Representative 2
+_**David:**_ Residential Representative 2 (You)
 
 _**Carl:**_ Residential Representative 3
 
