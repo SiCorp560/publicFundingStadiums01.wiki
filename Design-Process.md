@@ -2,6 +2,8 @@
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
 
+_**Dr. Krugyne**_ Renowned economist
+
 _**Ryan:**_ Politician 1
 
 _**Clive:**_ Politician 2
