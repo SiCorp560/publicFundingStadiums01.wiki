@@ -1,5 +1,5 @@
-## Final Storyboard
-### Characters
+# Final Storyboard
+## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
 
 _**Ryan:**_ Politician 1
@@ -28,7 +28,7 @@ _**Carl:**_ Residential Representative 3
 
 _**Isaac:**_ Residential Representative 4
 
-### Scenes
+## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard) (<- Link to Scene 1 Storyboard here)
 Summary: The Scene starts with something
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard) (<- Link to Scene 2 Storyboard here)
