@@ -4,7 +4,7 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 ### Politician 
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | User has two choices: (A) Support majority public funding (B) Against majority public funding. If (A), then go to (PO 1). If (B), then go to (PO 2) | |
+1 | User has two choices: <br/>&nbsp;&nbsp;(A) Support majority public funding <br/>&nbsp;&nbsp; (B) Against majority public funding. <br/> If (A), then go to (PO 1). <br/> If (B), then go to (PO 2) | |
 ### PO1 (Support majority public funding)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
