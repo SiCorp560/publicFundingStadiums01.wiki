@@ -13,9 +13,9 @@ At the start of scene 2, the users can now choose which character they want to b
 ## Politician (P)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | Ryan: “Hey Clive, look. I think that we shouldn’t fund it with public money on this one. Those team owners are just trying to take as much taxpayer money as they can. Since we don’t yet have a stadium in our city, we don’t need to worry about them threatening to pull out like what Bennett did to Seattle Supersonics (BEF). If they want a stadium, they gotta fund it themselves.” <br/><br/>Clive: “Ryan, I think it’s pretty clear from what the economists just said that this ain’t a good use of taxpayer money, but look at how the sports media is portraying this. Looks like they’re gonna antagonize us if the deal doesn’t go through. I know Mike here is a football fan and his son plays for the XCity University football team, and ultimately, fans like him are going to be disappointed if the stadium isn’t built. Am I right, Mike?” (with a jokingly smile) | |
+1 | Ryan: “Hey Clive, look. I think that we shouldn’t fund it with public money on this one. Those team owners are just trying to take as much taxpayer money as they can. Since we don’t yet have a stadium in our city, we don’t need to worry about them threatening to pull out like what Bennett did to Seattle Supersonics (BEF). If they want a stadium, they gotta fund it themselves.” <br/><br/>Clive: “Ryan, I think it’s pretty clear from what the economists just said that this ain’t a good use of taxpayer money, but look at how the sports media is portraying this. Looks like they’re gonna antagonize us if the deal doesn’t go through. I know Mike here is a football fan and his son plays for the XCity University football team, and ultimately, fans like him are going to be disappointed if the stadium isn’t built. Am I right, Mike?” (with a jokingly smile) | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2003.png"/> |
 2 | Users has two choices: <br/> &nbsp;&nbsp; (A) Present a fact about the stadium <br/>&nbsp;&nbsp; (B) Personal Opinion | |
-
+3 | If (A) selected, go to (P1) <br/> If (B) selected, go to (P2)
 ### Politician Choice 1 (P1)
 \# | Voice Over/descriptions | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
