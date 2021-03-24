@@ -42,4 +42,10 @@ Summary
 #### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard) (<- Link to Scene 5 Storyboard here)
 Summary
 
+https://www.fmsfranchise.com/news/professional-sports-franchises-increasing-value-fast/#:~:text=With%20the%20growth%20in%20demand,franchise%20value%20increases%20as%20well.
+https://www.draysbay.com/2017/8/11/16129028/tampa-bay-rays-oakland-as-privately-funded-stadium-mlb
+https://www.reonomy.com/blog/post/stadium-developments-creating-a-window-of-opportunity-for-investors#:~:text=This%20in%20turn%20has%20increased,half%2Dmile%20of%20the%20venue.
+https://www.investopedia.com/financial-edge/1211/investing-in-sports-teams-and-groups.aspx
+https://www.quora.com/What-are-the-responsibilties-of-sport-team-owners
+https://www.youtube.com/watch?v=xcwJt4bcnXs
 # Work Cited
