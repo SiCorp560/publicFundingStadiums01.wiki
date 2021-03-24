@@ -17,4 +17,4 @@ On Saturday we have brought together all the scripts that we have written indivi
 # <h2> Meeting 9 - Drawing and checking each other's work on Monday 03/22/2021
 On Monday we had a short meeting in which we made sure that everybody is on track for the drawings. We have reassigned some workload in order to spread it more evenly and inputted the script onto the GitHub.
 # <h2> Meeting 10 - Drawing and Writing on Tuesday 03/23/2021
-On Tuesday we have again checked the drawings and started inputting them into GitHub. We have also reworked the Team Charter in order to implement all the deliverables in it. Finally we have done the Feedback page in order to demonstrate how feedback was implemented into Staging Post 2. 
+On Tuesday we again checked the drawings and started inputting them into GitHub. We also reworked the Team Charter in order to implement all the deliverables in it. Finally we completed the Feedback page in order to demonstrate how feedback was implemented into Staging Post 2. 
