@@ -42,7 +42,7 @@ _Summary_: It is time to decide! Pick a character and make a decision about whet
 #### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard) (<- Link to Scene 5 Storyboard here)
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
 
-# Work Cited
+# Works Cited
 See the bottom of [Perspective](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) page, [Sport and Culture](https://github.com/PublicStads/publicFundingStadiums01/wiki/Sport-and-Culture) page, and [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling) page for existing sources which were also used in the design process.
 
 Franchise Marketing Systems. (2021). Why are Professional Sports Franchises Increasing in Value so Fast? Retrieved from https://www.fmsfranchise.com/news/professional-sports-franchises-increasing-value-fast/#:~:text=With%20the%20growth%20in%20demand,franchise%20value%20increases%20as%20well
