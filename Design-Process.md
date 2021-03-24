@@ -1,4 +1,4 @@
-# Final Storyboard
+# Storyboard
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
 
