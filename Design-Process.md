@@ -32,9 +32,9 @@ _**Isaac:**_ Residential Representative 4
 
 ## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard) (<- Link to Scene 1 Storyboard here)
-Summary: The Scene starts with something
+Summary: The city council convenes as the two parties - the local sports company and the residents of the city - lay out their opening statements to the board of politicians. Further background information is given by a few sources.
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard) (<- Link to Scene 2 Storyboard here)
-Summary:
+Summary: The council declares a brief recess, where the three perspectives discuss the proceedings as well as their individual opinions. It seems there is some dissent among each group in addition to between groups.
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard) (<- Link to Scene 3 Storyboard here)
 Summary
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard) (<- Link to Scene 4 Storyboard here)
