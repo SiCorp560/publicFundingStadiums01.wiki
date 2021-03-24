@@ -46,10 +46,10 @@ Summary: View the consequences of the decisions made in Scene 4. Who won? Who lo
 
 Franchise Marketing Systems. (2021). Why are Professional Sports Franchises Increasing in Value so Fast? Retrieved from https://www.fmsfranchise.com/news/professional-sports-franchises-increasing-value-fast/#:~:text=With%20the%20growth%20in%20demand,franchise%20value%20increases%20as%20well
 
-Lizzie, M. (2017). Rays can learn from Oakland A’s new privately funded stadium. Retrieved from https://www.draysbay.com/2017/8/11/16129028/tampa-bay-rays-oakland-as-privately-funded-stadium-mlb
+LastWeekTonight. (2015). Stadiums: Last Week Tonight with John Oliver (HBO). [Video]. YouTube. https://www.youtube.com/watch?v=xcwJt4bcnXs
 
-Renomy. (2020). Stadium Developments: Creating a Window of Opportunity for Investors. Retrieved from https://www.reonomy.com/blog/post/stadium-developments-creating-a-window-of-opportunity-for-investors#:~:text=This%20in%20turn%20has%20increased,half%2Dmile%20of%20the%20venue
+Lizzie, M. (2017). Rays can learn from Oakland A’s new privately funded stadium. Retrieved from https://www.draysbay.com/2017/8/11/16129028/tampa-bay-rays-oakland-as-privately-funded-stadium-mlb
 
 Michael, G. (2021). How to Invest in Sports Teams and Groups. Retrieved from https://www.investopedia.com/financial-edge/1211/investing-in-sports-teams-and-groups.aspx
 
-LastWeekTonight. (2015). Stadiums: Last Week Tonight with John Oliver (HBO). [Video]. YouTube. https://www.youtube.com/watch?v=xcwJt4bcnXs
+Renomy. (2020). Stadium Developments: Creating a Window of Opportunity for Investors. Retrieved from https://www.reonomy.com/blog/post/stadium-developments-creating-a-window-of-opportunity-for-investors#:~:text=This%20in%20turn%20has%20increased,half%2Dmile%20of%20the%20venue
