@@ -32,17 +32,18 @@ _**Isaac:**_ Residential Representative 4
 
 ## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard) (<- Link to Scene 1 Storyboard here)
-Summary: The city council convenes as the two parties - the local sports company and the residents of the city - lay out their opening statements to the board of politicians. Further background information is given by a few sources.
+_Summary_: The city council convenes as the two parties - the local sports company and the residents of the city - lay out their opening statements to the board of politicians. Further background information is given by a few sources.
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard) (<- Link to Scene 2 Storyboard here)
-Summary: The council declares a brief recess, where the three perspectives discuss the proceedings as well as their individual opinions. It seems there is some dissent among each group in addition to between groups.
+_Summary_: The council declares a brief recess, where the three perspectives discuss the proceedings as well as their individual opinions. It seems there is some dissent among each group in addition to between groups.
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard) (<- Link to Scene 3 Storyboard here)
-Summary: The cross-examination begins, with each side asking the other the most pressing questions about the matter, and the tension begins to develop 
+_Summary_: The cross-examination begins, with each side asking the other the most pressing questions about the matter, and the tension begins to develop 
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard) (<- Link to Scene 4 Storyboard here)
-Summary: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
+_Summary_: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
 #### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard) (<- Link to Scene 5 Storyboard here)
-Summary: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
+_Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
 
 # Work Cited
+See the bottom of Perspective page, Sports
 
 Franchise Marketing Systems. (2021). Why are Professional Sports Franchises Increasing in Value so Fast? Retrieved from https://www.fmsfranchise.com/news/professional-sports-franchises-increasing-value-fast/#:~:text=With%20the%20growth%20in%20demand,franchise%20value%20increases%20as%20well
 
