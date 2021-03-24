@@ -79,7 +79,8 @@ Visual Tasks
 * Clement -> Draw Scene 3
 
 Written Tasks
-* Mark -> Edit and maintain meeting notes, team charter, and feedback. 
+* Mark -> Edit and maintain meeting notes, team charter.
+* Simon -> Feedback 
 
 # <h2> **Team debrief from staging post 1 and how its aspects are incorporated into staging post 2**
 
