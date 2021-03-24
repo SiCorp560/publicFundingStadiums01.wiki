@@ -36,3 +36,5 @@ Below are the three ideas for the storyboards that we have come up with, along w
 #### Disadvantages:
 * The story is linear and needs some constraints, compared to other ideas.
 * It is easy to get lost in the details and lose focus of the overall story, and need to work on not overloading the audience with information.
+
+
