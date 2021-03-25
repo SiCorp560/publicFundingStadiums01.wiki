@@ -64,6 +64,14 @@ _**You:**_ Team Owner
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-4)
 
 # Story Line/Storyboard 3
+## Story Overview
+Having dinner with two people in the middle of an argument about funding the stadium the night before the voting day. The people arguing present themselves as a sports team owner, and a local small business owner.
+
+## Characters
+_**Team Owner**_
+_**Small Business Owner**_
+
+## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-1)
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-2)
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-3)
