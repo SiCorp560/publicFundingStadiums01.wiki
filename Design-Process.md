@@ -64,6 +64,9 @@ _**You:**_ Team Owner
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-4)
 
 # Story Line/Storyboard 3
+#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-1)
+#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-2)
+#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-3)
 
 # Works Cited
 See the bottom of [Perspective](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) page, [Sport and Culture](https://github.com/PublicStads/publicFundingStadiums01/wiki/Sport-and-Culture) page, and [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling) page for existing sources which were also used in the design process.
