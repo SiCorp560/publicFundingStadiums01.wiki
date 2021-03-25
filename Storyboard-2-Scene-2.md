@@ -1,1 +1,7 @@
-d
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | Tour Guide: Here is the museum! As you can see on the wall, those are all the legends that have played for this football team. | | 10 seconds
+2 | Allen: OMG look it’s Terrence Johnson! I used to watch him all the time when I was young. When he ran the ball, defenses were terrified to tackle him. This is the right way to honor such a legend. <br/><br/>You: I agree. I have been watching this team for so long, and I have yet to see a player that made as big an impact as he did on the field. This team’s management really knows how to find the best players, develop them, and turn them into stars. I can only imagine how the crowds will react this year when we make it all the way to the super bowl!! | | 40 seconds
+3 | Paul: You mean empty stadiums right? From what I’ve heard, the prices of tickets are going to increase by 10% in order to make revenue due to the large costs of building the stadium. You know, I really wish I didn’t waste my tax money on this. It’s not even affordable for the common people! <br/><br/> You: I assure you that the price hikes will only be temporary. I’m guessing the team is a little low on cash this year, and as a result, they passed it on to the consumer. But in the long-run, I think all of us will be able to enjoy games at this stadium <br/><br/> Paul: How would you know? You are not on the board? They’re the ones that make all the decisions. Your assurance is not gonna make me feel any better. | | 40 seconds
+4 | Tour Guide: Why don’t we move on to the Stadium seating, where you can see how we are reimagining the experience of being at a stadium for the fans. | | 10 seconds
+
