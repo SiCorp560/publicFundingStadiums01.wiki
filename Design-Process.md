@@ -61,9 +61,11 @@ _**You:**_ Team Owner
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-1)
 _Summary_: The tour guide introduces residents to a newly built stadium while you felt their animosity when listening and watching.
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-2)
-_Summary_:
+_Summary_: We move to the team museum, where tension starts to erupt
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-3)
+_Summary_: We move to the stands of the stadium, where you starts to acknowledge your opposing view 
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-4)
+_Summary_: The scene switches to the gift shop, where you bid farewell to the visitors.
 
 # Story Line/Storyboard 3
 ## Story Overview
