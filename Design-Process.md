@@ -1,27 +1,4 @@
-# Story Line/Storyboard 1
-## Story overview
-The owner goes undercover on a tour and listens to what the people say about his new stadium
-
-## Characters
-_**Tour guide:**_ A tour guide
-
-_**Paul:**_ Resident 1
-
-_**Allen:**_ Resident 2
-
-_**Michael:**_ Resident 3
-
-_**You:**_ Team Owner
-
-## Scenes
-#### Scene 1
-#### Scene 2
-#### Scene 3
-#### Scene 4
-
-# Story Line/Storyboard 2 
-
-# Story Line/Storyboard 3 (Final)
+# Story Line/Storyboard 1 (Final)
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
 
@@ -64,6 +41,29 @@ _Summary_: The cross-examination begins, with each side asking the other the mos
 _Summary_: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
 #### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard)
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
+
+# Story Line/Storyboard 1
+## Story overview
+The owner goes undercover on a tour and listens to what the people say about his new stadium
+
+## Characters
+_**Tour guide:**_ A tour guide
+
+_**Paul:**_ Resident 1
+
+_**Allen:**_ Resident 2
+
+_**Michael:**_ Resident 3
+
+_**You:**_ Team Owner
+
+## Scenes
+#### Scene 1
+#### Scene 2
+#### Scene 3
+#### Scene 4
+
+# Story Line/Storyboard 2 
 
 # Works Cited
 See the bottom of [Perspective](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) page, [Sport and Culture](https://github.com/PublicStads/publicFundingStadiums01/wiki/Sport-and-Culture) page, and [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling) page for existing sources which were also used in the design process.
