@@ -3,9 +3,13 @@
 
 ## Characters
 _**Tour guide:**_ A tour guide
+
 _**Paul:**_ Resident 1
+
 _**Allen:**_ Resident 2
+
 _**Michael:**_ Resident 3
+
 _**You:**_ Team Owner
 
 ## Scenes
