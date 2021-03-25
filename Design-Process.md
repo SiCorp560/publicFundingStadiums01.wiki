@@ -59,6 +59,7 @@ _**You:**_ Team Owner
 
 ## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-1)
+_Summary_: The tour guide introduces residents to a newly built stadium while you felt their animosity when listening and watching.
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-2)
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-3)
 #### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-4)
