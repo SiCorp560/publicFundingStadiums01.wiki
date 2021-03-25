@@ -31,15 +31,15 @@ _**Carl:**_ Residential Representative 3
 _**Isaac:**_ Residential Representative 4
 
 ## Scenes
-#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
+#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-1-Scene-1)
 _Summary_: The city council convenes as the two parties - the local sports company and the residents of the city - lay out their opening statements to the board of politicians. Further background information is given by a few sources.
-#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard)
+#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-1-Scene-2)
 _Summary_: The council declares a brief recess, where the three perspectives discuss the proceedings as well as their individual opinions. It seems there is some dissent among each group in addition to between groups.
-#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard)
+#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-1-Scene-3)
 _Summary_: The cross-examination begins, with each side asking the other the most pressing questions about the matter, and the tension begins to develop 
-#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard)
+#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-1-Scene-4)
 _Summary_: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
-#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard)
+#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-1-Scene-5)
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
 
 # Story Line/Storyboard 2
