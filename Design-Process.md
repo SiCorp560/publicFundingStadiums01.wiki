@@ -1,4 +1,18 @@
 # Story Line/Storyboard 1
+## Story overview: The owner goes undercover on a tour and listens to what the people say about his new stadium
+
+## Characters
+_**Tour guide:**_ A tour guide
+_**Paul:**_ Resident 1
+_**Allen:**_ Resident 2
+_**Michael:**_ Resident 3
+_**You:**_ Team Owner
+
+## Scenes
+#### Scene 1
+#### Scene 2
+#### Scene 3
+#### Scene 4
 
 # Story Line/Storyboard 2 
 
@@ -35,15 +49,15 @@ _**Carl:**_ Residential Representative 3
 _**Isaac:**_ Residential Representative 4
 
 ## Scenes
-#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard) (<- Link to Scene 1 Storyboard here)
+#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-1-Storyboard)
 _Summary_: The city council convenes as the two parties - the local sports company and the residents of the city - lay out their opening statements to the board of politicians. Further background information is given by a few sources.
-#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard) (<- Link to Scene 2 Storyboard here)
+#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-2-Storyboard)
 _Summary_: The council declares a brief recess, where the three perspectives discuss the proceedings as well as their individual opinions. It seems there is some dissent among each group in addition to between groups.
-#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard) (<- Link to Scene 3 Storyboard here)
+#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-3-Storyboard)
 _Summary_: The cross-examination begins, with each side asking the other the most pressing questions about the matter, and the tension begins to develop 
-#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard) (<- Link to Scene 4 Storyboard here)
+#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-4-Storyboard)
 _Summary_: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
-#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard) (<- Link to Scene 5 Storyboard here)
+#### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Scene-5-Storyboard)
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
 
 # Works Cited
