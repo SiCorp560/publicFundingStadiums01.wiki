@@ -68,7 +68,8 @@ _**You:**_ Team Owner
 Having dinner with two people in the middle of an argument about funding the stadium the night before the voting day. The people arguing present themselves as a sports team owner, and a local small business owner.
 
 ## Characters
-_**Team Owner**_
+_**Team Owner**_: (You)
+
 _**Small Business Owner**_
 
 ## Scenes
