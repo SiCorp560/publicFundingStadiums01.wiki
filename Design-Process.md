@@ -72,14 +72,17 @@ _Summary_: The scene switches to the gift shop, where you bid farewell to the vi
 Having dinner with two people in the middle of an argument about funding the stadium the night before the voting day. The people arguing present themselves as a sports team owner, and a local small business owner.
 
 ## Characters
-_**Team Owner**_: (You)
+_**Team Owner**_:
 
-_**Small Business Owner**_
+_**Small Business Owner**_: (You)
 
 ## Scenes
 #### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-1)
+_Summary:_ The conversation starts with talks about the economy
 #### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-2)
+_Summary:_ The conversation shifts to talking about residents in the city
 #### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-3-Scene-3)
+_Summary:_ Then we have a political focus in the conversation
 
 # Works Cited
 See the bottom of [Perspective](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives) page, [Sport and Culture](https://github.com/PublicStads/publicFundingStadiums01/wiki/Sport-and-Culture) page, and [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling) page for existing sources which were also used in the design process.
