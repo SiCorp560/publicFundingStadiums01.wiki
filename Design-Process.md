@@ -58,10 +58,10 @@ _**Michael:**_ Resident 3
 _**You:**_ Team Owner
 
 ## Scenes
-#### Scene 1 (Right
-#### Scene 2
-#### Scene 3
-#### Scene 4
+#### [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-1)
+#### [Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-2)
+#### [Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-3)
+#### [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storyboard-2-Scene-4)
 
 # Story Line/Storyboard 3
 
