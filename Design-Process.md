@@ -1,5 +1,6 @@
 # Story Line/Storyboard 1
-## Story overview: The owner goes undercover on a tour and listens to what the people say about his new stadium
+## Story overview
+The owner goes undercover on a tour and listens to what the people say about his new stadium
 
 ## Characters
 _**Tour guide:**_ A tour guide
