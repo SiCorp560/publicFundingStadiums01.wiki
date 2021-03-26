@@ -1,6 +1,9 @@
+
 # Story Line/Storyboard 1 (Final)
 ## Settings Room Plan
-https://docs.google.com/drawings/d/1kGIS6_xrwGvBIrwhReMJ7zAtNZaj9hkAdMvedTIxTv8/edit?ts=604d3d32
+https://docs.google.com/drawings/d/1kGIS6_xrwGvBIrwhReMJ7zAtNZaj9hkAdMvedTIxTv8/edit?usp=sharing
+
+#### [Planning document](https://docs.google.com/document/d/17X4zcf8Z9vB6-NlUU9rTYipYezSNzjDByaNHCZtXZMQ/edit)
 
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
