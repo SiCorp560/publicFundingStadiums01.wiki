@@ -1,9 +1,8 @@
 
 # Story Line/Storyboard 1 (Final)
-## Settings Room Plan
-https://docs.google.com/drawings/d/1kGIS6_xrwGvBIrwhReMJ7zAtNZaj9hkAdMvedTIxTv8/edit?usp=sharing
+#### [Settings Room Plan](https://docs.google.com/drawings/d/1kGIS6_xrwGvBIrwhReMJ7zAtNZaj9hkAdMvedTIxTv8/edit?usp=sharing)
 
-#### [Planning document](https://docs.google.com/document/d/17X4zcf8Z9vB6-NlUU9rTYipYezSNzjDByaNHCZtXZMQ/edit)
+#### [Planning document](https://docs.google.com/document/d/1LNUBxkE-hJZLYqv1WbGKocx2FMTAbFDrLg5V_eLUOPE/edit?usp=sharing)
 
 ## Characters
 _**Mediator:**_ The mediator of the meeting/debate/discussion
@@ -49,6 +48,7 @@ _Summary_: It is time to decide! Pick a character and make a decision about whet
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? and Who got affected the Most?
 
 # Story Line/Storyboard 2
+#### [Planning Document](https://docs.google.com/document/d/1LNUBxkE-hJZLYqv1WbGKocx2FMTAbFDrLg5V_eLUOPE/edit?usp=sharing)
 ## Story overview
 The owner goes undercover on a tour and listens to what the people say about his new stadium
 
@@ -74,6 +74,7 @@ _Summary_: We move to the stands of the stadium, where you starts to acknowledge
 _Summary_: The scene switches to the gift shop, where you bid farewell to the visitors.
 
 # Story Line/Storyboard 3
+#### [Planning Document](https://docs.google.com/document/d/1SFTjfCGG1mUjqmzLxTOYLDfPRZjx-pwtC6xx8nUJL-Y/edit?usp=sharing)
 ## Story Overview
 Having dinner with two people in the middle of an argument about funding the stadium the night before the voting day. The people arguing present themselves as a sports team owner, and a local small business owner.
 
