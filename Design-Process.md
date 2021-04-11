@@ -92,7 +92,12 @@ _Summary:_ The conversation shifts to talking about residents in the city
 _Summary:_ Then we have a political focus in the conversation
 
 
-#Competitive Audit
+# Competitive Audit
+
+
+
+
+
 
 
 # Works Cited
