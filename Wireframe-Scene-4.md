@@ -1,0 +1,63 @@
+At the beginning of the Scene, the user goes to the corresponding storyboard depending on which character they chose.
+
+## Politician
+### Politician 
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | User has two choices: <br/>&nbsp;&nbsp;(A) Support majority public funding <br/>&nbsp;&nbsp; (B) Against majority public funding. <br/> If (A), then go to (PO 1). <br/> If (B), then go to (PO 2) | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Choose_page.jpg"/> | 5 - 10 seconds
+### PO1 (Support majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | Same as TO1 row 1 | Same as TO1 row 1 | Same as TO1 row 1
+2 | Same as RP2 row 1 | Same as RP2 row 1 | Same as RP2 row 1
+3 | Mike: “Thank you all for coming to this meeting today. This city is special to me. I’ve grown up here and I truly believe that we have one of the best sports cultures anywhere in the world. As a city, although we have been in some rough times recently, I think that the proposed plan given by the team representatives is reasonable, and gives us enough time to prepare the necessary amount of funding. Unfortunately, we will have to increase the income taxes for the city, as well as raise our public transportation fees in order to raise such money. However, I promise that this is just a short term raise; once the stadium is built, we will reduce the costs back to normal. To assuage the concerns of the residents, we will build affordable housing in other parts of the city and subsidize the relocation efforts, so there is no need to be worried about losing your homes. For all these reasons, I strongly advocate FOR public funding.” | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Gov_support.jpg"/> | 30 seconds - 1 minute
+4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
+
+### PO2 (Against majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | Same as TO1 row 1 | Same as TO1 row 1 | Same as TO1 row 1
+2 | Same as RP2 row 1 | Same as RP2 row 1 | Same as RP2 row 1
+3 | Mike: “Thank you all for coming to this meeting today. After reviewing the information from the team, the residents, and our very own economist, I have come to the conclusion that funding the stadium publicly is not the best use of our resources, and therefore I will be advocating against this action. In order to fund the new stadium, we will have to raise income taxes by about 15%. We also will need to increase transportation costs from $1.50 to approximately $2.25. Further, we believe that the revenue sharing agreement between the team and the government is not fair for our side. We believe that we should get some of the revenue from parking since it is going to be on land that we are giving to the team. Further, I do not like to make promises that I can’t keep, and it would be far too hard to find land to build new houses for the approximately 700 people that would be kicked out of their homes for the stadium. We really do love the team and want this city to be a part of its future, but we cannot grant you this funding for this stadium specifically.” | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Gov_against.jpg"/> | 30 seconds - 1 minute
+4 | Transition to Scene 5 (Stadium is not funded) | None | 1 second
+
+## Team Manager
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | User has two choices: (A) Support majority public funding (B) Against majority public funding. If (A), then go to (TO 1). If (B), then go to (TO 2) | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Choose_page.jpg"/> | 5 - 10 seconds
+### TO1 (Support majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | “Before I give my opinion on this matter, I would like to thank everyone in this room for taking the time to engage in a productive discussion about the future of this great franchise in this city. I hope that by the end of this speech, you will understand my position and why I have chosen to take it. At the end of the day, we want to do what’s best for the city and its denizens. This city is our home, and we are forever grateful to everyone who gave us a chance to create something special. Over time, we have slowly become one of the most popular teams in the league, and we have won many titles here. I want to keep it this way. I want this beautiful relationship to continue for time immemorial. However, I believe that requires some sacrifices from both sides. I strongly advocate that the city help us fund the stadium, because this will be so much more than that. It’s a symbol of unity in that no one will ever take us from this city. We are one and together, and I think that having the public fund a portion of this stadium will not only create new jobs and bring in money to the city from events, but it will also create a bond and unity that will never be taken away from us." | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Team_support.jpg"/> | 30 seconds - 1 minute
+2 | Same as RP2 row 1 | Same as RP2 row 1 | Same as RP2 row 1
+3 | Same as PO1 row 3 | Same as PO1 row 3 | Same as PO1 row 3
+4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
+
+### TO2 (Against majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | “Before I give my opinion on this matter, I would like to thank everyone in this room for taking the time to engage in a productive discussion about the future of this great franchise in this city. I hope that by the end of this speech, you will understand my position and why I have chosen to take it. I am getting the feeling that this city is not entirely committed to fund the stadium right now. I understand that we have been going through some hard economic times, and the new stadium would place a very significant burden on the city. As the representative of this team, I strongly advocate that you don’t fund the stadium publicly. Of course this will come with consequences. As you all know, we have been thinking about maybe relocating the team to another city, or trying to fund it entirely ourselves. Know this, however: if we decide to fund it ourselves, the city will have no say over how we operate and run the stadium. We will have total control over events, funding, and who is allowed to come into the stadium. I cannot predict where our relationship will go from this point forward, but the team and I would love to stay in the city and continue to have our fans, the best in the country, support us.” | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Team_against.jpg"/>| 30 seconds - 1 minute
+2 | Same as RP2 row 1 | Same as RP2 row 1 | Same as RP2 row 1
+3 | Same as PO1 row 3 | Same as PO1 row 3 | Same as PO1 row 3
+4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
+
+## Residential Representative
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | User has two choices: (A) Support majority public funding (B) Against majority public funding. If (A), then go to (RP 1). If (B), then go to (RP 2) | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Choose_page.jpg"/>| 5- 10 seconds
+
+### RP1 (Support majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | Carl: “As a young boy, I saw this team lift its first super bowl. We have won 3 more since then and we have become a franchise renowned throughout the country. We love the team and what it stands for. They treat us well and are reasonable to us with their pricing and the fan experience at the stadium is second to none. I want our team to become the greatest franchise in the US and I want us, as fans, to be an integral part of it. I think that this stadium is just a new chapter in the relationship between the team and the city. A new stadium will reinvigorate fans and make them proud to support a team at the cutting edge of technology and entertainment. The new stadium will also bring in fans around the country that are excited to see how their team is now in the new stadium. We are willing to incur some of the indirect costs that come with public funding, and will support the team no matter what. For all these reasons, I strongly support public funding” | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Resident_support.jpg"/>| 30 seconds - 1 minute
+2 | Same as TO1 row 1 | Same as TO1 row 1 | Same as TO1 row 1
+3 | Same as PO2 row 1 | Same as PO2 row 1 | Same as PO2 row 1
+4 | Transition to Scene 5 (Stadium is not funded) | None | 1 second
+
+### RP2 (Against majority public funding)
+\# | Voice Over/descriptions | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | Carl: “As a young boy, I saw this team lift its first super bowl. We have won 3 more since then and we have become a franchise renowned throughout the country. We love the team and what it stands for. They treat us well and are reasonable to us with their pricing and the fan experience at the stadium is second to none. However, our unconditional love for the team has gone unrewarded. The team has continually increased the number of premium seats, leaving us regular fans with less and less seats. As a result, ticket prices have skyrocketed in recent years, to the point where it is no longer worth going to a game. By using public money to fund the stadium, the government is essentially supporting this system of exploitation and is telling us, the people that have voted them in, that we value money over our constituents. Further, 700 people will have to relocate to the proposed site. We simply do not have the capabilities to relocate everyone, and it is not in the government’s best interest to do so. We have been in some very tough economic times recently, with prices of consumer goods rising, making it hard for many of us to get by. Taking on more debt with this project will only worsen the situation, which is why I am against public funding." | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Resident_against.jpg"/> | 30 seconds - 1 minute
+2 | Same as TO2 row 1 | Same as TO2 row 1 | Same as TO2 row 1
+3 | Same as PO1 row 1 | Same as PO1 row 1 | Same as PO1 row 1
+4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
