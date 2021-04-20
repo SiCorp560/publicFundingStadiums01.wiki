@@ -4,7 +4,7 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 ### Politician 
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | User has two choices: <br/>&nbsp;&nbsp;(A) Support majority public funding <br/>&nbsp;&nbsp; (B) Against majority public funding. <br/> If (A), then go to (PO 1). <br/> If (B), then go to (PO 2) | ![]() | 5 - 10 seconds
+1 | User has two choices: <br/>&nbsp;&nbsp;(A) Support majority public funding <br/>&nbsp;&nbsp; (B) Against majority public funding. <br/> If (A), then go to (PO 1). <br/> If (B), then go to (PO 2) | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2020.png) | 5 - 10 seconds
 ### PO1 (Support majority public funding)
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
