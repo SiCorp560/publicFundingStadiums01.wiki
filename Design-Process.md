@@ -115,5 +115,5 @@ Renomy. (2020). Stadium Developments: Creating a Window of Opportunity for Inves
 
 Archello. (n.d.) Boston City Hall Council Chambers. Retrieved from https://archello.com/project/boston-city-hall-council-chambers
 
-#Final Decision
+# Final Decision
 All three storyboards have their advantages and disadvantages. After weighing the pros and cons, we ended up choosing storyboard 1 because it has the most depth, as well as opportunities to explore different perspectives, while not overloading the user with information.  Storyboard 3 was far too simple of a storyline, and there was not much depth or room to explore perspectives. Further, we felt that the constraints of talking while having dinner was too strict and did not allow for much branching or user interaction. It was the least developed storyline, so we did not consider it much when choosing the final storyboard. We chose storyboard 1 over storyboard 2 because in storyboard 2 the user only gets to experience the situation from the owner’s perspective. Although the characters themselves offer a perspective in storyboard 2, the user cannot take control of them and see the experience from their eyes. As a result, we ended up choosing storyboard 1 so that users can get more freedom.
