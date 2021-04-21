@@ -102,6 +102,11 @@ Written tasks
 * Simon -> Feedback
 * Mark -> Meeting notes
 
+Deadline
+* Wireframe: April 20th
+* Prototype: April 20th
+* Trailer: April 20th
+
 # <h2> Team debrief of Staging Post 2
 The three qualities that we decided to evaluate our peers on are meeting deadlines, clear communication, and engagement during meetings. The most important takeaways that we carried over to staging post 3 were being timely and finishing before deadlines in order to have time for flexibility. We also continued to meet weekly to check-in on progress of our deliverables. Lastly, we improved our communication strategies so that everyone was on the same page throughout the process.
 
