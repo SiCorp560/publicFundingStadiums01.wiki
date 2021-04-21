@@ -49,7 +49,7 @@ _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who 
 # Prototype
 The prototype takes form in many slides linked together. To navigate, start from Scene 1 and then the slides will have the navigation instruction depending on the user choices.
 
-Intructors: Please use CMU email to access the files. Let us know if you encounter any difficulties
+Intructors: Please use CMU email to access the files. If you are using windows, open the videos in drive. Let us know if you encounter any difficulties
 
 Link to Entire Prototype folder: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)<br/>
 Links to the distinct slides of scenes: <br/>
