@@ -10,6 +10,6 @@ Other smaller pieces of feedback, such as any concerns with the narrative’s fi
 
 <h2> Staging Post 2 Feedback
 
-This time, the bulk of our feedback for Staging Post 2 came from the actual submission and professor's notes. In general, our submission turned out to be well-organized and adequately filled out. Most of the aspects that we could improve upon involved the degree of detail that we went into for each section. For example, there were a handful of places where having more information present could help readers understand the context of what we wish to achieve.
+This time, the bulk of our feedback for Staging Post 2 came from the actual submission and professor's notes. In general, our submission turned out to be well-organized and adequately filled out. Most of the aspects that we could improve upon involved the degree of detail that we went into for each section. For specifically, there were a handful of places where having more information would've help readers understand the context of what we wish our project to achieve.
 
-To this end, we dedicated much more time to fleshing out any place where
+To this end, we dedicated much more time to fleshing out any places where we believed information as lacking.
