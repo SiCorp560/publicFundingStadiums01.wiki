@@ -7,3 +7,7 @@ This change in the story relates to another bit of feedback we were given. While
 The last major piece of criticism was that our story didn’t give enough opportunities for the viewer to interact, beyond simply assessing their surroundings and making a final decision. In our current version, the viewer now has several chances to influence the direction of the story and how they experience it. The beginning lets the viewer choose one of three perspectives, which also allowed us to address the lack of representation for certain groups. Only the politician was given a first-person perspective in the initial version, but now the team manager and a residential representative can also be played.
 
 Other smaller pieces of feedback, such as any concerns with the narrative’s finer details, have been addressed during the process of redefining the story and performing further research. The document containing the feedback from Staging Post 1 can be found here: https://docs.google.com/document/d/1MdM9UNCxC-cwRtoaIatM52KTnSZQm5uCZGtPGqrmhBg/edit#
+
+<h2> Staging Post 2 Feedback
+
+f
