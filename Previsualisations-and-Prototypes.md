@@ -49,4 +49,4 @@ _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who 
 # Prototype
 
 # Trailer
-![[TRAILER](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2002.png)](https://www.youtube.com/watch?v=tual53qA_aM)
+[![YouTube](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2002.png)](https://www.youtube.com/watch?v=tual53qA_aM)
