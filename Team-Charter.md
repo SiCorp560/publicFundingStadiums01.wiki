@@ -107,6 +107,9 @@ Deadline
 * Prototype: April 20th
 * Trailer: April 20th
 
+[Prototype Planning](https://docs.google.com/document/d/1MiRgXSZgVgPhdPAvcvlrnmRH09LMG2HekoNFelmlj1w/edit)
+[Trailer Planning](https://docs.google.com/document/d/1JdI7a2pxUbw8d9scTgO3hRRVCqDesK-SYSnyI5VnsXM/edit)
+
 # <h2> Team debrief of Staging Post 2
 The three qualities that we decided to evaluate our peers on are meeting deadlines, clear communication, and engagement during meetings. The most important takeaways that we carried over to staging post 3 were being timely and finishing before deadlines in order to have time for flexibility. We also continued to meet weekly to check-in on progress of our deliverables. Lastly, we improved our communication strategies so that everyone was on the same page throughout the process.
 
