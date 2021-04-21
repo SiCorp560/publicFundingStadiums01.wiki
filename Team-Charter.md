@@ -107,7 +107,7 @@ Deadline
 * Prototype: April 20th
 * Trailer: April 20th
 
-[Prototype Planning](https://docs.google.com/document/d/1MiRgXSZgVgPhdPAvcvlrnmRH09LMG2HekoNFelmlj1w/edit)
+[Prototype Planning](https://docs.google.com/document/d/1MiRgXSZgVgPhdPAvcvlrnmRH09LMG2HekoNFelmlj1w/edit)<br/>
 [Trailer Planning](https://docs.google.com/document/d/1JdI7a2pxUbw8d9scTgO3hRRVCqDesK-SYSnyI5VnsXM/edit)
 
 # <h2> Team debrief of Staging Post 2
