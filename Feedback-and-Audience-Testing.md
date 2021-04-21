@@ -12,8 +12,12 @@ Other smaller pieces of feedback, such as any concerns with the narrative’s fi
 
 This time, the bulk of our feedback for Staging Post 2 came from the actual submission and professor's notes. In general, our submission turned out to be well-organized and adequately filled out. Most of the aspects that we could improve upon involved the degree of detail that we went into for each section. For specifically, there were a handful of places where having more information would've help readers understand the context of what we wish our project to achieve.
 
-To this end, we dedicated much more time to fleshing out any places where we believed information as lacking. Starting off, we included our reasoning for choosing our final storyboard at the end of the Design Process page. It addresses some of the criticisms pertaining to the storyboards, as well as our overall thoughts on the matter. The rest of our work was collated into the Previsualizations and Prototypes page. The wireframe (based on Storyboard 1) has had its dialogue rewritten, and many of its images depicting the multiple perspectives have similarly been updated. The prototype is a series of slides that adopt each of the perspectives, and provide ample opportunity to obtain a grasp of the environment. The trailer summarizes our story while touching upon all of the necessary points.
+To this end, we dedicated much more time to fleshing out any places where we believed information as lacking. Starting off, we included our reasoning for choosing our final storyboard at the end of the Design Process page. It addresses some of the criticisms pertaining to the storyboards, as well as our overall thoughts on the matter. The rest of our work was collated into the Previsualizations and Prototypes page. The wireframe (based on Storyboard 1) has had its dialogue rewritten, and many of its images depicting the multiple perspectives have similarly been updated. The prototype is a series of slides that adopt each of the perspectives and provide ample opportunity to obtain a grasp of the environment. The trailer summarizes our story while touching upon all of the necessary points.
 
 <h2> Playtesting Round 1
 
-h
+Selected Feedback: 
+
+Person 1: She said that the trailer does a good job of conveying the seriousness of the topic with its tone. She understood the gravity of the situation pretty quickly. However, she had trouble understanding a few of the lines, so the pacing of the trailer might need to be modified. Given the time constraint of only 30 seconds, this will be hard but it will be incorporated into staging post #4
+
+Person 2: She said that the model is very good and is able to capture the setting of the experience in an immersive manner. However, she stated that the trailer was vague with regards to what the experience actually was(Debate or a Promotion for a new stadium). The revised trailer will make it clear exactly what the experience is to reduce the confusion.
