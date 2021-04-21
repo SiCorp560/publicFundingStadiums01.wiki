@@ -12,6 +12,4 @@ Other smaller pieces of feedback, such as any concerns with the narrative’s fi
 
 This time, the bulk of our feedback for Staging Post 2 came from the actual submission and professor's notes. In general, our submission turned out to be well-organized and adequately filled out. Most of the aspects that we could improve upon involved the degree of detail that we went into for each section. For specifically, there were a handful of places where having more information would've help readers understand the context of what we wish our project to achieve.
 
-To this end, we dedicated much more time to fleshing out any places where we believed information as lacking. Starting off, we included our reasoning for choosing our final storyboard at the end of the Design Process page. It addresses some of the criticisms pertaining to the storyboards, as well as our overall thoughts on the matter.
-
-The rest of our work was collated into the Pre-visualization and Prototype page
+To this end, we dedicated much more time to fleshing out any places where we believed information as lacking. Starting off, we included our reasoning for choosing our final storyboard at the end of the Design Process page. It addresses some of the criticisms pertaining to the storyboards, as well as our overall thoughts on the matter. The rest of our work was collated into the Previsualizations and Prototypes page. The wireframe (based on Storyboard 1) has had its dialogue rewritten, and many of its images depicting the multiple perspectives have similarly been updated. The prototype
