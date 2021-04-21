@@ -93,11 +93,11 @@ Written Tasks
 # <h2> Staging Post #3 Roles
 
 Deliverable Breakdown
-Simon -> Wireframe
-Bhargav, Jacky, Clement -> Prototype
-Mark -> Trailer
+* Simon -> Wireframe
+* Bhargav, Jacky, Clement -> Prototype
+* Mark -> Trailer
 
 Written tasks
-Bhargav -> Competitive Audit
-Simon -> Feedback
-Mark -> Meeting notes
+* Bhargav -> Competitive Audit
+* Simon -> Feedback
+* Mark -> Meeting notes
