@@ -47,7 +47,7 @@ _Summary_: It is time to decide! Pick a character and make a decision about whet
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? Who was affected the most?
 
 # Prototype
-Link to Prototype: ![Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)
+Link to Prototype: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)
 
 
 # Trailer
