@@ -45,3 +45,7 @@ _Summary_: The cross-examination begins, with each side asking the other the mos
 _Summary_: It is time to decide! Pick a character and make a decision about whether the stadium should be funded. 
 #### [Scene 5](https://github.com/PublicStads/publicFundingStadiums01/wiki/Wireframe-Scene-5)
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? Who was affected the most?
+
+# Prototype
+
+# Trailer
