@@ -47,7 +47,12 @@ _Summary_: It is time to decide! Pick a character and make a decision about whet
 _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who lost? Who was affected the most?
 
 # Prototype
-Link to Prototype: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)
+The prototype takes form in many slides linked together. To navigate, start from Scene 1 and then the slides will have the navigation instruction depending on the user choices.
+
+Link to Entire Prototype folder: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)
+Links to the distinct slides of scenes:
+[Scene 1](https://docs.google.com/presentation/d/1ipXIUWvAcKlLuQY_QtHOoXyaEZzLl-E8FCB3lR-B8To)<br/>
+Scene
 
 
 # Trailer
