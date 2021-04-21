@@ -87,3 +87,7 @@ Written Tasks
 - The largest issue that we have faced after completing staging post 1 is the availability of the team members. We did not have a coherent and organized way to set up meetings and make sure every group member was able to attend them. In order to solve that issue in the process of creating staging post 2 we have created a table of timeslots indicating when each group member is available. This way after each meeting we are able to address the table, and easily figure out when to setup the next team meeting. <br>
 
 - Another issue that we had is that we did check each other's work until everyone was finished. This led to various issues such as one group member misunderstanding the task and spending a lot of time doing the wrong thing. In order to solve that we decided to have more frequent short meetings throughout the week in order to check each other's work and make sure everyone is on track.
+
+
+
+# <h2> Staging Post #3 Roles
