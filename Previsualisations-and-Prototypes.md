@@ -49,10 +49,24 @@ _Summary_: View the consequences of the decisions made in Scene 4. Who won? Who 
 # Prototype
 The prototype takes form in many slides linked together. To navigate, start from Scene 1 and then the slides will have the navigation instruction depending on the user choices.
 
-Link to Entire Prototype folder: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)
-Links to the distinct slides of scenes:
+Link to Entire Prototype folder: [Here](https://drive.google.com/drive/folders/1UsSrau4MniHjGvVk7nJ-eF-lJt_uPIYd)<br/>
+Links to the distinct slides of scenes: <br/>
 [Scene 1](https://docs.google.com/presentation/d/1ipXIUWvAcKlLuQY_QtHOoXyaEZzLl-E8FCB3lR-B8To)<br/>
-Scene
+[Scene 2 (P)](https://docs.google.com/presentation/d/1oTDNeV-BZtOG2naC_OiCkwnSL1RjLtgAmLmhtxDZoHM)<br/>
+[Scene 2 (R)](https://docs.google.com/presentation/d/1s_w0XX9gZNf4HtsnhNZgYaU4RHLvRVUgKJe9t8VFdP4)<br/>
+[Scene 2 (T)](https://docs.google.com/presentation/d/1oUmg13fL4fmtlL9rsCfjlasS2fuiS6gfEuHLVOFc7ZM)<br/>
+[Scene 3 (P)](https://docs.google.com/presentation/d/1qAZSEsoc9WWcafqlStB_q61Duzry4z5PhLwFj-1EyMc)<br/>
+[Scene 3 (R)](https://docs.google.com/presentation/d/1ITNkI-chmk0B6o8O_0wEKI9oQjVEyTj8iJAxTSm03Y0)<br/>
+[Scene 3 (T)](https://docs.google.com/presentation/d/1RpxLEhuVwPmBgIDJOuzhHSQW2zX4w5AMqhTEYeOVRgo)<br/>
+[Scene 4 (P)](https://docs.google.com/presentation/d/1GbCQ8-CI5z54HeK0MftA8xmloB0DCYKV96d4s_UV8gc)<br/>
+[Scene 4 (R)](https://docs.google.com/presentation/d/1Rjn2y0clPeUiltBRgu8cgdtYnZ1j0cJNqCzpHVtFipI)<br/>
+[Scene 4 (T)](https://docs.google.com/presentation/d/1hS4tlB6NAinQRyHUG7niSvJp8Np2njXUQzDVuaUxOpE)<br/>
+[Scene 5 (P, Built)](https://docs.google.com/presentation/d/1-rT2Rs-7E9ahGazKz59475o_s3_JlJdqG3_bF0KWiQ0)<br/>
+[Scene 5 (P, Not Built)](https://docs.google.com/presentation/d/1OzkJcWBpCRLFFcAEXzDj8AXcvE3g34Cnf8NAkNNjDSQ)<br/>
+[Scene 5 (R, Built)](https://docs.google.com/presentation/d/1BnC9z1jKN0giTI2IwpsyVZkqGrJeTKGPNOD2-yeHgsY)<br/>
+[Scene 5 (R, Not Built)](https://docs.google.com/presentation/d/1zWKIA3ijl8LbBHczHEA96SV_tjCWApwMWcjH4xQfF2I)<br/>
+[Scene 5 (T, Built)](https://docs.google.com/presentation/d/1M5S3JPFSrXAMuNuEg1O6lanMwh4Ozy7qVAjwRDoLJgs)<br/>
+[Scene 5 (T, Not Built)](https://docs.google.com/presentation/d/1l1iOXpOleqMdsuH958c0ZA2j-CalR_n5WiuNjwAWC-w)<br/>
 
 
 # Trailer
