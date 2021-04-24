@@ -66,7 +66,7 @@ Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
 Mark Vorobyev | After 6:00pm | Not free | After 6:00pm | Not free | After 6:00pm | 12:00pm-4:00pm | 5:00pm - 7:00pm
 Bhargav Hadya | After 4:00pm | After 1:40pm | After 4:30pm | Not free | After 4:30pm | All-day(May 1st, busy between 3-7) |  All-day
 Clement Ou | After 4:30 pm | After 4:00 pm | After 4:30 pm | After 4:00 pm | After 4:30 pm | 2:00pm - 5:00pm | All day
-Simon Corpuz | 10am-1pm, 4pm-5pm, after 7pm | After 2pm (may change due to another project) | 10:00am - 1:00pm, 4:00pm - 6:00pm | After 7:00pm (Midterms on March 11) | 2pm-5pm, after 7pm | All day | All day 
+Simon Corpuz | 10am-1pm, 4pm-5pm, after 7pm | After 2pm (may change due to another project) | 10:00am - 1:00pm, 4:00pm - 6:00pm | 2pm-5pm, after 7pm | 2pm-5pm, after 7pm | All day | All day 
 Jacky He | After 4:00pm | After 6:00pm  | After 4:00pm, before 7:00pm  | Not free | After 2:00pm | All day | All day
 
 # <h2> **Communication Amendment**
