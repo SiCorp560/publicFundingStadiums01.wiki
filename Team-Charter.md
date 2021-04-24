@@ -51,7 +51,7 @@ There should be no conflicts in our team as we all have a similar understanding 
 the resources that the team will have to reference are articles, pictures, and academic research papers. 
 Team Brainstorming google document: https://docs.google.com/document/d/1Bj1g_8JvK9jpy86LUWgs-zT6kSz9CfdZR_sWvsIuz-Y/edit?usp=sharing
 
-# <h2> **When is everyone free?**
+# <h2> **When is everyone free? Staging post 1,2,3**
 Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | ------------ | ------------
 Mark Vorobyev | After 4:00pm | Not free | After 4:00pm | Not free | After 4:00pm | All day | 5:00pm - 7:00pm
@@ -59,6 +59,15 @@ Bhargav Hadya | After 4:00pm (Midterm on March 15) | After 1:40pm | After 4:30pm
 Clement Ou | After 4:30 pm | After 4:00 pm | After 4:30 pm | After 4:00 pm | After 4:30 pm | 2:00pm - 5:00pm | All day
 Simon Corpuz | 10:00am - 1:00pm, after 7:00pm | After 6:00pm | 10:00am - 1:00pm, 4:00pm - 6:00pm (Midterms on March 10) | After 7:00pm (Midterms on March 11) | 2:00pm - 5:00pm, after 7:00pm | All day | Not 4:00pm - 5:00pm
 Jacky He | After 4:00pm | After 6:00pm (Midterm on March 9) | After 4:00pm, before 7:00pm (Midterm on March 10) | Not free | After 2:00pm | All day | All day
+
+# <h2> **When is everyone free? staging post 4**
+Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | ------------ | ------------
+Mark Vorobyev | After 6:00pm | Not free | After 6:00pm | Not free | After 6:00pm | 12:00pm-4:00pm | 5:00pm - 7:00pm
+Bhargav Hadya | After 4:00pm | After 1:40pm | After 4:30pm | Not free | After 4:30pm | All-day(May 1st, busy between 3-7) |  All-day
+Clement Ou | After 4:30 pm | After 4:00 pm | After 4:30 pm | After 4:00 pm | After 4:30 pm | 2:00pm - 5:00pm | All day
+Simon Corpuz | 10am-1pm, 4pm-5pm, after 7pm | After 2pm (may change due to another project) | 10:00am - 1:00pm, 4:00pm - 6:00pm | After 7:00pm (Midterms on March 11) | 2pm-5pm, after 7pm | All day | All day 
+Jacky He | After 4:00pm | After 6:00pm  | After 4:00pm, before 7:00pm  | Not free | After 2:00pm | All day | All day
 
 # <h2> **Communication Amendment**
 * Messages on discord have to be acknowledged with a reaction or replied to. That way we know if someone has seen the message. Even if the message doesn’t affect you please react to it so that we know you have seen it. 
