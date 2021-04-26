@@ -59,4 +59,6 @@ To better understand the audience of our VR experience, we have developed 5 pers
 
 ### The Appeal from our VR Experience
 
+## Conclusion
+
 # The Goal
