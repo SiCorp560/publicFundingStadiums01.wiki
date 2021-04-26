@@ -25,4 +25,7 @@ More detailed descriptions about our ideation process can be found [here](https:
 
 # The Audience
 
+## Discussion About Personas
+
+
 # The Goal
