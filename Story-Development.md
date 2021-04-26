@@ -5,6 +5,11 @@ Our initial idea was to focus on the much neglected perspective of politicians i
 However, we also wanted a balance of perspective in our story. The perspectives we wanted to include were politicians, sports owners, economists, residents, media, and the small business community. More detailed descriptions about the perspectives can be found [here](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives)
 
 # Further Ideation
+Upon further ideation, we sought to have our experience take place in a fictional city called XCity. The city have been granted government subsidy that would allow it to construct a new sports stadium. The viewer of the VR experience would make the final decision of whether to build the stadium or not after hearing from the various perspectives above. We didn't want to place any dominant viewpoint on a pedestal above the others, so we settled for a relatively unbiased way of storytelling.
+
+When the final decision is announced, we would show the viewer the consequence of their decision in a slideshow style presentation. Regardless of the decision, some people will be better off than others. This allows us to keep an unbiased point of view.
+
+More detailed descriptions about our ideation process can be found [here](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
 
 # Three Initial Storyboards
 
