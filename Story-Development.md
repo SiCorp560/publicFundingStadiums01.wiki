@@ -1,6 +1,18 @@
-# Initial Idea
+# Initial Rudimentary Idea
 
-# Ideation
+# Further Ideation
+
+# Three Initial Storyboards
+
+# Final Storyboard
+
+# Wireframe
+
+# Prototype
+
+# Playtesting
+
+# Final Story
 
 # The Audience
 
