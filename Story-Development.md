@@ -25,6 +25,8 @@ More detailed descriptions about our ideation process can be found [here](https:
 
 # The Audience
 
+To better understand the audience of our VR experience, we have developed 5 personas to help us determine how our experience will be received by them.
+
 ## Discussion About Personas
 ![Persona1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona1.png)
 
