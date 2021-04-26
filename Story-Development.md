@@ -1,5 +1,9 @@
 # Initial Rudimentary Idea
 
+Our initial idea was to focus on the much neglected perspective of politicians in the issue of public funding. We thought that politicians represent a unique and important perspective since they are underrepresented in many discussions in the media, but they are the top level decision makers who dictate whether a stadium gets the public money or not. We wanted a story that would make our audience sympathize more with the tough decisions that politicians need to make by making them experience the immense pressure from both the public and the sports owners in a VR experience. 
+
+However, we also wanted a balance of perspective in our story. The perspectives we wanted to include were politicians, sports owners, economists, residents, media, and the small business community. More detailed descriptions about the perspectives can be found [here](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives)
+
 # Further Ideation
 
 # Three Initial Storyboards
