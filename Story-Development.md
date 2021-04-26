@@ -26,6 +26,6 @@ More detailed descriptions about our ideation process can be found [here](https:
 # The Audience
 
 ## Discussion About Personas
-
+![Persona1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona1.png)
 
 # The Goal
