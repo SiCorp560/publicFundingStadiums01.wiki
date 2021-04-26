@@ -28,4 +28,12 @@ More detailed descriptions about our ideation process can be found [here](https:
 ## Discussion About Personas
 ![Persona1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona1.png)
 
+![Persona2](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona2.png)
+
+![Persona3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona3.png)
+
+![Persona4](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona4.png)
+
+![Persona5](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona5.png)
+
 # The Goal
