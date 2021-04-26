@@ -28,12 +28,32 @@ More detailed descriptions about our ideation process can be found [here](https:
 ## Discussion About Personas
 ![Persona1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona1.png)
 
+### Influence/Power
+
+### The Appeal from our VR Experience
+
 ![Persona2](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona2.png)
+
+### Influence/Power
+
+### The Appeal from our VR Experience
 
 ![Persona3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona3.png)
 
+### Influence/Power
+
+### The Appeal from our VR Experience
+
 ![Persona4](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona4.png)
 
+### Influence/Power
+
+### The Appeal from our VR Experience
+
 ![Persona5](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona5.png)
+
+### Influence/Power
+
+### The Appeal from our VR Experience
 
 # The Goal
