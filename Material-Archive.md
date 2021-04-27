@@ -17,12 +17,15 @@ This page more closely describes the various perspectives involved in stadium fu
 ### [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
 This page has the original story idea for our VR experience. Instead of taking direct control of multiple POVs, this initial story takes place from the eyes of only one person. You play as a city council member as you hear secondhand information from various sources based on the above "Perspectives", making your final decision after everyone has spoken their piece. For the sake of time, many perspectives had to be removed or otherwise combined into one of the three perspectives in the final product.
 
-### [Elevator Pitch] (https://github.com/PublicStads/publicFundingStadiums01/wiki/Elevator-Pitch)
+### [Elevator Pitch](https://github.com/PublicStads/publicFundingStadiums01/wiki/Elevator-Pitch)
 This page is the elevator pitch that describes the entirety of our project in its earliest form.
 
 # Staging Post 2
 
 ### [Design Process](https://github.com/PublicStads/publicFundingStadiums01/wiki/Design-Process)
-This page acts as an index for all three of our brainstormed story ideas during Staging Post 2. It contains a watered-down version of our Staging Post 1 story, as well as two other potential concepts. As seen in the "Final Decision" section towards the end, we ended up choosing the first option as our final product's
+This page acts as an index for all three of our brainstormed story ideas during Staging Post 2. It contains links to multiple pages describing a watered-down version of our Staging Post 1 story, as well as two other potential concepts. As seen in the "Final Decision" section towards the end, we ended up choosing the first option as our final product's plot.
 
 # Staging Post 3
+
+### [Previsualizations and Prototypes](https://github.com/PublicStads/publicFundingStadiums01/wiki/Previsualisations-and-Prototypes)
+This page contains all of the vital items pertaining to Staging Post 3. First, the wireframe based on the previous storyboards. The layout is the same, with an index linking to various pages.
