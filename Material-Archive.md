@@ -1,11 +1,28 @@
+# Important Throughout
+
+### [Feedback and Audience Testing](https://github.com/PublicStads/publicFundingStadiums01/wiki/Feedback-and-Audience-Testing)
+This page contains all of the feedback we received from various sources, covering all staging posts. In particular, this feedback also includes audience playtesting from Staging Posts 3 and 4.
+
+### [Meeting Notes](https://github.com/PublicStads/publicFundingStadiums01/wiki/Meeting-Notes)
+This page is a catalogue of our meetings. It details every day that we met as a group to work on the project, as well as each meeting's purpose.
+
 # Staging Post 1
 
 ### [Sports and Culture](https://github.com/PublicStads/publicFundingStadiums01/wiki/Sport-and-Culture)
 This page contains the background information we gathered for Staging Post 1. Here, we describe the controversy of public funding and how the cultures of the people involved influence their beliefs. We then go into detail on the stakeholders who would be affected by the funding (or lack thereof) of a stadium, such as the local residents or the team associated with the stadium. There is also a reference section that cites many of the sources we took our research from.
 
+### [Perspectives](https://github.com/PublicStads/publicFundingStadiums01/wiki/Perspectives)
+This page more closely describes the various perspectives involved in stadium funding. There are four sides described here - Politicians, Sports Owners, Economists, Residents, and Media - all with more complex divisions within them. Once again, there is a reference section
+
 ### [Storytelling](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
-This page has the original story idea for our VR experience. Instead of taking direct control of multiple perspectives, this initial story takes place from the eyes of only one perspective. You play as a city council member as you hear secondhand information from various sources, making your final decision after everyone has spoken their piece. For the sake of time, many perspectives had to be removed or otherwise combined into one of the three perspectives in the final product.
+This page has the original story idea for our VR experience. Instead of taking direct control of multiple POVs, this initial story takes place from the eyes of only one person. You play as a city council member as you hear secondhand information from various sources based on the above "Perspectives", making your final decision after everyone has spoken their piece. For the sake of time, many perspectives had to be removed or otherwise combined into one of the three perspectives in the final product.
+
+### [Elevator Pitch] (https://github.com/PublicStads/publicFundingStadiums01/wiki/Elevator-Pitch)
+This page is the elevator pitch that describes the entirety of our project in its earliest form.
 
 # Staging Post 2
+
+### [Design Process](https://github.com/PublicStads/publicFundingStadiums01/wiki/Design-Process)
+This page acts as an index for all three of our brainstormed story ideas during Staging Post 2. It contains a watered-down version of our Staging Post 1 story, as well as two other potential concepts. As seen in the "Final Decision" section towards the end, we ended up choosing the first option as our final product's
 
 # Staging Post 3
