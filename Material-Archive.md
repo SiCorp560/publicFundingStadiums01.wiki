@@ -1,5 +1,8 @@
 # Important Throughout
 
+### [Team Charter](https://github.com/PublicStads/publicFundingStadiums01/wiki/Team-Charter)
+This page holds what is debatably the most important document in all of our project: our team's charter. It outlines all of the overarching deadlines, as well as our meeting times and each person's skills and personal goals to complete.
+
 ### [Feedback and Audience Testing](https://github.com/PublicStads/publicFundingStadiums01/wiki/Feedback-and-Audience-Testing)
 This page contains all of the feedback we received from various sources, covering all staging posts. In particular, this feedback also includes audience playtesting from Staging Posts 3 and 4.
 
@@ -24,6 +27,9 @@ This page is the elevator pitch that describes the entirety of our project in it
 
 ### [Design Process](https://github.com/PublicStads/publicFundingStadiums01/wiki/Design-Process)
 This page acts as an index for all three of our brainstormed story ideas during Staging Post 2. It contains links to multiple pages describing a watered-down version of our Staging Post 1 story, as well as two other potential concepts. As seen in the "Final Decision" section towards the end, we ended up choosing the first option as our final product's plot.
+
+### [Project Diary](https://github.com/PublicStads/publicFundingStadiums01/wiki/Project-Diary)
+This page holds something of a diary throughout Staging Post 2. Although it was foregone in favor of the "Meeting Notes" page, it still offers some insight into our brainstorming of the story ideas presented in the "Design Process" page.
 
 # Staging Post 3
 
