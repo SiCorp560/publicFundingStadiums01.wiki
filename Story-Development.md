@@ -35,7 +35,7 @@ To better understand the audience of our VR experience, we have developed 5 pers
 Paul John Doe is an average person, which means he does not have lots of power over the decision making process in the subject matter. In addition, because of his lack of involvement in sports, he might not be very interested in the VR experience. However, Paul John Doe has the ability to spread his opinion among his social circle and facilitate more discourse even though such discourse might not be big enough to change the entire situation surrounding the topic.
 
 ### The Appeal from our VR Experience
-One possible appeal from our VR Experience could be that we're really just screwed for this thing
+Since Paul John Doe is an average person, he might care about the amount of taxation that he is obliged to pay. Therefore, he could potentially be influenced by the appeal to logos in the arguments put forth by residents that are against public funding: that either taxes would go up or public services might be cut to pay for the stadium if it is publicly funded.
 
 ![Persona2](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona2.png)
 
