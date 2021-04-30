@@ -32,7 +32,7 @@ To better understand the audience of our VR experience, we have developed 5 pers
 ![Persona1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona1.png)
 
 ### Influence/Power
-Paul John Doe is an average person, which means he does not have lots of power over the decision making process in the subject matter. In addition, because of his lack of involvement in sports, he might not be very interested in the VR experience. However, Paul John Doe has the ability to spread his opinion among his social circle and facilitate more discourse even though such discourse might not be big enough to change the entire situation surrounding the topic.
+Paul John Doe is an average person, which means he does not have lots of power over the decision making process in the subject matter. He is a primary stakeholder in the issue because even though he does not have the decision power, but his life could be impacted by the decision made at the top level. Because of his lack of involvement in sports, he might not be very interested in the VR experience. However, Paul John Doe has the ability to spread his opinion among his social circle and facilitate more discourse even though such discourse might not be big enough to change the entire situation surrounding the topic.
 
 ### The Appeal from our VR Experience
 Since Paul John Doe is an average person, he might care about the amount of taxation that he is obliged to pay. Therefore, he could potentially be influenced by the appeal to logos in the arguments put forth by residents that are against public funding: that either taxes would go up or public services might be cut to pay for the stadium if it is publicly funded.
@@ -40,8 +40,10 @@ Since Paul John Doe is an average person, he might care about the amount of taxa
 ![Persona2](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona2.png)
 
 ### Influence/Power
+Saul Broodman is also a primary stakeholder in this issue because his life could also be affected by it under the assumption that the debate takes place near his residency (rather than at some imaginary city). Since he is a political science major, it is also possible that he has connections with people in power. Therefore, in this way, he might in fact be a key stakeholder in the issue, capable of changing the situation by voicing his opinions. Furthermore, his sports background in baseball gives him more vested interest in the topic
 
 ### The Appeal from our VR Experience
+The topic of our VR Experience itself should generate be interesting enough to Saul Broodman. 
 
 ![Persona3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona3.png)
 
