@@ -64,9 +64,12 @@ Our VR Experience might not be appealing to Blyth in the same way it is to other
 ![Persona5](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona5.png)
 
 ### Influence/Power
+Sam is a key stakeholder in the issue. As a sports photographer, she is highly likely associated with the media. This means that she can potentially influence the way the media portrays the issue. Sam also has ties with different sports teams, so she is directly a beneficiary of public funding of stadiums. 
 
 ### The Appeal from our VR Experience
+Considering personal interests, Sam might be initially supportive of public funding of stadiums. However, we learned that she is frustrated by social conflicts, discrimination and inequality. This makes it possible for her to be against public funding of stadium after hearing the arguments among the residents. 
 
 ## Conclusion
+In o
 
 # The Goal
