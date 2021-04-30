@@ -48,8 +48,10 @@ The topic of our VR Experience itself should be interesting enough for Saul Broo
 ![Persona3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona3.png)
 
 ### Influence/Power
+John John Doe's influence/power situation is similar to that of Paul John Doe's. John John Doe is also a primary stakeholder (because he will be affected by the issue), but does not have significant power to sway public discourse in one way or the other. Similar to Paul, the extent of John's influence is limited to his social circle.
 
 ### The Appeal from our VR Experience
+John spends much of his time bettering his community and wants to feel proud of his community. This would likely make him support public funding of stadium since a primary argument for it is civic pride. Therefore, the appeal to pathos utilized in the speech by Carl in Scene 4 might sway him in support of public funding. However, hearing David's story in Scene 3 (R) might also make him consider going against public funding because he might sympathize with David's situation. Overall, the VR Experience would provide an balanced view of the issue so that John could be more informed when it comes to the topic.
 
 ![Persona4](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona4.png)
 
