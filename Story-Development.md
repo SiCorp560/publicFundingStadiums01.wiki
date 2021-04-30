@@ -43,7 +43,7 @@ Since Paul John Doe is an average person, he might care about the amount of taxa
 Saul Broodman is also a primary stakeholder in this issue because his life could also be affected by it under the assumption that the debate takes place near his residency (rather than at some imaginary city). Since he is a political science major, it is also possible that he has connections with people in power. Therefore, in this way, he might in fact be a key stakeholder in the issue, capable of changing the situation by voicing his opinions. Furthermore, his sports background in baseball gives him more vested interest in the topic
 
 ### The Appeal from our VR Experience
-The topic of our VR Experience itself should generate be interesting enough to Saul Broodman. 
+The topic of our VR Experience itself should be interesting enough for Saul Broodman because it involves two major areas of interests for Saul (i.e. politics & sports). Furthermore, Saul has a feisty personality and likes to argue. The debate format of this experience would be especially engaging to him. As a sports fan, whichever side he takes, our experience has an opposing argument for his enjoyment. In other word, the logo appeal would be especially important for Saul. 
 
 ![Persona3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona3.png)
 
