@@ -70,6 +70,6 @@ Sam is a key stakeholder in the issue. As a sports photographer, she is highly l
 Considering personal interests, Sam might be initially supportive of public funding of stadiums. However, we learned that she is frustrated by social conflicts, discrimination and inequality. This makes it possible for her to be against public funding of stadium after hearing the arguments among the residents. 
 
 ## Conclusion
-In o
+In conclusion, we see that our target audience would be among those that have high influence over the topic. This would include those who have ties to sports media, politicians and those who are community leaders. Although our experience does not explicitly take a side (and it is intentionally designed to be that way), we believe that it is in the best interest of everyone to make sure that those who have the power are aware of all aspects of the situation so that they can make the most informed decisions.
 
 # The Goal
