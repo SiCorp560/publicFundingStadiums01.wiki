@@ -56,8 +56,10 @@ John spends much of his time bettering his community and wants to feel proud of 
 ![Persona4](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona4.png)
 
 ### Influence/Power
+Blyth might not be affected by the issue that much since he seems to be of high socioeconomic status. However, he does have a vested interest in VR. If this experience is received positively by him, then he could potentially initiate more VR experiences surrounding this topic and help improve upon the current VR experience.
 
 ### The Appeal from our VR Experience
+Our VR Experience might not be appealing to Blyth in the same way it is to other people. Regarding the storytelling, Blyth might find the economist argument (i.e. an appeal to ethos) helpful.
 
 ![Persona5](https://github.com/PublicStads/publicFundingStadiums01/blob/master/persona5.png)
 
