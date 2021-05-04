@@ -24,8 +24,9 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 ### Residential Representative Stadium Built with Majority Public Money
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | Isaac: “Hi everyone, thank you for coming to this meeting. I’d just like to take this time to go over the events of the past year. The obvious big thing that happened was the construction of the new stadium." | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2045.png) | 20 seconds
+1 | Isaac: “Hi everyone, thank you for coming to this meeting. I’d just like to take this time to go over the events of the past year. The obvious big thing that happened was the construction of the new stadium. The parking lot is still under construction." | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2045.png) | 20 seconds
 2 | Isaac: "The landscape of our neighborhood has been changing as a result, but hopefully in the long run this will be good for us as businesses grow and residents feel the effects of this growth.” [Uneasy chatter as screen fades to black] | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2047.png) | 20 seconds
+3 | [You turn around, and you see a completely different picture. People are walking down the street, protesting with flags, saying things like "no justice!". At the very moment, you see a building collapse at a distance for building the parking lot, and people crying because their home has been destroyed] | | 20 seconds.
 
 ### Residential Representative Stadium Not Built
 \# | Voice Over/Audio | Visuals | Duration
