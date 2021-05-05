@@ -1,3 +1,5 @@
-Bhargav Hadya:
-<br></br>
+## Bhargav Hadya:
 Bhargav researched the perspectives surrounding the cultural conflict. He looked into the different sides when these conflicts happened, and helped the team narrow down the perspectives that are represented in the experience. He also heavily contributed towards refining the research background so that the experience does not seem stereotypical and actually explores the nuances of the issue at hand. For the storytelling, he developed the speech portion of the experience in scene 4 and used rhetoric to make the speeches impact the users.  For the VR portion, he recorded and built some of the scenes in the prototype to show to the users for playtesting. 
+
+## Jacky He:
+Jacky helped work on the initial research on various perspectives of the issue. He helped incorporate the feedback from the instructors and further developed the perspectives and characters beyond their stereotypes. He helped develop the initial script for Scene 1 and Scene 2 of the VR experience. He also helped with making 3D models that can be used for the prototype and the trailer, as well as putting together voiceovers, screen recordings and background noises for some animatics in the prototype. He also linked together the different animatics for the prototype. Furthermore, he also contributed to making the personas and using them to ascertain the target audience of the VR experience.
