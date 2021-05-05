@@ -1,2 +1,3 @@
 Bhargav Hadya:
+<br></br>
 Bhargav researched the perspectives surrounding the cultural conflict. He looked into the different sides when these conflicts happened, and helped the team narrow down the perspectives that are represented in the experience. He also heavily contributed towards refining the research background so that the experience does not seem stereotypical and actually explores the nuances of the issue at hand. For the storytelling, he developed the speech portion of the experience in scene 4 and used rhetoric to make the speeches impact the users.  For the VR portion, he recorded and built some of the scenes in the prototype to show to the users for playtesting. 
