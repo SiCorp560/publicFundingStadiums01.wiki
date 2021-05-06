@@ -8,7 +8,7 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 ### Politician Stadium Not Built
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | [Scene fades in as telephone rings] Clive: “…Hey, Mike. It's Clive. Just…wanted to check in and see how you're doing. Things have…probably been a bit tough for you, since you got elected out of office. I mean…there's still a bright side, I think. That stuff you pointed out about" <br/><br/> [Applause as screen fades to black] | N/A ![]() |60-90 seconds
+1 | [Scene fades in as telephone rings] Clive: “…Hey, Mike. It's Clive. Just…wanted to check in and see how you're doing. Things have…probably been a bit tough for you, since you got elected out of office. And I don't know if the city's gonna thrive as well as it could've, ever since the Dragons moved out." <br/><br/> [Pause] <br/><br/> Clive: "…Actually, there is a bright side. That stuff you pointed out about it not being fair to the residents? They're actually doing pretty well now, thanks to those results. The money that would've gone to the stadium went towards infrastructure instead. The roads actually look pretty good, haha…" <br/><br/> [Pause] Clive: "…Well, I hope you're doing fine. And…I hope this is what you wanted. See you around, pal." <br/><br/> [Phone beeps as scene fades to black] | N/A ![]() | 60-90 seconds
 
 ## Team Manager
 ### Team Manager Stadium Built with Majority Public Money
