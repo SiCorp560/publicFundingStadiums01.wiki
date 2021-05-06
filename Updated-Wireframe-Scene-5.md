@@ -8,7 +8,7 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 ### Politician Stadium Not Built
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
-1 | [Scene fades in as telephone rings] Clive: “...Hello everyone. Thank you for coming to this event today. I would like to take this moment to reflect on the past year, and its effects on the city. XCity has never been more vibrant, and I’m happy to say that everything looks bright for our future. At the beginning of the year, the outlook wasn't too bright as the plans for a new stadium were not approved. But since then, the growth shown by our local small businesses has more than outweighed the benefits we would have encountered from the stadium. Although our sports teams have not been the greatest this year, I’m confident they will be able to make a rebound next year.” [Applause as screen fades to black] | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2042.png) |60-90 seconds
+1 | [Scene fades in as telephone rings] Clive: “…Hey, Mike. It's Clive. Just…wanted to check in and see how you're doing. Things have…probably been a bit tough for you, since you got elected out of office. I mean…there's still a bright side. That stuff you" <br/><br/> [Applause as screen fades to black] | N/A ![]() |60-90 seconds
 
 ## Team Manager
 ### Team Manager Stadium Built with Majority Public Money
