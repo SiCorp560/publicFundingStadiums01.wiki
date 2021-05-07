@@ -9,3 +9,6 @@ Clement worked on a lot of the grunt work for many of the small components that 
 
 ## Mark Vorobyev:
 Mark contributed to the research at the beginning of the project and kept the team charter and meeting notes up to date throughout all staging posts. He also worked on the teams' Experience statement. Mark has completed the first trailer for SP3 and worked on the technical part of the second and main trailer. He has also worked on developing the personas and the perspectives incorporated into the experience. Finally, Mark was working a lot on the overall quality, structure, and layout of the GitHub pages and the two presentations created by the group.
+
+## Simon Corpuz:
+Simon's main focus in the project revolved around the story itself. He was a primary contributor to the initial storyline described in Staging Post 1.
