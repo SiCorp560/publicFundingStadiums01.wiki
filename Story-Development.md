@@ -15,15 +15,8 @@ More detailed descriptions about our ideation process can be found [here](https:
 
 # Final Storyboard
 
-# Wireframe
 
-# Prototype
 
-# Playtesting Feedback
-
-# Final Revisions
-
-# The Audience
 
 ## Introduction
 To better understand the audience of our VR experience, we have developed 5 personas to help us determine how our experience will be received by them. This would help us ascertain which kind of audience we will focus on and why it is important to focus on them (i.e. what kind of change can they enact?)
@@ -72,4 +65,10 @@ Considering personal interests, Sam might be initially supportive of public fund
 ## Conclusion
 In conclusion, we see that our target audience would be among those that have high influence over the topic. This would include those who have ties to sports media, politicians and those who are community leaders. Although our experience does not explicitly take a side (and it is intentionally designed to be that way), we believe that it is in the best interest of everyone to make sure that those who have the power are aware of all aspects of the situation so that they can make the most informed decisions.
 
-# The Goal
+# Wireframe
+
+# Prototype
+
+# Playtesting Feedback
+
+# Final Revisions
