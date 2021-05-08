@@ -35,3 +35,8 @@ This page holds something of a diary throughout Staging Post 2. Although it was 
 
 ### [Previsualizations and Prototypes](https://github.com/PublicStads/publicFundingStadiums01/wiki/Previsualisations-and-Prototypes)
 This page contains all of the vital items pertaining to Staging Post 3, and should be referenced to gain the most understanding of the final product behind the scenes. First, there is a wireframe based on the previous storyboards. The layout is the same, with an index linking to various pages. Next is a series of prototype models that reveal the layout of the council room that the game takes place in. Finally, there is a link to our "prototype trailer" that most of our audience playtesting feedback is based off of.
+
+
+# Staging Post 4
+
+### Revised Wireframe and Story
