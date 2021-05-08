@@ -13,7 +13,15 @@ More detailed descriptions about our ideation process can be found [here](https:
 
 # Three Initial Storyboards
 
+
+
+
+
+
+
+
 # Final Storyboard
+All three storyboards have their advantages and disadvantages. After weighing the pros and cons, we ended up choosing Storyboard 1 due to its depth, as well as the opportunity to explore multiple different perspectives while not overloading the viewer with information. Storyboard 3 was far too simple and incomplete of a storyline, and there was little room to explore perspectives. Furthermore, we felt that the constraints of talking while having dinner was too strict and did not allow for much branching or user interaction. It was the least developed storyline, so we did not consider it much when choosing the final storyboard. We chose Storyboard 1 over Storyboard 2 because in the latter, the user only gets to experience the situation from the owner’s perspective. Although the characters themselves offer a perspective in Storyboard 2, the user cannot take control of them and experience it from their eyes. Overall, we chose Storyboard 1 to allow viewers more freedom and give them a more engaging experience on the subject.
 
 
 
