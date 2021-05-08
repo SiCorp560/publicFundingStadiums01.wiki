@@ -28,3 +28,21 @@ In this meeting we were learning and figuring out all the different software we 
 In this meeting we assigned each team member tasks in relation to staging post 3 based on their previous experience with certain software.
 # <h2> Meeting 15 - Final review 04/20/2021
 On Tuesday we were finalizing all the details in staging post 3 in order to submit the project on wednesday
+
+# <h2> Meeting 16 - Task assigning 04/24/2021
+On Saturday, We broke down the tasks for staging post 4 and figured out what we wanted to work on first.
+
+# <h2> Meeting 17 - 04/28/2021
+In this meeting, we started working on the practice presentation and completing the final format of the Github.
+
+# <h2> Meeting 18 - 05/01/2021
+On Saturday, we completed the final version of the practice presentation and practiced presenting it.
+
+# <h2> Meeting 19 - 05/04/2021
+In this meeting, we started revising the wireframe and working on the trailer.
+
+# <h2> Meeting 20 - 05/06/2021
+On Thursday, we started working on the final presentation.
+
+# <h2> Meeting 21 - 05/08/2021
+In this meeting, we practiced presenting the final presentation, completed the trailer, and made final revisions to the project. 
