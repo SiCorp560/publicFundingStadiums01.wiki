@@ -122,3 +122,49 @@ Deadline
 # <h2> Team debrief of Staging Post 2
 The three qualities that we decided to evaluate our peers on are meeting deadlines, clear communication, and engagement during meetings. The most important takeaways that we carried over to staging post 3 were being timely and finishing before deadlines in order to have time for flexibility. We also continued to meet weekly to check-in on progress of our deliverables. Lastly, we improved our communication strategies so that everyone was on the same page throughout the process.
 
+
+
+# <h2> Roles for Staging Post 4
+
+Deliverable Breakdown
+* Bhargav -> Story Development part of the Github, and building of the new homepage
+* Simon -> Revision of the wireframe and adding the new mockups
+* Jacky -> Discussion of the personas and re-editing the new trailer outline
+* Mark -> Editing the trailer and adding the Team experience part of the Github
+* Clement -> How we incorporated the feedback into the final draft and creating the outline for the presentation.
+
+Deadlines:
+* Practice Presentation: May 1st
+* Revisions of wireframes and prototypes: May 8th
+* Final Presentation: May 8th
+* Final Trailer: May 8th
+* Revised Github Site, with material archive: May 10th
+
+# <h2> Team debrief of Staging Post 3
+Below are the 5 qualities that we will be evaluating each other on:
+
+**Overall Contributions:** 
+* More than just during Staging Post 4, how much did this member contribute to the project as a whole? 
+* Did they display leadership qualities or take an active role anywhere?
+
+**Deadlines:** 
+* How well did this member deal with the deadlines imposed by the team charter? 
+* Were there any cases where they needed an extension?
+
+**Communication:** 
+* How well did this member keep in contact with other members outside of meetings? 
+* Was it difficult to get a hold of them at times?
+
+**Attendance:**
+* How many meetings were this member present for?
+* Did they exhibit engagement during the times that they were present?
+
+**Quality:**
+* How good was the quality of the work this member submitted at the end of Staging Post 4?
+* Does this quality of work meet your or your other groupmates’ expectations based on the standards of the team charter?
+
+
+
+
+
+
