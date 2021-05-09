@@ -75,5 +75,10 @@ In conclusion, we see that our target audience would be among those that have hi
 
 
 # Playtesting Feedback
+In order to gain feedback about the experience, we sampled it to 12 users and shortly after viewing our prototype/trailer/wireframe, we gave them a questionnaire with some questions about the experience. Below are some of the answers to selected questions
+
+
+
+
 
 # Final Revisions
