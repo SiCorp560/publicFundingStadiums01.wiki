@@ -12,7 +12,7 @@ When the final decision is announced, we would show the viewer the consequence o
 More detailed descriptions about our ideation process can be found [here](https://github.com/PublicStads/publicFundingStadiums01/wiki/Storytelling)
 
 # Three Initial Storyboards
-After we finished the research, we came up with 3 different storyboards to represent the different perspectives of a potential experience. The first storyboard experience that we came up with was a debate in which the user could choose if they wanted to participate in it as a resident, a government official, or a team representative. The debate was about funding a stadium with public money. At the end of the experience, the user would get to choose whether or not they want to build the stadium with public money. Afterwards, they will view the consequences of the decision they just made and evaluate whether or not they made the right decision. The second storyboard that was developed put the user in the shoes of an undercover owner, going on tour of the new stadium. During the tour, you hear from 3 visitors who varied opinions about the new stadium, and you try to reason with them while maintaining your undercover identity. You can try to change the opinion of the people on the tour, but they may or may not listen. 
+After we finished the research, we came up with 3 different storyboards to represent the different perspectives of a potential experience. The first storyboard experience that we came up with was a debate in which the user could choose if they wanted to participate in it as a resident, a government official, or a team representative. The debate was about funding a stadium with public money. At the end of the experience, the user would get to choose whether or not they want to build the stadium with public money. Afterwards, they will view the consequences of the decision they just made and evaluate whether or not they made the right decision. The second storyboard that was developed put the user in the shoes of an undercover owner, going on tour of the new stadium. During the tour, you hear from 3 visitors who varied opinions about the new stadium, and you try to reason with them while maintaining your undercover identity. You can try to change the opinion of the people on the tour, but they may or may not listen. In this storyboard, we are directly representing the perspective of the team owner and through the characters that you meet on the tour, you gain the perspectives of the residents. The last storyboard that we came up with was a dinner experience, where you would listen to two people hashing out their differences between funding a stadium with public money. This was our least developed story experience, as it was a relatively simple way to get information to the user. However, this experience did not really lend itself to extensive VR use, so we did not develop this fully.
 
 
  
@@ -73,9 +73,6 @@ Considering personal interests, Sam might be initially supportive of public fund
 ## Conclusion
 In conclusion, we see that our target audience would be among those that have high influence over the topic. This would include those who have ties to sports media, politicians and those who are community leaders. Although our experience does not explicitly take a side (and it is intentionally designed to be that way), we believe that it is in the best interest of everyone to make sure that those who have the power are aware of all aspects of the situation so that they can make the most informed decisions.
 
-# Wireframe
-
-# Prototype
 
 # Playtesting Feedback
 
