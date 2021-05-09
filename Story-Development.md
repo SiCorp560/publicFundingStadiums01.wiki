@@ -77,11 +77,10 @@ In conclusion, we see that our target audience would be among those that have hi
 # Playtesting Feedback
 In order to gain feedback about the experience, we sampled it to 12 users and shortly after viewing our prototype/trailer/wireframe, we gave them a questionnaire with some questions about the experience. Below are some of the answers to selected questions
 
-![Question1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question1.png)
+![Question1]https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question%201.png)
 
-![Question3](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question3.png)
 
-![Question7](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question7.png)
+![Question7](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question%207.png)
 
 
 
