@@ -12,19 +12,19 @@ When just beginning to research and create staging post 1, our team thought that
 
 ## Team Biography
 
-## Bhargav Hadya:
+#### Bhargav Hadya:
 Bhargav researched the perspectives surrounding the cultural conflict. He looked into the different sides when these conflicts happened, and helped the team narrow down the perspectives that are represented in the experience. He also heavily contributed towards refining the research background so that the experience does not seem stereotypical and actually explores the nuances of the issue at hand. For the storytelling, he developed the speech portion of the experience in scene 4 and used rhetoric to make the speeches impact the users.  For the VR portion, he recorded and built some of the scenes in the prototype to show to the users for playtesting. 
 
-## Jacky He:
+#### Jacky He:
 Jacky helped work on the initial research on various perspectives of the issue. He helped incorporate the feedback from the instructors and further developed the perspectives and characters beyond their stereotypes. He helped develop the initial script for Scene 1 and Scene 2 of the VR experience. He also helped with making 3D models that can be used for the prototype and the trailer, as well as putting together voiceovers, screen recordings and background noises for some animatics in the prototype. He also linked together the different animatics for the prototype. Furthermore, he also contributed to making the personas and using them to ascertain the target audience of the VR experience.
 
-## Clement Ou:
+#### Clement Ou:
 Clement worked on a lot of the grunt work for many of the small components that make up the larger project. On the Github, he helped put a lot of the group’s thoughts into words on the paper. He then worked on formatting the pages and putting the Github together into a coherent working document. Next, he helped transitioning many of the script outlines into fully-fledged working scripts. Here, he also helped develop many of the final characters in our experience from placeholder names into people. Finally, he helped develop many of our wireframes into working 3d models with visual and auditory components.
 
-## Mark Vorobyev:
+#### Mark Vorobyev:
 Mark contributed to the research at the beginning of the project and kept the team charter and meeting notes up to date throughout all staging posts. He also worked on the teams' Experience statement. Mark has completed the first trailer for SP3 and worked on the technical part of the second and main trailer. He has also worked on developing the personas and the perspectives incorporated into the experience. Finally, Mark was working a lot on the overall quality, structure, and layout of the GitHub pages and the two presentations created by the group.
 
-## Simon Corpuz:
+#### Simon Corpuz:
 Simon's main focus in the project revolved around the story itself. He was a primary contributor to the initial storyline described in Staging Post 1, having compiled the group's ideas while creating several potential characters from which the main three were chosen. He also created a large chunk of the wireframe images seen from Staging Post 2 onwards. Finally, Simon worked through the entire story script to make the character lines more realistic and natural to listen to, as well as to add in more audio and visual cues for the viewer's VR experience.
 
 ## [Material Archive](https://github.com/PublicStads/publicFundingStadiums01/wiki/Material-Archive)
