@@ -25,6 +25,7 @@ Person 2: She said that the model is very good and is able to capture the settin
 
 
 <h2> Playtesting Feedback
+
 In order to gain feedback about the experience, we sampled it to 12 users and shortly after viewing our prototype/trailer/wireframe, we gave them a questionnaire with some questions about the experience. Below are some of the answers to selected questions
 
 ![Question1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question%201.png)
