@@ -131,3 +131,4 @@ Mark contributed to the research at the beginning of the project and kept the te
 Simon's main focus in the project revolved around the story itself. He was a primary contributor to the initial storyline described in Staging Post 1, having compiled the group's ideas while creating several potential characters from which the main three were chosen. He also created a large chunk of the wireframe images seen from Staging Post 2 onwards. Finally, Simon worked through the entire story script to make the character lines more realistic and natural to listen to, as well as to add in more audio and visual cues for the viewer's VR experience.
 
 ## [Material Archive](https://github.com/PublicStads/publicFundingStadiums01/wiki/Material-Archive)
+You can find all the research, previous iterations, and other information at the link above.
