@@ -21,3 +21,16 @@ Selected Feedback:
 Person 1: She said that the trailer does a good job of conveying the seriousness of the topic with its tone. She understood the gravity of the situation pretty quickly. However, she had trouble understanding a few of the lines, so the pacing of the trailer might need to be modified. Given the time constraint of only 30 seconds, this will be hard but it will be incorporated into staging post #4
 
 Person 2: She said that the model is very good and is able to capture the setting of the experience in an immersive manner. However, she stated that the trailer was vague with regards to what the experience actually was(Debate or a Promotion for a new stadium). The revised trailer will make it clear exactly what the experience is to reduce the confusion.
+
+
+
+<h2> Playtesting Feedback
+In order to gain feedback about the experience, we sampled it to 12 users and shortly after viewing our prototype/trailer/wireframe, we gave them a questionnaire with some questions about the experience. Below are some of the answers to selected questions
+
+![Question1](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question%201.png)
+
+
+![Question7](https://github.com/PublicStads/publicFundingStadiums01/blob/master/Question%207.png)
+
+For the first question, a good portion of the users gave a rating of 7 or above, so we know that our experience is able to attract interest from our viewers. The second graph, however, shows more mixed results, as there were many responses below a 6 about how interested they would be in viewing the experience. Once we saw this trend, we asked the people we surveyed specifically how they felt about the experience. One commonality among all of them was that they felt the experience was too long and that there were long stretches of time where they were not doing anything. Specifically, they pointed to scene 1 because they felt like they were just listening to a speech of different people without doing anything. Further, they said that the experience did not leave them feeling the other side, and there was an overall lack of emotional impact in the later scenes. Lastly, they did not really understand the point of scene 3, in which we had a cross examination between the different groups. They felt that it did not add anything and was just more of sitting around doing nothing. This gave us hints that we may need to scale down and zero-in on certain aspects of our experience to make it more emotional and profound. They also felt that we could use more features of the VR, specifically movement. They felt too confined to their corner of the room and wanted more freedom to explore and gain more information. During the practice presentation, one of the reviewers felt that our title was implicitly suggesting the audience to take a side rather than stay neutral, and told us to change it to fit the experience
+
