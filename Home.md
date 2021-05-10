@@ -98,16 +98,16 @@ For the first question, a good portion of the users gave a rating of 7 or above,
 
 We tailored our revisions to fit the specific feedback given from playtesting and practice presentation. The first thing we did is revise the wireframe to cut it down. We used the fact that VR can display information at the same time as someone is talking to change the way scene 1 occurred. We moved a lot of the information that people were speaking on to a "projector" in the room and the speaker would just tell the user to look at the projector to see the information. This cut down on the time for scene 1, while still giving the audience all the necessary context to understand the rest of the experience. The next change that we made was that we completely removed scene 3 from the experience. Our initial goal for that scene was to build up the tension with the rapid-fire questioning, but what we failed to realize was that the user is still just watching the experience. It really did not add anything to the scene and felt like filler, which is why removed it from the experience. This allowed us to go deeper into the higher tension moments. In the revised wireframe, there are now four scenes, compared to the 5 initial scenes. The next change that we made was that we added more emotional components to the last two scenes. When the user is giving a speech on whether or not they want to fund the stadium with public money, they are interrupted by the audience with screams of cheers and boos. Further, internal divisions between your own group become noticed, as some decisions infuriate your own peers who will call you out. We changed the design of the scene to make it more personal because we want the user to leave the scene with doubt about whether or not they made the right decision. We follow this through into the final scene, where the user gets to see the consequences of the stadium being built or not. If the stadium is built, the user can walk around the stadium and see what has changed. For example, you can interact with people who have lost their homes due to the stadium, as well as fans who are happy. We believe that walking around allows the user to explore the different aspects of the decision they just made, and leave the experience with a sense of closure of whether or not they made the right decision. IF the stadium is not built, many of the characters lose their jobs, and this is meant to reflect the nature of fandoms. When they don't get what they want, they often retaliate, which leads to people losing their jobs. With the differing outcomes, users can see how each character's motivations flow through the experience and lead to the consequence they suffer. Finally, we changed the title from "Fraudulent Funding?" to "To Fund or not to Fund" This reflects the fact that we do not take a side on the experience and transfer that responsibility to the user to make. The mockups below have links to the initial wireframe and the revised one.
 
-
-
-
-
-
-
-
-
-
 ## Mockups
+
+
+
+
+Here are the links to the wireframe and the prototype for our experience:
+
+
+
+
 
 ## Experience Statement
 
