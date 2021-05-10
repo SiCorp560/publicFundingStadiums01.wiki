@@ -101,10 +101,19 @@ We tailored our revisions to fit the specific feedback given from playtesting an
 ## Mockups
 
 
-
-
 Here are the links to the wireframe and the prototype for our experience:
 
+Wireframe:
+
+[Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-1)
+
+[Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-2)
+
+[Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-3)
+
+[Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-4)
+
+Prototype:
 
 
 
