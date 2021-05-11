@@ -1,3 +1,5 @@
+[Move to Scene 2](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-2)
+
 At the beginning of the Scene, the user goes to the corresponding storyboard depending on which character they chose.
 
 ## Politician
@@ -61,3 +63,5 @@ At the beginning of the Scene, the user goes to the corresponding storyboard dep
 2 | Same as TO2 row 1 | Same as TO2 row 1 | Same as TO2 row 1
 3 | Same as PO1 row 1 | Same as PO1 row 1 | Same as PO1 row 1
 4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
+
+[Move to Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-4)
