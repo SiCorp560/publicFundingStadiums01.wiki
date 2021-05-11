@@ -101,6 +101,27 @@ We tailored our revisions to fit the specific feedback given from playtesting an
 ## Mockups
 Here are some selected scenes from the wireframe:
 
+## Residential Representative
+\# | Voice Over/Audio | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | User has two choices: (A) Support majority public funding (B) Against majority public funding. If (A), then go to (RP 1). If (B), then go to (RP 2) | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/Choose_page.jpg"/>| 5- 10 seconds
+
+### RP1 (Support majority public funding)
+\# | Voice Over/Audio | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | [David stands up] <br/><br/> David: “As a young boy, I saw this team lift its first Super Bowl. We've won 3 more since then, becoming a franchise known throughout the country. We've always loved the team and what it stands for. Like many others, I want our team to be the greatest franchise in the US, and I want us as fans to be an integral part of it. Despite the flaws...I think that this stadium is just a new chapter in the relationship between the team and the city. A new stadium will reinvigorate fans and make them proud to support a team at the cutting edge of technology and entertainment. The new stadium will also bring in fans around the country who are excited to see just how good their team is on a new field. We are willing to incur some of the indirect costs that come with public funding, and will support the team to our best ability. For all these reasons, I support public funding.” <br/><br/> [Surprised but happy applause from the sports side, outraged cries from the residents side] <br/><br/> Carl: "David! You son of a-!" <br/><br/> [Carl jumps up from his seat and starts bolting towards David, only held back by Isaac] <br/><br/> Carl: "Damn you!" <br/><br/> [Officers come in to pull Carl out of the council room, as he continues cursing David] | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2031.png) ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2024.png) | 30 seconds - 1 minute
+2 | Same as TO1 row 1 | Same as TO1 row 1 | Same as TO1 row 1
+3 | Same as PO2 row 1 | Same as PO2 row 1 | Same as PO2 row 1
+4 | Transition to Scene 5 (Stadium is not funded) | None | 1 second
+
+### RP2 (Against majority public funding)
+\# | Voice Over/Audio | Visuals | Duration
+------------ | ------------- | ------------- | -------------
+1 | [David stands up] <br/><br/> David: “As a young boy, I saw this team lift its first Super Bowl. We've won 3 more since then, becoming a franchise known throughout the country. We've always loved the team and what it stands for. But our unconditional love for the team has gone unrewarded. The Dragons have continually increased the number of premium seats, leaving us normal fans with fewer regular seats. Ticket prices have skyrocketed in recent years because of this, to the point where it really isn't worth going to a game." <br/><br/> [Bertrand growls] <br/><br/> David: "By using public money to fund the stadium, the government is basically supporting a system of exploitation and telling us, the people who voted them in, that they value money over their own constituents." <br/><br/> [Uncomfortable silence from the politicians side, uneasy murmurs everywhere else] <br/><br/> David: "Furthermore, despite the plans to build the stadium in an empty lot, residents will still inevitably need to relocate due to noise pollution around the proposed site. We aren't capable of relocating everyone, and it's not in the government’s best interest to do so. We've been in some pretty tough times recently with the prices of goods rising, making it hard for a lot of us to get by. Taking on more debt with this project will only make things worse, which is why I'm staunchly against public funding." <br/><br/> [Unhappy silence from the sports side, satisfied chatter from the residents side] | ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2031.png) ![](https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2024.png) | 30 seconds - 1 minute
+2 | Same as TO2 row 1 | Same as TO2 row 1 | Same as TO2 row 1
+3 | Same as PO1 row 1 | Same as PO1 row 1 | Same as PO1 row 1
+4 | Transition to Scene 5 (Stadium is funded) | None | 1 second
+
 
 
 
