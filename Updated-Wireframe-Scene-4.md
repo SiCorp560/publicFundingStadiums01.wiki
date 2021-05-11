@@ -1,3 +1,5 @@
+[Move to Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-3)
+
 At the beginning of the Scene, the user goes to the corresponding storyboard depending on which character they last chose.
 ## Politician
 ### Politician Stadium Built with Majority Public Money
