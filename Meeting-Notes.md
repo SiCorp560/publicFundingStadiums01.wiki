@@ -46,3 +46,7 @@ On Thursday, we started working on the final presentation.
 
 # <h2> Meeting 21 - 05/08/2021
 In this meeting, we practiced presenting the final presentation, completed the trailer, and made final revisions to the project. 
+
+# <h2> Meeting 22 - 05/10/2021
+In this meeting, we finished all the different parts of the GitHub and practiced our final presentation. At the end of the meeting, we submitted everything onto Canvas
+
