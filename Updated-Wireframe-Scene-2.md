@@ -1,3 +1,5 @@
+[Move to Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-1)
+
 At the start of scene 2, the user can now choose which character perspective they want to view for the next few scenes. This scene is longer than the other ones. For the ease of reading, below is a story tree illustrating the relationship between the storyboards in this scene.
 <p align="center">
   <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/assets/storyboard/scene2/tree.png" />
@@ -75,3 +77,5 @@ At the start of scene 2, the user can now choose which character perspective the
 \# | Voice Over/Audio | Visuals | Duration
 ------------ | ------------- | ------------- | -------------
 1 | Mediator: "The break has ended. Everyone please return to your seats and we shall continue the proceedings." | <img src="https://github.com/PublicStads/publicFundingStadiums01/blob/master/scene%2001.png"/>| 15 seconds
+
+[Move to Scene 3](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-3)
