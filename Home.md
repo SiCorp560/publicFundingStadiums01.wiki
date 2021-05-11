@@ -158,7 +158,7 @@ Here are the links to the wireframe and the prototype for our experience:
 
 **Prototype:**
 
-[Link](https://docs.google.com/presentation/d/1ipXIUWvAcKlLuQY_QtHOoXyaEZzLl-E8FCB3lR-B8To/edit#slide=id.gd8e1172a6f_0_972)
+[Prototype Slides](https://docs.google.com/presentation/d/1ipXIUWvAcKlLuQY_QtHOoXyaEZzLl-E8FCB3lR-B8To/edit#slide=id.gd8e1172a6f_0_972)
 
 
 ## Experience Statement
