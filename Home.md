@@ -103,7 +103,7 @@ We tailored our revisions to fit the specific feedback given from playtesting an
 
 Here are the links to the wireframe and the prototype for our experience:
 
-Wireframe:
+**Wireframe:**
 
 [Scene 1](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-1)
 
@@ -113,7 +113,7 @@ Wireframe:
 
 [Scene 4](https://github.com/PublicStads/publicFundingStadiums01/wiki/Updated-Wireframe-Scene-4)
 
-Prototype:
+**Prototype:**
 
 
 
